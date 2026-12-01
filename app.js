@@ -1,4 +1,5 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
+import { getFirestore, doc, getDoc, setDoc } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
 import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, sendPasswordResetEmail, signOut, onAuthStateChanged, updateProfile } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
 
 const firebaseConfig = {
@@ -13,6 +14,7 @@ const firebaseConfig = {
 
 const firebaseApp = initializeApp(firebaseConfig);
 const auth = getAuth(firebaseApp);
+const db = getFirestore(firebaseApp);
 const authPanels = ['authLogin','authSignup','authForgot'];
 function authShow(mode) {
   const ids = {login:'authLogin', signup:'authSignup', forgot:'authForgot'};
@@ -88,10 +90,46 @@ function showWorkspace() {
   document.getElementById('authGate').hidden = true;
   document.getElementById('appShell').hidden = false;
 }
+let cloudReady = false;
+let cloudUserId = null;
+let cloudSaveQueue = Promise.resolve();
+
+async function loadUserCloudData(user) {
+  cloudReady = false;
+  cloudUserId = user.uid;
+  try {
+    const ref = doc(db, 'users', user.uid, 'appData', 'main');
+    const snapshot = await getDoc(ref);
+    if (snapshot.exists()) {
+      const data = snapshot.data();
+      expenses = Array.isArray(data.expenses) ? data.expenses : [];
+      khata = Array.isArray(data.khata) ? data.khata : [];
+      tasks = Array.isArray(data.tasks) ? data.tasks : [];
+      budget = Number(data.budget || 0);
+      goal = data.goal || null;
+      save('expenses', expenses); save('khata', khata); save('tasks', tasks);
+      save('budget', budget); save('goal', goal);
+    } else {
+      // First login on this device: copy existing browser data to the user's cloud.
+      await setDoc(ref, { expenses, khata, tasks, budget, goal, updatedAt: new Date().toISOString() });
+    }
+    cloudReady = true;
+    render();
+    showWorkspace();
+  } catch (error) {
+    console.error('Firestore load failed:', error);
+    authMsg('Cloud data load nahi ho paya. Firestore Rules aur internet check karo, phir dobara login karo.');
+    await signOut(auth);
+  }
+}
+
 onAuthStateChanged(auth, async user => {
   if (user) {
     await user.reload();
-    if (user.emailVerified) showWorkspace();
+    if (user.emailVerified) await loadUserCloudData(user);
+  } else {
+    cloudReady = false;
+    cloudUserId = null;
   }
 });
 document.getElementById('logoutBtn').addEventListener('click', async () => {
@@ -110,7 +148,20 @@ $('expenseRows').innerHTML=expenses.length?expenses.slice().reverse().map(x=>`<t
 $('khataRows').innerHTML=khata.map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.note)}</td><td>${x.date}</td><td>${x.type}</td><td>${cash(x.amount)}</td><td>${x.settled?'Settled':'Pending'}</td><td>${x.settled?'':`<button class="settle" data-settle="${x.id}">Settle</button>`}<button class="delete" data-del-k="${x.id}">Delete</button></td></tr>`).join('')||'<tr><td colspan="7" class="empty">No khata records yet.</td></tr>';
 $('budgetAmount').value=budget||'';$('budgetStatus').textContent=`Spent this month: ${cash(out)} / ${cash(budget)} · ${budget?cash(budget-out)+' remaining':'Set a budget'}`;$('progress').style.width=(budget?Math.min(100,out/budget*100):0)+'%';$('goalStatus').innerHTML=goal?`${esc(goal.name)}: ${cash(goal.saved)} saved of ${cash(goal.target)}`:'No savings goal added.';
 $('taskList').innerHTML=tasks.map(x=>`<p><label style="display:flex;flex-direction:row;align-items:center"><input type="checkbox" data-check="${x.id}" ${x.done?'checked':''}><span style="${x.done?'text-decoration:line-through':''}">${esc(x.title)} · ${x.type} ${x.date||''}</span><button class="delete" data-del-t="${x.id}">Delete</button></label></p>`).join('')||'Nothing here yet.'}
-function persist(){save('expenses',expenses);save('khata',khata);save('tasks',tasks);save('budget',budget);save('goal',goal);render()}
+function persist(){
+  save('expenses',expenses); save('khata',khata); save('tasks',tasks);
+  save('budget',budget); save('goal',goal); render();
+  if (cloudReady && cloudUserId) {
+    const payload = { expenses, khata, tasks, budget, goal, updatedAt: new Date().toISOString() };
+    const ref = doc(db, 'users', cloudUserId, 'appData', 'main');
+    cloudSaveQueue = cloudSaveQueue
+      .then(() => setDoc(ref, payload))
+      .catch(error => {
+        console.error('Firestore save failed:', error);
+        authMsg('Data device par save hai, lekin cloud sync mein dikkat aayi. Internet/Firestore Rules check karo.');
+      });
+  }
+}
 $('expenseForm').onsubmit=e=>{e.preventDefault();expenses.push({id:Date.now(),type:$('txType').value,amount:+$('txAmount').value,category:$('txCategory').value,date:$('txDate').value,note:$('txNote').value});e.target.reset();$('txDate').value=today;persist()};
 $('khataForm').onsubmit=e=>{e.preventDefault();khata.push({id:Date.now(),name:$('person').value,amount:+$('kamount').value,type:$('ktype').value,date:$('kdate').value,note:$('knote').value,settled:false});e.target.reset();$('kdate').value=today;persist()};
 $('budgetForm').onsubmit=e=>{e.preventDefault();budget=+$('budgetAmount').value;persist()};$('goalForm').onsubmit=e=>{e.preventDefault();goal={name:$('goalName').value,target:+$('goalTarget').value,saved:+$('goalSaved').value};persist()};
