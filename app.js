@@ -3,13 +3,13 @@ import { getFirestore, doc, getDoc, setDoc } from 'https://www.gstatic.com/fireb
 import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, sendPasswordResetEmail, signOut, onAuthStateChanged, updateProfile } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
 
 // Add your EmailJS values here after creating an EmailJS email template.
-const EMAIL_ALERT = { serviceId: 'YOUR_EMAILJS_SERVICE_ID', templateId: 'YOUR_EMAILJS_TEMPLATE_ID', publicKey: 'YOUR_EMAILJS_PUBLIC_KEY' };
-const emailAlertConfigured = () => Object.values(EMAIL_ALERT).every(v => v && !v.startsWith('YOUR_'));
+const EMAIL_ALERT = { serviceId: 'service_2r0zy5t', templateId: 'template_z6q0jvj', publicKey: 'l78OmI1lxRJhWoFwT' };
+const emailAlertConfigured = () => Object.values(EMAIL_ALERT).every(v => v && !v.startsWith('YOUR_') && !v.startsWith('PASTE_'));
 async function sendLoginAlert(user) {
   if (!emailAlertConfigured()) { console.info('Login alert is not configured yet. See EMAIL-ALERT-SETUP.md.'); return false; }
   const now = new Date();
   const loginTime = now.toLocaleString('en-IN', { dateStyle: 'full', timeStyle: 'long' });
-  const params = { to_email: user.email || '', login_email: user.email || '', app_name: 'DailyNest', login_time: loginTime, device_info: navigator.userAgent };
+  const params = { name: user.displayName || 'DailyNest User', time: now.toLocaleTimeString('en-IN'), user_email: user.email || '', login_time: loginTime, device: navigator.userAgent, email: user.email || '' };
   const { default: emailjs } = await import('https://cdn.jsdelivr.net/npm/@emailjs/browser@4/+esm');
   await emailjs.send(EMAIL_ALERT.serviceId, EMAIL_ALERT.templateId, params, { publicKey: EMAIL_ALERT.publicKey });
   return true;
@@ -141,6 +141,16 @@ async function loadUserCloudData(user) {
   }
 }
 
+onAuthStateChanged(auth, async user => {
+  if (user) {
+    await user.reload();
+    if (user.emailVerified) await loadUserCloudData(user);
+  } else {
+    cloudReady = false;
+    cloudUserId = null;
+    activeUser = null;
+  }
+});
 document.getElementById('logoutBtn').addEventListener('click', async () => {
   await signOut(auth);
   document.getElementById('appShell').hidden = true;
@@ -148,7 +158,6 @@ document.getElementById('logoutBtn').addEventListener('click', async () => {
   authShow('login');
 });
 
-const $=id=>document.getElementById(id),get=(k,d)=>{try{return JSON.parse(localStorage.getItem('dlh_'+k))??d}catch{return d}},save=(k,v)=>localStorage.setItem('dlh_'+k,JSON.stringify(v)),cash=n=>'₹'+Number(n||0).toLocaleString('en-IN',{maximumFractionDigits:2}),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function renderProfile(user = activeUser) {
   if (!user) return;
   const name = user.displayName || (user.email ? user.email.split('@')[0] : 'DailyNest User');
@@ -177,6 +186,7 @@ $('profileForm').addEventListener('submit', async e => {
   } finally { button.disabled = false; }
 });
 $('profileLogout').addEventListener('click', () => $('logoutBtn').click());
+const $=id=>document.getElementById(id),get=(k,d)=>{try{return JSON.parse(localStorage.getItem('dlh_'+k))??d}catch{return d}},save=(k,v)=>localStorage.setItem('dlh_'+k,JSON.stringify(v)),cash=n=>'₹'+Number(n||0).toLocaleString('en-IN',{maximumFractionDigits:2}),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let expenses=get('expenses',[]),khata=get('khata',[]),tasks=get('tasks',[]),budget=get('budget',0),goal=get('goal',null),today=new Date().toISOString().slice(0,10);
 $('date').textContent=new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});['txDate','kdate'].forEach(x=>$(x).value=today);
 function nav(id){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('[data-view]').forEach(x=>x.classList.toggle('active',x.dataset.view===id));$('page').textContent=document.querySelector(`[data-view="${id}"]`)?.textContent.trim()||id;$('sidebar').classList.remove('open');window.scrollTo(0,0)}
@@ -216,15 +226,3 @@ $('imagePdf').onclick=()=>{let f=$('toPdf').files[0];if(!f)return alert('Choose 
 $('knowledgeForm').onsubmit=async e=>{e.preventDefault();let q=$('query').value.trim(),out=$('results');out.innerHTML='<article class="panel">Searching…</article>';try{let r=await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(q.replace(/\s+/g,'_')));if(!r.ok)throw 0;let d=await r.json();out.innerHTML=`<article class="panel"><h2>${esc(d.title||q)}</h2><p class="summary">${esc(d.extract||'No summary available for this exact topic.')}</p><a target="_blank" href="${esc(d.content_urls?.desktop?.page||'https://en.wikipedia.org/wiki/Special:Search?search='+encodeURIComponent(q))}">Read full article ↗</a></article>${resourceLinks(q)}`}catch{out.innerHTML=resourceLinks(q)}};
 function resourceLinks(q){return `<article class="panel"><h2>More learning resources</h2><a class="resource" target="_blank" href="https://www.youtube.com/results?search_query=${encodeURIComponent(q)}">▶ YouTube videos about ${esc(q)} ↗</a><a class="resource" target="_blank" href="https://www.google.com/search?q=${encodeURIComponent(q+' notes PDF')}">▧ Notes & PDFs ↗</a><a class="resource" target="_blank" href="https://www.google.com/search?q=${encodeURIComponent(q)}">⌕ Web articles ↗</a></article>`}
 render();
-
-// Start observing Firebase auth only after all variables and UI handlers are initialized.
-onAuthStateChanged(auth, async user => {
-  if (user) {
-    await user.reload();
-    if (user.emailVerified) await loadUserCloudData(user);
-  } else {
-    cloudReady = false;
-    cloudUserId = null;
-    activeUser = null;
-  }
-});

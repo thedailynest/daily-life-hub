@@ -1,25 +1,21 @@
-# DailyNest Login Email Alert — one-time setup
+# DailyNest Login Email Alert
 
-This update includes My Profile and the login-alert sending code. To actually deliver emails, connect EmailJS once:
+This package includes the My Profile section and login-alert integration.
 
-1. Open https://www.emailjs.com/ and create/sign in to an account.
-2. Add an Email Service and connect the mailbox that will send DailyNest alerts.
-3. Create an Email Template. Set **To Email** to `{{to_email}}`.
-4. Suggested subject: `New DailyNest login`.
-5. Add this body (you can style it):
+EmailJS details already added:
+- Service ID: `service_2r0zy5t`
+- Template ID: `template_z6q0jvj`
 
-Hello,
+The EmailJS Public Key has now been added to `app.js`.
 
-A successful login to {{app_name}} was detected.
+Your EmailJS template should use these variables, which match the existing template fields:
+- `{{name}}`
+- `{{time}}`
+- `{{user_email}}`
+- `{{login_time}}`
+- `{{device}}`
+- `{{email}}`
 
-Account: {{login_email}}
-Time: {{login_time}}
-Device / browser: {{device_info}}
+Keep the template's **To Email** set to the inbox where you want DailyNest login alerts delivered. Save the template. The alert is attempted after a successful, email-verified login. If EmailJS is unavailable, DailyNest login still works.
 
-If this wasn't you, reset your DailyNest password immediately.
-
-6. Copy your Service ID, Template ID, and Public Key from EmailJS.
-7. Open `app.js` and replace the three `YOUR_EMAILJS_...` values in the `EMAIL_ALERT` object. Save and commit.
-8. Login to DailyNest and check Inbox/Spam.
-
-The alert is attempted after each successful, email-verified login. It includes browser/device information and date/time, not a verified physical location or IP address. Login still works if EmailJS is unavailable. Restrict the EmailJS allowed origin to `https://thedailynest.github.io` where supported. Never place an email password or EmailJS private key in website code.
+For safety, never add your Gmail password or EmailJS Private Key to website code. In EmailJS, restrict allowed origins to `https://thedailynest.github.io` where supported.

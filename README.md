@@ -49,7 +49,7 @@ DailyNest attempts to send an email alert after every successful, email-verified
 2. Create an Email Template. Set **To Email** to `{{to_email}}`. Suggested subject: `New DailyNest login`.
 3. Use these template variables in the email body: `{{app_name}}`, `{{login_email}}`, `{{login_time}}`, `{{device_info}}`.
 4. In EmailJS, copy the Service ID, Template ID, and Public Key.
-5. Open `app.js` and replace `YOUR_EMAILJS_SERVICE_ID`, `YOUR_EMAILJS_TEMPLATE_ID`, and `YOUR_EMAILJS_PUBLIC_KEY` in the `EMAIL_ALERT` object with your actual values. Commit the updated `app.js` to GitHub.
+5. Open `app.js` and the `EMAIL_ALERT` object is already configured with the service ID, template ID, and public key for this project. Commit the updated `app.js` to GitHub.
 6. Test by logging in with a verified account and check Inbox/Spam.
 
 EmailJS public key is designed for browser use; do not put private keys or email account passwords in `app.js`. Configure EmailJS allowed origins/domain restrictions for `thedailynest.github.io` where available.
