@@ -141,16 +141,6 @@ async function loadUserCloudData(user) {
   }
 }
 
-onAuthStateChanged(auth, async user => {
-  if (user) {
-    await user.reload();
-    if (user.emailVerified) await loadUserCloudData(user);
-  } else {
-    cloudReady = false;
-    cloudUserId = null;
-    activeUser = null;
-  }
-});
 document.getElementById('logoutBtn').addEventListener('click', async () => {
   await signOut(auth);
   document.getElementById('appShell').hidden = true;
@@ -226,3 +216,15 @@ $('imagePdf').onclick=()=>{let f=$('toPdf').files[0];if(!f)return alert('Choose 
 $('knowledgeForm').onsubmit=async e=>{e.preventDefault();let q=$('query').value.trim(),out=$('results');out.innerHTML='<article class="panel">Searching…</article>';try{let r=await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(q.replace(/\s+/g,'_')));if(!r.ok)throw 0;let d=await r.json();out.innerHTML=`<article class="panel"><h2>${esc(d.title||q)}</h2><p class="summary">${esc(d.extract||'No summary available for this exact topic.')}</p><a target="_blank" href="${esc(d.content_urls?.desktop?.page||'https://en.wikipedia.org/wiki/Special:Search?search='+encodeURIComponent(q))}">Read full article ↗</a></article>${resourceLinks(q)}`}catch{out.innerHTML=resourceLinks(q)}};
 function resourceLinks(q){return `<article class="panel"><h2>More learning resources</h2><a class="resource" target="_blank" href="https://www.youtube.com/results?search_query=${encodeURIComponent(q)}">▶ YouTube videos about ${esc(q)} ↗</a><a class="resource" target="_blank" href="https://www.google.com/search?q=${encodeURIComponent(q+' notes PDF')}">▧ Notes & PDFs ↗</a><a class="resource" target="_blank" href="https://www.google.com/search?q=${encodeURIComponent(q)}">⌕ Web articles ↗</a></article>`}
 render();
+
+// Start observing Firebase auth only after all variables and UI handlers are initialized.
+onAuthStateChanged(auth, async user => {
+  if (user) {
+    await user.reload();
+    if (user.emailVerified) await loadUserCloudData(user);
+  } else {
+    cloudReady = false;
+    cloudUserId = null;
+    activeUser = null;
+  }
+});
