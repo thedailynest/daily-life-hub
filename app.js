@@ -1,4 +1,105 @@
-const authPanels=['authLogin','authSignup','authForgot','authOtp'];let authMode='signup',authEmail='';function authShow(mode){authPanels.forEach(id=>document.getElementById(id).hidden=id!==({login:'authLogin',signup:'authSignup',forgot:'authForgot',otp:'authOtp'}[mode]));document.getElementById('authMessage').classList.remove('show')}document.addEventListener('click',e=>{const m=e.target?.dataset?.auth;if(m)authShow(m)});function authMsg(m){const el=document.getElementById('authMessage');el.textContent=m;el.classList.add('show')}async function authRequest(action,payload){const endpoint=window.DAILY_LIFE_AUTH_ENDPOINT;if(!endpoint){authMsg('Authentication service abhi connect nahi hua hai. Secure email OTP chalane ke liye backend setup aur Firebase configuration next step mein add karna hoga.');return null}try{const res=await fetch(endpoint.replace(/\/$/,'')+'/'+action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const data=await res.json();if(!res.ok)throw new Error(data.message||'Request failed');return data}catch(err){authMsg(err.message||'Could not connect to authentication service.');return null}}document.getElementById('signupForm').addEventListener('submit',async e=>{e.preventDefault();let p=document.getElementById('signupPassword').value,c=document.getElementById('signupConfirm').value;if(p.length<8||p!==c){authMsg('Password kam se kam 8 characters ka ho aur dono passwords match karein.');return}authEmail=document.getElementById('signupEmail').value.trim();authMode='signup';let d=await authRequest('signup/send-otp',{name:document.getElementById('signupName').value.trim(),email:authEmail,password:p});if(d){document.getElementById('otpHint').textContent='OTP sent to '+authEmail;authShow('otp')}});document.getElementById('forgotForm').addEventListener('submit',async e=>{e.preventDefault();authEmail=document.getElementById('forgotEmail').value.trim();authMode='reset';let d=await authRequest('password/send-otp',{email:authEmail});if(d){document.getElementById('newPasswordFields').hidden=false;document.getElementById('otpHint').textContent='Password reset OTP sent to '+authEmail;authShow('otp')}});document.getElementById('otpForm').addEventListener('submit',async e=>{e.preventDefault();let otp=document.getElementById('otpCode').value.trim();if(!/^\d{6}$/.test(otp)){authMsg('6-digit OTP enter karo.');return}let payload={email:authEmail,otp};if(authMode==='reset'){payload.password=document.getElementById('resetPassword').value;payload.confirmPassword=document.getElementById('resetConfirm').value;if(payload.password.length<8||payload.password!==payload.confirmPassword){authMsg('New passwords check karo (minimum 8 characters).');return}}let d=await authRequest(authMode==='signup'?'signup/verify-otp':'password/verify-otp',payload);if(d?.session){sessionStorage.setItem('dlh_session',d.session);document.getElementById('authGate').hidden=true;document.getElementById('appShell').hidden=false}else if(d?.success&&authMode==='reset'){authMsg('Password reset ho gaya. Ab naye password se login karo.');authShow('login')}});document.getElementById('loginForm').addEventListener('submit',async e=>{e.preventDefault();let d=await authRequest('login',{email:document.getElementById('loginEmail').value.trim(),password:document.getElementById('loginPassword').value});if(d?.session){sessionStorage.setItem('dlh_session',d.session);document.getElementById('authGate').hidden=true;document.getElementById('appShell').hidden=false}});document.getElementById('resendOtp').addEventListener('click',async()=>{let d=await authRequest(authMode==='signup'?'signup/send-otp':'password/send-otp',{email:authEmail});if(d)authMsg('Naya OTP bhej diya gaya hai.')});authShow('login');
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
+import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, sendPasswordResetEmail, signOut, onAuthStateChanged, updateProfile } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCYWV8iq3N75fnkUfIeneublzgjIiYvTok",
+  authDomain: "dailylife-hub-1a218.firebaseapp.com",
+  projectId: "dailylife-hub-1a218",
+  storageBucket: "dailylife-hub-1a218.firebasestorage.app",
+  messagingSenderId: "1009907269886",
+  appId: "1:1009907269886:web:1a0fad87def7487eff25af",
+  measurementId: "G-5XFHY6TY28"
+};
+
+const firebaseApp = initializeApp(firebaseConfig);
+const auth = getAuth(firebaseApp);
+const authPanels = ['authLogin','authSignup','authForgot'];
+function authShow(mode) {
+  const ids = {login:'authLogin', signup:'authSignup', forgot:'authForgot'};
+  authPanels.forEach(id => document.getElementById(id).hidden = id !== ids[mode]);
+  document.getElementById('authMessage').classList.remove('show');
+}
+function authMsg(message) {
+  const el = document.getElementById('authMessage');
+  el.textContent = message;
+  el.classList.add('show');
+}
+function firebaseMessage(error) {
+  const messages = {
+    'auth/email-already-in-use':'Is email se account pehle se bana hua hai. Login karo.',
+    'auth/invalid-email':'Email address sahi enter karo.',
+    'auth/weak-password':'Password kam se kam 8 characters ka rakho.',
+    'auth/invalid-credential':'Email ya password galat hai.',
+    'auth/user-not-found':'Is email se account nahi mila. Pehle signup karo.',
+    'auth/too-many-requests':'Bahut attempts ho gaye. Thodi der baad try karo.',
+    'auth/network-request-failed':'Internet connection check karo aur dobara try karo.'
+  };
+  return messages[error.code] || error.message || 'Kuch problem hui. Dobara try karo.';
+}
+document.addEventListener('click', e => {
+  const mode = e.target?.dataset?.auth;
+  if (mode) authShow(mode);
+});
+
+document.getElementById('signupForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const name = document.getElementById('signupName').value.trim();
+  const email = document.getElementById('signupEmail').value.trim();
+  const password = document.getElementById('signupPassword').value;
+  const confirm = document.getElementById('signupConfirm').value;
+  if (password.length < 8 || password !== confirm) return authMsg('Password minimum 8 characters ka ho aur dono passwords match karein.');
+  try {
+    const credential = await createUserWithEmailAndPassword(auth, email, password);
+    await updateProfile(credential.user, { displayName: name });
+    await sendEmailVerification(credential.user);
+    await signOut(auth);
+    authShow('login');
+    authMsg('Verification email bhej diya hai. Inbox/Spam check karo, email verify karke login karo.');
+  } catch (error) { authMsg(firebaseMessage(error)); }
+});
+
+document.getElementById('loginForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const email = document.getElementById('loginEmail').value.trim();
+  const password = document.getElementById('loginPassword').value;
+  try {
+    const credential = await signInWithEmailAndPassword(auth, email, password);
+    await credential.user.reload();
+    if (!credential.user.emailVerified) {
+      await sendEmailVerification(credential.user);
+      await signOut(auth);
+      return authMsg('Email abhi verify nahi hua. Inbox/Spam mein verification link check karo; naya email bhi bhej diya hai.');
+    }
+    showWorkspace();
+  } catch (error) { authMsg(firebaseMessage(error)); }
+});
+
+document.getElementById('forgotForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const email = document.getElementById('forgotEmail').value.trim();
+  try {
+    await sendPasswordResetEmail(auth, email);
+    authShow('login');
+    authMsg('Password reset link email kar diya hai. Inbox/Spam check karo.');
+  } catch (error) { authMsg(firebaseMessage(error)); }
+});
+
+function showWorkspace() {
+  document.getElementById('authGate').hidden = true;
+  document.getElementById('appShell').hidden = false;
+}
+onAuthStateChanged(auth, async user => {
+  if (user) {
+    await user.reload();
+    if (user.emailVerified) showWorkspace();
+  }
+});
+document.getElementById('logoutBtn').addEventListener('click', async () => {
+  await signOut(auth);
+  document.getElementById('appShell').hidden = true;
+  document.getElementById('authGate').hidden = false;
+  authShow('login');
+});
 const $=id=>document.getElementById(id),get=(k,d)=>{try{return JSON.parse(localStorage.getItem('dlh_'+k))??d}catch{return d}},save=(k,v)=>localStorage.setItem('dlh_'+k,JSON.stringify(v)),cash=n=>'₹'+Number(n||0).toLocaleString('en-IN',{maximumFractionDigits:2}),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let expenses=get('expenses',[]),khata=get('khata',[]),tasks=get('tasks',[]),budget=get('budget',0),goal=get('goal',null),today=new Date().toISOString().slice(0,10);
 $('date').textContent=new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});['txDate','kdate'].forEach(x=>$(x).value=today);

@@ -1,11 +1,16 @@
 # DailyNest
 
-Static frontend for the DailyNest workspace. Includes dashboard, expense manager, digital khata, budget, tasks, calculator, PDF/image tools, quick tools, knowledge search, and authentication screens (login, sign-up, forgot password, OTP entry).
+Static DailyNest web app for GitHub Pages.
 
-## Important: OTP authentication is not live yet
-GitHub Pages serves static files only. The authentication UI is prepared to call a secure backend, but **does not send or verify real OTPs until the backend is deployed and configured**. Set `window.DAILY_LIFE_AUTH_ENDPOINT` to your backend base URL. Required POST routes: `/signup/send-otp`, `/signup/verify-otp`, `/login`, `/password/send-otp`, `/password/verify-otp`.
+## Firebase Authentication setup
+- Firebase Authentication → Sign-in method → Email/Password must be enabled.
+- Firebase Authentication → Settings → Authorized domains: add `thedailynest.github.io` if it is not already listed.
+- Signup creates a Firebase account and sends a verification link (Firebase Email/Password does not send a numeric OTP by default).
+- Login is allowed after email verification. Forgot password sends Firebase's password-reset link.
+- The Firebase web config is included in `app.js`; it is intended for browser apps. Protect data with Firebase Security Rules; never put service-account keys in this repository.
 
-The backend must securely hash passwords, generate random 6-digit OTPs, store only hashed OTPs, expire OTPs, rate-limit requests/attempts, verify email before account activation, and change passwords only after successful OTP verification. Never put Firebase Admin credentials or email provider secrets in GitHub code. A production implementation can use Firebase/Firestore plus trusted server functions and an email provider. Finance/task data is currently browser-local and not cloud-synced; per-user cloud storage needs authenticated user IDs and database security rules.
+## Current data storage
+Expense, khata, budget, savings goal and task data are still stored in this browser's localStorage. They are not yet synced to Firebase Cloud Firestore and do not automatically follow the user to another device.
 
 ## Deploy
-Upload all files to repository root and commit. GitHub Pages source: `main` / root.
+Upload `index.html`, `styles.css`, `app.js`, and this README to the repository root and commit. GitHub Pages should deploy from `main` / root.
