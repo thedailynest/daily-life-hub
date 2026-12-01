@@ -1,7 +1,6 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
 import { getFirestore, doc, getDoc, setDoc } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
 import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, sendPasswordResetEmail, signOut, onAuthStateChanged, updateProfile } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
-import emailjs from 'https://cdn.jsdelivr.net/npm/@emailjs/browser@4/+esm';
 
 // Add your EmailJS values here after creating an EmailJS email template.
 const EMAIL_ALERT = { serviceId: 'YOUR_EMAILJS_SERVICE_ID', templateId: 'YOUR_EMAILJS_TEMPLATE_ID', publicKey: 'YOUR_EMAILJS_PUBLIC_KEY' };
@@ -11,6 +10,7 @@ async function sendLoginAlert(user) {
   const now = new Date();
   const loginTime = now.toLocaleString('en-IN', { dateStyle: 'full', timeStyle: 'long' });
   const params = { to_email: user.email || '', login_email: user.email || '', app_name: 'DailyNest', login_time: loginTime, device_info: navigator.userAgent };
+  const { default: emailjs } = await import('https://cdn.jsdelivr.net/npm/@emailjs/browser@4/+esm');
   await emailjs.send(EMAIL_ALERT.serviceId, EMAIL_ALERT.templateId, params, { publicKey: EMAIL_ALERT.publicKey });
   return true;
 }
