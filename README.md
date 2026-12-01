@@ -9,9 +9,6 @@ Static DailyNest web app for GitHub Pages.
 - Login is allowed after email verification. Forgot password sends Firebase's password-reset link.
 - The Firebase web config is included in `app.js`; it is intended for browser apps. Protect data with Firebase Security Rules; never put service-account keys in this repository.
 
-## Current data storage
-Expense, khata, budget, savings goal and task data are still stored in this browser's localStorage. They are not yet synced to Firebase Cloud Firestore and do not automatically follow the user to another device.
-
 ## Deploy
 Upload `index.html`, `styles.css`, `app.js`, and this README to the repository root and commit. GitHub Pages should deploy from `main` / root.
 
@@ -39,3 +36,20 @@ service cloud.firestore {
 4. Open the website, log in with a verified email, and add a test expense. The first login copies existing data from that browser to Firestore if no cloud record exists yet.
 
 Note: existing browser data is initially migrated only from the browser/device used for the first login. Data already stored in another browser/device is not automatically merged. Use the same account to see the cloud data across devices.
+
+
+## My Profile
+The workspace includes a My Profile page where a signed-in user can view their email and update their display name. The display name is updated in Firebase Authentication and saved in the user's Firestore `users/{uid}/appData/main` document using merge mode, preserving finance data.
+
+
+## Login email alerts (EmailJS setup required once)
+DailyNest attempts to send an email alert after every successful, email-verified login. Login is not blocked if the email service is temporarily unavailable. The alert includes the login email, local date/time, and browser/device user-agent (not an IP address).
+
+1. Create a free account at https://www.emailjs.com/ and connect an email service.
+2. Create an Email Template. Set **To Email** to `{{to_email}}`. Suggested subject: `New DailyNest login`.
+3. Use these template variables in the email body: `{{app_name}}`, `{{login_email}}`, `{{login_time}}`, `{{device_info}}`.
+4. In EmailJS, copy the Service ID, Template ID, and Public Key.
+5. Open `app.js` and replace `YOUR_EMAILJS_SERVICE_ID`, `YOUR_EMAILJS_TEMPLATE_ID`, and `YOUR_EMAILJS_PUBLIC_KEY` in the `EMAIL_ALERT` object with your actual values. Commit the updated `app.js` to GitHub.
+6. Test by logging in with a verified account and check Inbox/Spam.
+
+EmailJS public key is designed for browser use; do not put private keys or email account passwords in `app.js`. Configure EmailJS allowed origins/domain restrictions for `thedailynest.github.io` where available.

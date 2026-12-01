@@ -1,6 +1,19 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
 import { getFirestore, doc, getDoc, setDoc } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
 import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, sendPasswordResetEmail, signOut, onAuthStateChanged, updateProfile } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
+import emailjs from 'https://cdn.jsdelivr.net/npm/@emailjs/browser@4/+esm';
+
+// Add your EmailJS values here after creating an EmailJS email template.
+const EMAIL_ALERT = { serviceId: 'YOUR_EMAILJS_SERVICE_ID', templateId: 'YOUR_EMAILJS_TEMPLATE_ID', publicKey: 'YOUR_EMAILJS_PUBLIC_KEY' };
+const emailAlertConfigured = () => Object.values(EMAIL_ALERT).every(v => v && !v.startsWith('YOUR_'));
+async function sendLoginAlert(user) {
+  if (!emailAlertConfigured()) { console.info('Login alert is not configured yet. See EMAIL-ALERT-SETUP.md.'); return false; }
+  const now = new Date();
+  const loginTime = now.toLocaleString('en-IN', { dateStyle: 'full', timeStyle: 'long' });
+  const params = { to_email: user.email || '', login_email: user.email || '', app_name: 'DailyNest', login_time: loginTime, device_info: navigator.userAgent };
+  await emailjs.send(EMAIL_ALERT.serviceId, EMAIL_ALERT.templateId, params, { publicKey: EMAIL_ALERT.publicKey });
+  return true;
+}
 
 const firebaseConfig = {
   apiKey: "AIzaSyCYWV8iq3N75fnkUfIeneublzgjIiYvTok",
@@ -72,6 +85,8 @@ document.getElementById('loginForm').addEventListener('submit', async e => {
       await signOut(auth);
       return authMsg('Email abhi verify nahi hua. Inbox/Spam mein verification link check karo; naya email bhi bhej diya hai.');
     }
+    try { await sendLoginAlert(credential.user); }
+    catch (mailError) { console.error('Login alert email failed:', mailError); }
     showWorkspace();
   } catch (error) { authMsg(firebaseMessage(error)); }
 });
@@ -92,10 +107,12 @@ function showWorkspace() {
 }
 let cloudReady = false;
 let cloudUserId = null;
+let activeUser = null;
 let cloudSaveQueue = Promise.resolve();
 
 async function loadUserCloudData(user) {
   cloudReady = false;
+  activeUser = user;
   cloudUserId = user.uid;
   try {
     const ref = doc(db, 'users', user.uid, 'appData', 'main');
@@ -114,6 +131,7 @@ async function loadUserCloudData(user) {
       await setDoc(ref, { expenses, khata, tasks, budget, goal, updatedAt: new Date().toISOString() });
     }
     cloudReady = true;
+    renderProfile(user);
     render();
     showWorkspace();
   } catch (error) {
@@ -130,6 +148,7 @@ onAuthStateChanged(auth, async user => {
   } else {
     cloudReady = false;
     cloudUserId = null;
+    activeUser = null;
   }
 });
 document.getElementById('logoutBtn').addEventListener('click', async () => {
@@ -138,6 +157,35 @@ document.getElementById('logoutBtn').addEventListener('click', async () => {
   document.getElementById('authGate').hidden = false;
   authShow('login');
 });
+
+function renderProfile(user = activeUser) {
+  if (!user) return;
+  const name = user.displayName || (user.email ? user.email.split('@')[0] : 'DailyNest User');
+  $('profileName').value = name;
+  $('profileEmail').value = user.email || '';
+  $('profileHeading').textContent = name;
+  $('profileAvatar').textContent = name.trim().charAt(0).toUpperCase() || 'D';
+}
+$('profileForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  if (!activeUser || !cloudUserId) return;
+  const name = $('profileName').value.trim();
+  if (!name) { $('profileStatus').textContent = 'Please enter your name.'; return; }
+  const button = $('profileForm').querySelector('button[type="submit"]');
+  button.disabled = true;
+  $('profileStatus').textContent = 'Saving profile…';
+  try {
+    await updateProfile(activeUser, { displayName: name });
+    const ref = doc(db, 'users', activeUser.uid, 'appData', 'main');
+    await setDoc(ref, { profile: { displayName: name, email: activeUser.email || '', updatedAt: new Date().toISOString() } }, { merge: true });
+    renderProfile(activeUser);
+    $('profileStatus').textContent = 'Profile successfully saved to your DailyNest account.';
+  } catch (error) {
+    console.error('Profile save failed:', error);
+    $('profileStatus').textContent = 'Profile save nahi hua. Internet connection check karke dobara try karo.';
+  } finally { button.disabled = false; }
+});
+$('profileLogout').addEventListener('click', () => $('logoutBtn').click());
 const $=id=>document.getElementById(id),get=(k,d)=>{try{return JSON.parse(localStorage.getItem('dlh_'+k))??d}catch{return d}},save=(k,v)=>localStorage.setItem('dlh_'+k,JSON.stringify(v)),cash=n=>'₹'+Number(n||0).toLocaleString('en-IN',{maximumFractionDigits:2}),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let expenses=get('expenses',[]),khata=get('khata',[]),tasks=get('tasks',[]),budget=get('budget',0),goal=get('goal',null),today=new Date().toISOString().slice(0,10);
 $('date').textContent=new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});['txDate','kdate'].forEach(x=>$(x).value=today);
@@ -155,7 +203,7 @@ function persist(){
     const payload = { expenses, khata, tasks, budget, goal, updatedAt: new Date().toISOString() };
     const ref = doc(db, 'users', cloudUserId, 'appData', 'main');
     cloudSaveQueue = cloudSaveQueue
-      .then(() => setDoc(ref, payload))
+      .then(() => setDoc(ref, payload, { merge: true }))
       .catch(error => {
         console.error('Firestore save failed:', error);
         authMsg('Data device par save hai, lekin cloud sync mein dikkat aayi. Internet/Firestore Rules check karo.');
