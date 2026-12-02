@@ -107,6 +107,80 @@ function showWorkspace() {
 
 // Initialize shared helpers and app state before auth callbacks or profile handlers use them.
 const $=id=>document.getElementById(id),get=(k,d)=>{try{return JSON.parse(localStorage.getItem('dlh_'+k))??d}catch{return d}},save=(k,v)=>localStorage.setItem('dlh_'+k,JSON.stringify(v)),cash=n=>'₹'+Number(n||0).toLocaleString('en-IN',{maximumFractionDigits:2}),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// Calculator controls are wired immediately after the shared helpers are created.
+// This keeps them active even if a later dashboard render encounters unrelated data.
+const dnUnitSets = {
+  length: { Meter:1, Kilometer:1000, Centimeter:0.01, Millimeter:0.001, Mile:1609.344, Foot:0.3048, Inch:0.0254 },
+  weight: { Kilogram:1, Gram:0.001, Milligram:0.000001, Pound:0.45359237, Ounce:0.028349523125 },
+  volume: { Liter:1, Milliliter:0.001, 'Cubic meter':1000, Gallon:3.785411784, Cup:0.2365882365 }
+};
+function dnRefreshUnitChoices() {
+  const category = $('unitCategory').value;
+  const units = category === 'temperature' ? ['Celsius','Fahrenheit','Kelvin'] : Object.keys(dnUnitSets[category] || {});
+  ['unitFrom','unitTo'].forEach((id,index) => {
+    $(id).innerHTML = units.map((unit,i) => `<option value="${unit}" ${i === (index === 0 ? 0 : Math.min(1,units.length-1)) ? 'selected' : ''}>${unit}</option>`).join('');
+  });
+}
+$('unitCategory').addEventListener('change', dnRefreshUnitChoices);
+dnRefreshUnitChoices();
+$('unitBtn').addEventListener('click', () => {
+  const value = Number($('unitValue').value), category = $('unitCategory').value;
+  const from = $('unitFrom').value, to = $('unitTo').value;
+  if ($('unitValue').value.trim() === '' || !Number.isFinite(value)) { $('unitResult').textContent = 'Please enter a valid number.'; return; }
+  let result;
+  if (category === 'temperature') {
+    const celsius = from === 'Celsius' ? value : from === 'Fahrenheit' ? (value-32)*5/9 : value-273.15;
+    result = to === 'Celsius' ? celsius : to === 'Fahrenheit' ? celsius*9/5+32 : celsius+273.15;
+  } else {
+    const factors = dnUnitSets[category];
+    if (!factors || !factors[from] || !factors[to]) { $('unitResult').textContent = 'Please choose valid units.'; return; }
+    result = value * factors[from] / factors[to];
+  }
+  $('unitResult').textContent = `${value} ${from} = ${Number(result.toFixed(8)).toLocaleString('en-IN')} ${to}`;
+});
+$('sipBtn').addEventListener('click', () => {
+  const monthly = Number($('sipMonthly').value), annualRate = Number($('sipRate').value), years = Number($('sipYears').value);
+  if (!(monthly > 0) || annualRate < 0 || !(years > 0) || ![monthly,annualRate,years].every(Number.isFinite)) {
+    $('sipResult').textContent = 'Please enter a monthly amount above 0, a non-negative return rate, and a period above 0.';
+    return;
+  }
+  const months = Math.round(years*12), monthlyRate = annualRate/1200;
+  const invested = monthly*months;
+  const estimated = monthlyRate === 0 ? invested : monthly * ((Math.pow(1+monthlyRate,months)-1)/monthlyRate);
+  $('sipResult').innerHTML = `<strong>Estimated value: ${cash(estimated)}</strong><br>Invested amount: ${cash(invested)}<br>Estimated gains: ${cash(estimated-invested)}`;
+});
+$('fxBtn').addEventListener('click', async () => {
+  const amount = Number($('fxAmount').value), from = $('fxFrom').value, to = $('fxTo').value, output = $('fxResult');
+  if ($('fxAmount').value.trim() === '' || !Number.isFinite(amount) || amount < 0) { output.textContent = 'Please enter a valid amount.'; return; }
+  if (from === to) { output.textContent = `${amount.toLocaleString()} ${from} = ${amount.toLocaleString()} ${to}`; return; }
+  output.textContent = 'Fetching latest exchange rate…';
+  $('fxBtn').disabled = true;
+  try {
+    let data = null, lastError = null;
+    const urls = [
+      `https://api.frankfurter.dev/v1/latest?base=${encodeURIComponent(from)}&symbols=${encodeURIComponent(to)}`,
+      `https://api.frankfurter.app/latest?from=${encodeURIComponent(from)}&to=${encodeURIComponent(to)}`
+    ];
+    for (const url of urls) {
+      try {
+        const response = await fetch(url, { headers: { 'Accept':'application/json' } });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const json = await response.json();
+        const rate = Number(json.rates && json.rates[to]);
+        if (!Number.isFinite(rate) || rate <= 0) throw new Error('Rate missing');
+        data = { rate, date: json.date || 'latest' };
+        break;
+      } catch (error) { lastError = error; }
+    }
+    if (!data) throw lastError || new Error('Rate unavailable');
+    output.textContent = `${amount.toLocaleString()} ${from} = ${(amount*data.rate).toLocaleString('en-IN',{maximumFractionDigits:4})} ${to} · 1 ${from} = ${data.rate} ${to} · ${data.date}`;
+  } catch (error) {
+    console.error('DailyNest currency conversion failed:', error);
+    output.textContent = 'Live exchange rate could not be loaded. Check internet and try again; unit and SIP calculators work offline.';
+  } finally { $('fxBtn').disabled = false; }
+});
+
 let expenses=get('expenses',[]),khata=get('khata',[]),tasks=get('tasks',[]),budget=get('budget',0),goal=get('goal',null),today=new Date().toISOString().slice(0,10);
 
 let cloudReady = false;
@@ -419,14 +493,4 @@ render();
 
 // DailyNest calculator upgrades: currency, units, SIP and OCR-to-Word.
 $('khataForm').onsubmit=e=>{e.preventDefault();const amount=Number($('kamount').value);if(!Number.isFinite(amount)||amount<=0){$('kamount').setCustomValidity('Amount 0 se bada hona chahiye.');$('kamount').reportValidity();$('kamount').setCustomValidity('');return;}khata.push({id:Date.now(),name:$('person').value,amount,type:$('ktype').value,date:$('kdate').value,note:$('knote').value,settled:false});e.target.reset();$('kdate').value=today;persist()};
-const unitSets={
- length:{Meter:1,Kilometer:1000,Centimeter:.01,Millimeter:.001,Mile:1609.344,Foot:.3048,Inch:.0254},
- weight:{Kilogram:1,Gram:.001,Milligram:.000001,Pound:.45359237,Ounce:.028349523125},
- volume:{Liter:1,Milliliter:.001,'Cubic meter':1000,Gallon:3.785411784,Cup:.2365882365}
-};
-function refreshUnitChoices(){const cat=$('unitCategory').value,units=cat==='temperature'?['Celsius','Fahrenheit','Kelvin']:Object.keys(unitSets[cat]);['unitFrom','unitTo'].forEach((id,i)=>$(id).innerHTML=units.map(u=>`<option ${((i===0&&u===units[0])||(i===1&&u===units[1]))?'selected':''}>${u}</option>`).join(''));}
-$('unitCategory').onchange=refreshUnitChoices;refreshUnitChoices();
-$('unitBtn').onclick=()=>{const v=Number($('unitValue').value),cat=$('unitCategory').value,from=$('unitFrom').value,to=$('unitTo').value;if(!Number.isFinite(v))return $('unitResult').textContent='Valid value enter karein.';let out;if(cat==='temperature'){let c=from==='Celsius'?v:from==='Fahrenheit'?(v-32)*5/9:v-273.15;out=to==='Celsius'?c:to==='Fahrenheit'?c*9/5+32:c+273.15;}else out=v*unitSets[cat][from]/unitSets[cat][to];$('unitResult').textContent=`${v} ${from} = ${Number(out.toFixed(8)).toLocaleString()} ${to}`;};
-$('fxBtn').onclick=async()=>{const amount=Number($('fxAmount').value),from=$('fxFrom').value,to=$('fxTo').value,out=$('fxResult');if(!Number.isFinite(amount)||amount<0){out.textContent='Valid amount enter karein.';return;}out.textContent='Live rate fetch ho raha hai…';try{if(from===to){out.textContent=`${amount} ${from} = ${amount.toLocaleString()} ${to}`;return;}const r=await fetch(`https://api.frankfurter.app/latest?from=${encodeURIComponent(from)}&to=${encodeURIComponent(to)}`);if(!r.ok)throw Error('rate unavailable');const d=await r.json(),rate=d.rates[to];out.textContent=`${amount.toLocaleString()} ${from} = ${(amount*rate).toLocaleString(undefined,{maximumFractionDigits:4})} ${to} · Rate: 1 ${from} = ${rate} ${to} · ${d.date}`;}catch{out.textContent='Currency rate abhi nahi mil paaya. Internet connection check karke dobara try karein.';}};
-$('sipBtn').onclick=()=>{const p=Number($('sipMonthly').value),annual=Number($('sipRate').value),years=Number($('sipYears').value),n=years*12;if(!(p>0&&annual>=0&&years>0&&Number.isFinite(n)))return $('sipResult').textContent='Valid values enter karein.';const r=annual/1200,fv=r===0?p*n:p*((Math.pow(1+r,n)-1)/r)*(1+r),invested=p*n,gain=fv-invested;$('sipResult').innerHTML=`<strong>Estimated value: ${cash(fv)}</strong><br>Invested amount: ${cash(invested)}<br>Estimated gains: ${cash(gain)}`;};
 $('imageWord').onclick=async()=>{const file=$('toWord').files[0],status=$('wordStatus'),area=$('ocrText');if(!file)return alert('Pehle image select karein.');status.textContent='OCR engine load ho raha hai…';$('imageWord').disabled=true;try{if(!window.Tesseract){await new Promise((resolve,reject)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';sc.onload=resolve;sc.onerror=reject;document.head.appendChild(sc);});}const result=await Tesseract.recognize(file,'eng',{logger:m=>{if(m.status==='recognizing text')status.textContent=`Text read ho raha hai… ${Math.round((m.progress||0)*100)}%`;}});const textOut=(result.data.text||'').trim();area.value=textOut;if(!textOut)throw Error('Image se text nahi mila.');const html='<!doctype html><html><head><meta charset="utf-8"></head><body><h2>DailyNest OCR Text</h2><pre style="white-space:pre-wrap;font-family:Calibri,Arial">'+textOut.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))+'</pre></body></html>';const blob=new Blob([html],{type:'application/msword'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=(file.name.replace(/\.[^.]+$/,'')||'image-text')+'.doc';a.click();URL.revokeObjectURL(url);status.textContent='Text extract ho gaya aur Word-compatible .doc file download hui. Please spelling/layout check kar lein.';}catch(err){console.error(err);status.textContent='OCR complete nahi hua. Internet check karein aur clear printed-text image try karein.';}finally{$('imageWord').disabled=false;}};

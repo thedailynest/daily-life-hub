@@ -13,3 +13,10 @@ Important:
 - Image OCR supports English in this build; review the extracted text and formatting.
 - Image-to-PDF opens the browser print dialog; select Save as PDF.
 - The broader 19-feature expansion and a secure Owner Panel are NOT included in this package. Secure owner controls require server-enforced authorization / Firestore rules and must not be simulated with a client-side email check. UPI auto-tracking and other API-dependent functions also require real provider integrations.
+
+
+## Calculator interaction fix
+- Wired Currency Exchange, Unit Conversion, and SIP Calculator controls immediately after shared DOM helpers initialize.
+- Removed later duplicate handlers that could override the working controls.
+- Added clearer validation and a second exchange-rate endpoint fallback. Currency rates still require internet; Unit and SIP calculations run offline.
+- No Firebase collections, user document paths, or stored data fields were changed.
