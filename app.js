@@ -87,7 +87,6 @@ document.getElementById('loginForm').addEventListener('submit', async e => {
     }
     try { await sendLoginAlert(credential.user); }
     catch (mailError) { console.error('Login alert email failed:', mailError); }
-    showWorkspace();
   } catch (error) { authMsg(firebaseMessage(error)); }
 });
 
@@ -132,8 +131,10 @@ async function loadUserCloudData(user) {
       save('expenses', expenses); save('khata', khata); save('tasks', tasks);
       save('budget', budget); save('goal', goal);
     } else {
-      // First login on this device: copy existing browser data to the user's cloud.
-      await setDoc(ref, { expenses, khata, tasks, budget, goal, updatedAt: new Date().toISOString() });
+      // Never copy shared browser storage into a new account: it may belong to another user.
+      expenses = []; khata = []; tasks = []; budget = 0; goal = null;
+      save('expenses', expenses); save('khata', khata); save('tasks', tasks);
+      save('budget', budget); save('goal', goal);
     }
     cloudReady = true;
     renderProfile(user);
@@ -191,6 +192,53 @@ $('profileForm').addEventListener('submit', async e => {
   } finally { button.disabled = false; }
 });
 $('profileLogout').addEventListener('click', () => $('logoutBtn').click());
+
+function currentBackupData() {
+  return { expenses, khata, tasks, budget, goal };
+}
+function downloadJsonBackup(data, suffix='backup') {
+  const backup = { app: 'DailyNest', schemaVersion: 1, userUid: activeUser.uid, exportedAt: new Date().toISOString(), data };
+  const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `dailynest-${suffix}-${new Date().toISOString().slice(0,10)}.json`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+$('downloadBackup').addEventListener('click', async () => {
+  const status = $('backupStatus');
+  if (!activeUser || !cloudReady || !cloudUserId) { status.textContent = 'Pehle login aur cloud data load hone dein.'; return; }
+  try {
+    await cloudSaveQueue;
+    const snap = await getDoc(doc(db, 'users', cloudUserId, 'appData', 'main'));
+    if (snap.exists()) {
+      const d = snap.data();
+      downloadJsonBackup({ expenses: Array.isArray(d.expenses) ? d.expenses : [], khata: Array.isArray(d.khata) ? d.khata : [], tasks: Array.isArray(d.tasks) ? d.tasks : [], budget: Number(d.budget || 0), goal: d.goal || null });
+    } else downloadJsonBackup(currentBackupData());
+    status.textContent = 'Backup download ho gaya. File ko safe jagah par rakhna.';
+  } catch (error) { console.error(error); status.textContent = 'Backup nahi ban paya. Internet aur Firestore access check karo.'; }
+});
+$('restoreBackup').addEventListener('click', async () => {
+  const status = $('restoreStatus');
+  const file = $('backupFile').files?.[0];
+  if (!activeUser || !cloudReady || !cloudUserId) { status.textContent = 'Pehle login aur cloud data load hone dein.'; return; }
+  if (!file) { status.textContent = 'Pehle JSON backup file select karo.'; return; }
+  try {
+    const parsed = JSON.parse(await file.text());
+    const d = parsed?.data;
+    const valid = parsed?.app === 'DailyNest' && parsed?.schemaVersion === 1 && parsed?.userUid === activeUser.uid && d && Array.isArray(d.expenses) && Array.isArray(d.khata) && Array.isArray(d.tasks) && Number.isFinite(Number(d.budget)) && (d.goal === null || (typeof d.goal === 'object' && d.goal !== null));
+    if (!valid) { status.textContent = 'Backup invalid hai ya kisi doosre account ka hai. Current data change nahi hua.'; return; }
+    if (!confirm('Restore se current Expenses, Khata, Tasks, Budget aur Goal replace honge. Pehle current data ki safety copy download hogi. Kya continue karein?')) return;
+    await cloudSaveQueue;
+    downloadJsonBackup(currentBackupData(), 'before-restore-safety-copy');
+    const restored = { expenses: d.expenses, khata: d.khata, tasks: d.tasks, budget: Number(d.budget), goal: d.goal, updatedAt: new Date().toISOString() };
+    await setDoc(doc(db, 'users', cloudUserId, 'appData', 'main'), restored, { merge: true });
+    expenses = d.expenses; khata = d.khata; tasks = d.tasks; budget = Number(d.budget); goal = d.goal;
+    save('expenses', expenses); save('khata', khata); save('tasks', tasks); save('budget', budget); save('goal', goal);
+    render(); status.textContent = 'Backup successfully restore ho gaya. Current data ki safety copy bhi download hui.';
+  } catch (error) { console.error(error); status.textContent = 'Restore fail hua. Current data ko change nahi kiya gaya ho sakta hai; console/error check karein.'; }
+});
 $('date').textContent=new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});['txDate','kdate'].forEach(x=>$(x).value=today);
 function nav(id){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('[data-view]').forEach(x=>x.classList.toggle('active',x.dataset.view===id));$('page').textContent=document.querySelector(`[data-view="${id}"]`)?.textContent.trim()||id;$('sidebar').classList.remove('open');window.scrollTo(0,0)}
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>nav(b.dataset.view));document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>nav(b.dataset.go));$('menu').onclick=()=>$('sidebar').classList.toggle('open');
