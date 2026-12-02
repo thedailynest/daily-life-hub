@@ -217,7 +217,6 @@ async function loadUserCloudData(user) {
     renderProfile(user);
     render();
     showWorkspace();
-    ensureDailyAutoBackup();
   } catch (error) {
     console.error('Firestore load failed:', error);
     authMsg('Cloud data load nahi ho paya. Firestore Rules aur internet check karo, phir dobara login karo.');
@@ -272,7 +271,7 @@ $('profileForm').addEventListener('submit', async e => {
 $('profileLogout').addEventListener('click', () => $('logoutBtn').click());
 
 function currentBackupData() {
-  return { expenses, khata, tasks, budget, goal };
+  return { expenses, khata, tasks, budget, goal, dailynestExtra: (typeof dnExtra !== 'undefined' ? dnExtra : {}) };
 }
 function setAutoBackupStatus(message, isError = false) {
   const el = $('autoBackupStatus');
@@ -407,7 +406,7 @@ $('downloadBackup').addEventListener('click', async () => {
     let data = currentBackupData();
     if (snap.exists()) {
       const d = snap.data();
-      data = { expenses: Array.isArray(d.expenses) ? d.expenses : [], khata: Array.isArray(d.khata) ? d.khata : [], tasks: Array.isArray(d.tasks) ? d.tasks : [], budget: Number(d.budget || 0), goal: d.goal || null };
+      data = { expenses: Array.isArray(d.expenses) ? d.expenses : [], khata: Array.isArray(d.khata) ? d.khata : [], tasks: Array.isArray(d.tasks) ? d.tasks : [], budget: Number(d.budget || 0), goal: d.goal || null, ...(d.dailynestExtra && typeof d.dailynestExtra === 'object' ? { dailynestExtra: d.dailynestExtra } : {}) };
     }
     const result = downloadJsonBackup(data);
     status.textContent = `Backup download ho gaya: ${result.fileName} · ${readableDate(result.createdAt)}. File ko safe jagah par rakho.`;
@@ -436,9 +435,9 @@ $('restoreBackup').addEventListener('click', async () => {
   try {
     await cloudSaveQueue;
     const safety = downloadJsonBackup(currentBackupData(), 'before-restore-safety-copy');
-    const restored = { expenses: d.expenses, khata: d.khata, tasks: d.tasks, budget: Number(d.budget), goal: d.goal, updatedAt: new Date().toISOString() };
+    const restored = { expenses: d.expenses, khata: d.khata, tasks: d.tasks, budget: Number(d.budget), goal: d.goal, ...(d.dailynestExtra && typeof d.dailynestExtra === 'object' ? { dailynestExtra: d.dailynestExtra } : {}), updatedAt: new Date().toISOString() };
     await setDoc(doc(db, 'users', cloudUserId, 'appData', 'main'), restored, { merge: true });
-    expenses = d.expenses; khata = d.khata; tasks = d.tasks; budget = Number(d.budget); goal = d.goal;
+    expenses = d.expenses; khata = d.khata; tasks = d.tasks; budget = Number(d.budget); goal = d.goal; if (d.dailynestExtra && typeof dnExtra !== 'undefined') { Object.keys(dnExtra).forEach(k => dnExtra[k] = Array.isArray(d.dailynestExtra[k]) ? d.dailynestExtra[k] : []); }
     save('expenses', expenses); save('khata', khata); save('tasks', tasks); save('budget', budget); save('goal', goal);
     render();
     scheduleAutomaticBackup();
@@ -494,3 +493,191 @@ render();
 // DailyNest calculator upgrades: currency, units, SIP and OCR-to-Word.
 $('khataForm').onsubmit=e=>{e.preventDefault();const amount=Number($('kamount').value);if(!Number.isFinite(amount)||amount<=0){$('kamount').setCustomValidity('Amount 0 se bada hona chahiye.');$('kamount').reportValidity();$('kamount').setCustomValidity('');return;}khata.push({id:Date.now(),name:$('person').value,amount,type:$('ktype').value,date:$('kdate').value,note:$('knote').value,settled:false});e.target.reset();$('kdate').value=today;persist()};
 $('imageWord').onclick=async()=>{const file=$('toWord').files[0],status=$('wordStatus'),area=$('ocrText');if(!file)return alert('Pehle image select karein.');status.textContent='OCR engine load ho raha hai…';$('imageWord').disabled=true;try{if(!window.Tesseract){await new Promise((resolve,reject)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';sc.onload=resolve;sc.onerror=reject;document.head.appendChild(sc);});}const result=await Tesseract.recognize(file,'eng',{logger:m=>{if(m.status==='recognizing text')status.textContent=`Text read ho raha hai… ${Math.round((m.progress||0)*100)}%`;}});const textOut=(result.data.text||'').trim();area.value=textOut;if(!textOut)throw Error('Image se text nahi mila.');const html='<!doctype html><html><head><meta charset="utf-8"></head><body><h2>DailyNest OCR Text</h2><pre style="white-space:pre-wrap;font-family:Calibri,Arial">'+textOut.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))+'</pre></body></html>';const blob=new Blob([html],{type:'application/msword'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=(file.name.replace(/\.[^.]+$/,'')||'image-text')+'.doc';a.click();URL.revokeObjectURL(url);status.textContent='Text extract ho gaya aur Word-compatible .doc file download hui. Please spelling/layout check kar lein.';}catch(err){console.error(err);status.textContent='OCR complete nahi hua. Internet check karein aur clear printed-text image try karein.';}finally{$('imageWord').disabled=false;}};
+
+// ===== DailyNest expansion: Student Zone + additional productivity features =====
+const DN_OWNER_UID = 'OsPh1HAVzIfwTkxg4A9YyC0Jwxp1';
+let dnExtra = {
+  upi: [], shopping: [], categoryBudgets: [], bills: [], study: [], exams: [], attendance: [], scholarships: [], lectures: []
+};
+let dnVacancySites = [];
+let dnCurrentLecture = null;
+function dnSaveExtra() {
+  Object.keys(dnExtra).forEach(k => save('extra_'+k, dnExtra[k]));
+  if (cloudReady && cloudUserId) {
+    const ref = doc(db, 'users', cloudUserId, 'appData', 'main');
+    cloudSaveQueue = cloudSaveQueue.then(() => setDoc(ref, { dailynestExtra: dnExtra, updatedAt: new Date().toISOString() }, { merge: true }))
+      .catch(err => { console.error('Extra feature cloud save failed', err); alert('Data device par save hai, lekin cloud sync nahi hua. Firebase Rules check karein.'); });
+  }
+  dnRenderExtra();
+}
+async function dnLoadVacancySites() {
+  try {
+    const snap = await getDoc(doc(db, 'publicSettings', 'studentVacancySites'));
+    dnVacancySites = snap.exists() && Array.isArray(snap.data().sites) ? snap.data().sites : [];
+  } catch (err) {
+    console.warn('Vacancy directory could not load:', err);
+    dnVacancySites = [];
+    $('vacancyList').innerHTML = '<article class="panel">Vacancy links load nahi hue. Firebase Rules publish hain ya nahi, check karein.</article>';
+  }
+  dnRenderVacancies();
+}
+function dnIsOwner() { return !!activeUser && activeUser.uid === DN_OWNER_UID; }
+function dnRenderVacancies() {
+  const groups = ['Government Jobs','Private Jobs','Internships','Results & Admit Cards','Scholarships'];
+  $('vacancyList').innerHTML = dnVacancySites.length ? groups.map(group => {
+    const rows = dnVacancySites.filter(x => x.category === group && x.active !== false);
+    return rows.length ? `<article class="panel"><h2>${esc(group)}</h2>${rows.map(x => `<a class="resource" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><strong>${esc(x.title)}</strong><br><span class="muted">${esc(x.description||'Open official website')}</span> ↗</a>`).join('')}</article>` : '';
+  }).join('') || '<article class="panel">Abhi koi active vacancy website add nahi hai.</article>' : '<article class="panel">Abhi owner ne website links add nahi kiye hain.</article>';
+  if ($('ownerNav')) {
+    $('ownerNav').hidden = !dnIsOwner(); $('ownerNavLabel').hidden = !dnIsOwner();
+  }
+  if (dnIsOwner()) dnRenderOwnerVacancies();
+}
+function dnRenderOwnerVacancies() {
+  if (!$('ownerVacancyRows')) return;
+  $('ownerVacancyRows').innerHTML = dnVacancySites.length ? dnVacancySites.map((x,i)=>`<div class="resource"><strong>${esc(x.title)}</strong> · ${esc(x.category)} · ${x.active===false?'Inactive':'Active'}<br><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.url)}</a><div class="inline" style="margin-top:8px"><button class="secondary" data-vac-edit="${i}">Edit</button><button class="secondary" data-vac-toggle="${i}">${x.active===false?'Activate':'Deactivate'}</button><button class="delete" data-vac-delete="${i}">Delete</button></div></div>`).join('') : 'No website links added yet.';
+}
+function dnRenderExtra() {
+  // Person-wise khata view
+  const people = [...new Set(khata.map(x=>x.name).filter(Boolean))].sort();
+  const selected = $('khataPersonFilter').value;
+  $('khataPersonFilter').innerHTML = '<option value="">All people</option>' + people.map(n=>`<option value="${esc(n)}" ${selected===n?'selected':''}>${esc(n)}</option>`).join('');
+  const kh = khata.filter(x=>!selected || x.name===selected);
+  $('khataPersonRows').innerHTML = kh.length ? kh.map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.date)}</td><td>${esc(x.note||'')}</td><td>${x.type==='receive'?'They owe me':'I owe them'}</td><td>${cash(x.amount)}</td><td>${x.settled?'Settled':'Pending'}</td></tr>`).join('') : '<tr><td colspan="6" class="empty">No records found.</td></tr>';
+  const receive=kh.filter(x=>x.type==='receive'&&!x.settled).reduce((s,x)=>s+x.amount,0), pay=kh.filter(x=>x.type==='pay'&&!x.settled).reduce((s,x)=>s+x.amount,0);
+  $('khataPersonSummary').innerHTML = `<article><small>Pending to receive</small><strong>${cash(receive)}</strong></article><article><small>Pending to pay</small><strong>${cash(pay)}</strong></article>`;
+  // UPI tracker
+  $('upiRows').innerHTML = dnExtra.upi.length ? dnExtra.upi.slice().reverse().map(x=>`<tr><td>${esc(x.date)}</td><td>${esc(x.person)}</td><td>${x.type==='income'?'Received':'Paid'}</td><td>${cash(x.amount)}</td><td>${esc(x.ref||'—')}</td><td>${esc(x.status)}</td><td><button class="delete" data-upi-delete="${x.id}">Delete</button></td></tr>`).join('') : '<tr><td colspan="7" class="empty">No UPI transactions yet.</td></tr>';
+  // Smart shopping: group product names case-insensitively and compare entered store prices.
+  const shopGroups = new Map();
+  dnExtra.shopping.forEach(x => { const key=String(x.name||'').trim().toLowerCase(); if(!key)return; if(!shopGroups.has(key))shopGroups.set(key,[]); shopGroups.get(key).push(x); });
+  const allShopGroups=[...shopGroups.values()];
+  const allPrices=dnExtra.shopping.map(x=>Number(x.price)).filter(x=>Number.isFinite(x)&&x>0);
+  const lowestOverall=allPrices.length?Math.min(...allPrices):null;
+  const savings=allShopGroups.reduce((sum,items)=>{const ps=items.map(x=>Number(x.price)).filter(x=>x>0);return sum+(ps.length>1?Math.max(...ps)-Math.min(...ps):0);},0);
+  if($('shopProductCount')) $('shopProductCount').textContent=String(allShopGroups.length);
+  if($('shopEntryCount')) $('shopEntryCount').textContent=String(dnExtra.shopping.length);
+  if($('shopLowest')) $('shopLowest').textContent=lowestOverall===null?'—':cash(lowestOverall);
+  if($('shopSaving')) $('shopSaving').textContent=savings?cash(savings):'—';
+  const shopQuery=($('shopSearch')?.value||'').trim().toLowerCase();
+  const visibleShopGroups=allShopGroups.filter(items=>String(items[0].name||'').toLowerCase().includes(shopQuery));
+  if($('shopResultCount')) $('shopResultCount').textContent=`${visibleShopGroups.length} product${visibleShopGroups.length===1?'':'s'}`;
+  $('shoppingRows').innerHTML=visibleShopGroups.length?visibleShopGroups.map(items=>{const sorted=items.slice().sort((a,b)=>Number(a.price)-Number(b.price));const min=Number(sorted[0].price),max=Math.max(...sorted.map(x=>Number(x.price)||0));return `<div class="resource shop-product"><div class="panel-head"><strong>${esc(items[0].name)}</strong><span class="detail-ok">Lowest: ${cash(min)}</span></div><p class="muted">${items.length} store price${items.length===1?'':'s'} saved${items.length>1?` · Difference: ${cash(max-min)}`:''}</p><div class="shop-price-list">${sorted.map((x,i)=>`<div class="shop-price-row"><div><strong>${esc(x.store)}</strong>${/^https?:\/\//i.test(String(x.url||''))?`<br><a target="_blank" rel="noopener noreferrer" href="${esc(x.url)}">View product ↗</a>`:''}</div><div class="shop-price-value">${cash(x.price)}${i===0?'<small class="detail-ok">Best entered price</small>':''}</div><button class="delete" data-shop-delete="${x.id}" aria-label="Delete price from ${esc(x.store)}">Delete</button></div>`).join('')}</div></div>`}).join(''):'<p class="muted">'+(dnExtra.shopping.length?'No matching products.':'No products added yet. Add your first product price above.')+'</p>';
+  const cbMonth=today.slice(0,7); $('categoryBudgetRows').innerHTML=dnExtra.categoryBudgets.length?dnExtra.categoryBudgets.map(x=>{const spent=expenses.filter(e=>e.type==='expense'&&e.category===x.category&&String(e.date||'').startsWith(cbMonth)).reduce((s,e)=>s+Number(e.amount||0),0),pct=x.limit?Math.min(100,spent/x.limit*100):0;return `<div class="resource"><strong>${esc(x.category)}</strong> · ${cash(spent)} / ${cash(x.limit)} <div class="progress"><span style="width:${pct}%"></span></div><small>${spent>x.limit?'Limit exceeded by '+cash(spent-x.limit):cash(x.limit-spent)+' remaining'}</small> <button class="delete" data-catbudget-delete="${x.id}">Delete</button></div>`}).join(''):'No category limits set.';
+  $('billRows').innerHTML = dnExtra.bills.length ? dnExtra.bills.slice().sort((a,b)=>a.due.localeCompare(b.due)).map(x=>`<div class="resource"><strong>${esc(x.name)}</strong> · ${cash(x.amount)} · Due ${esc(x.due)} · ${esc(x.category)} <button class="delete" data-bill-delete="${x.id}">Delete</button></div>`).join('') : 'No reminders added.';
+  // Financial report
+  const month=$('reportMonth').value || new Date().toISOString().slice(0,7), monthExpenses=expenses.filter(x=>String(x.date||'').startsWith(month));
+  const income=monthExpenses.filter(x=>x.type==='income').reduce((s,x)=>s+Number(x.amount||0),0), spend=monthExpenses.filter(x=>x.type==='expense').reduce((s,x)=>s+Number(x.amount||0),0);
+  $('reportSummary').innerHTML=`<article><small>Income</small><strong>${cash(income)}</strong></article><article><small>Expenses</small><strong>${cash(spend)}</strong></article><article><small>Net</small><strong>${cash(income-spend)}</strong></article>`;
+  const cats={}; monthExpenses.filter(x=>x.type==='expense').forEach(x=>cats[x.category||'Other']=(cats[x.category||'Other']||0)+Number(x.amount||0));
+  $('reportCategories').innerHTML=Object.entries(cats).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<p>${esc(k)}: <strong>${cash(v)}</strong></p>`).join('') || '<p class="muted">No expense data for this month.</p>';
+  // Student dashboard and feature lists
+  $('studentTaskCount').textContent=dnExtra.study.filter(x=>!x.done).length;
+  $('studentExamCount').textContent=dnExtra.exams.filter(x=>x.date>=new Date().toISOString().slice(0,10)).length;
+  const held=dnExtra.attendance.reduce((s,x)=>s+Number(x.held||0),0), present=dnExtra.attendance.reduce((s,x)=>s+Number(x.present||0),0);
+  $('studentAttendanceRate').textContent=held?`${(present/held*100).toFixed(1)}%`:'—'; $('studentScholarCount').textContent=dnExtra.scholarships.length;
+  $('studyRows').innerHTML=dnExtra.study.length?dnExtra.study.slice().sort((a,b)=>a.date.localeCompare(b.date)).map(x=>`<div class="resource"><label style="display:flex;flex-direction:row;align-items:center"><input type="checkbox" data-study-done="${x.id}" ${x.done?'checked':''}><span><strong>${esc(x.subject)} – ${esc(x.topic)}</strong><br>${esc(x.date)} · ${x.duration} min</span><button class="delete" data-study-delete="${x.id}">Delete</button></label></div>`).join(''):'No study plan yet.';
+  $('examRows').innerHTML=dnExtra.exams.length?dnExtra.exams.slice().sort((a,b)=>a.date.localeCompare(b.date)).map(x=>`<div class="resource"><strong>${esc(x.name)}</strong> · ${esc(x.date)} · ${x.obtained!==''&&x.total?`${x.obtained}/${x.total} (${(x.obtained/x.total*100).toFixed(1)}%)`:'Result not entered'} <button class="delete" data-exam-delete="${x.id}">Delete</button></div>`).join(''):'No exams added.';
+  $('attendanceRows').innerHTML=dnExtra.attendance.length?dnExtra.attendance.map(x=>{const rate=x.held?x.present/x.held*100:0;return `<div class="resource"><strong>${esc(x.subject)}</strong> · ${x.present}/${x.held} classes · ${rate.toFixed(1)}% ${rate<75?`· Need ${Math.max(0,Math.ceil((.75*x.held-x.present)/.25))} consecutive attended classes to reach 75%`:''} <button class="delete" data-att-delete="${x.id}">Delete</button></div>`}).join(''):'No attendance entries.';
+  const overall=held?present/held*100:0; $('attendance75').textContent=held?`Overall attendance: ${overall.toFixed(1)}%. ${overall>=75?'You are currently at or above 75%.':`Attend next ${Math.ceil((.75*held-present)/.25)} classes without absence to reach 75%.`}`:'Add subject-wise attendance to calculate 75%.';
+  $('scholarRows').innerHTML=dnExtra.scholarships.length?dnExtra.scholarships.map(x=>`<div class="resource"><strong>${esc(x.name)}</strong> · ${esc(x.status)} · Last date: ${esc(x.date||'Not set')}<br>Documents: ${esc(x.docs||'Not listed')} <button class="delete" data-scholar-delete="${x.id}">Delete</button></div>`).join(''):'No scholarship or admission tracker entries.';
+  dnRenderVacancies();
+}
+// Restore extra feature data from existing Firestore document after account data is loaded.
+const dnOriginalLoadUserCloudData = loadUserCloudData;
+loadUserCloudData = async function(user) {
+  await dnOriginalLoadUserCloudData(user);
+  try {
+    const snap=await getDoc(doc(db,'users',user.uid,'appData','main'));
+    const data=snap.exists()?snap.data().dailynestExtra:null;
+    Object.keys(dnExtra).forEach(k=>{const localValue=get('extra_'+k,[]);dnExtra[k]=Array.isArray(data?.[k])?data[k]:(Array.isArray(localValue)?localValue:[]);save('extra_'+k,dnExtra[k]);});
+    dnExtra.upi=Array.isArray(data?.upi)?data.upi:get('extra_upi',[]);
+    dnRenderExtra();
+    await dnLoadVacancySites();
+    // Create today's backup only after all expanded data has been loaded.
+    ensureDailyAutoBackup();
+    dnCheckDueReminders();
+  } catch(err) { console.error('Extra data load issue',err); dnRenderExtra(); }
+};
+// Free reminder automation: browser notifications are checked while the app is open.
+function dnLocalDate(date = new Date()) {
+  const y = date.getFullYear(), m = String(date.getMonth()+1).padStart(2,'0'), d = String(date.getDate()).padStart(2,'0');
+  return `${y}-${m}-${d}`;
+}
+function dnCheckDueReminders() {
+  if (!activeUser || !('Notification' in window) || Notification.permission !== 'granted') return;
+  const now = dnLocalDate();
+  const tomorrowDate = new Date(); tomorrowDate.setDate(tomorrowDate.getDate()+1);
+  const tomorrow = dnLocalDate(tomorrowDate);
+  const candidates = [
+    ...dnExtra.bills.filter(x => x.due === now || x.due === tomorrow).map(x => ({id:`bill-${x.id}-${now}`, title:`Bill ${x.due===now?'due today':'due tomorrow'}: ${x.name}`, body:`${x.category || 'Bill'} · ${cash(x.amount)}`})),
+    ...dnExtra.study.filter(x => !x.done && x.date === now).map(x => ({id:`study-${x.id}-${now}`, title:`Study plan for today: ${x.subject}`, body:`${x.topic} · ${x.duration || 60} minutes`})),
+    ...dnExtra.exams.filter(x => x.date === now || x.date === tomorrow).map(x => ({id:`exam-${x.id}-${now}`, title:`Exam ${x.date===now?'today':'tomorrow'}: ${x.name}`, body:'Open Student Zone to review your exam details.'})),
+    ...dnExtra.scholarships.filter(x => x.date === now || x.date === tomorrow).map(x => ({id:`scholarship-${x.id}-${now}`, title:`Deadline ${x.date===now?'today':'tomorrow'}: ${x.name}`, body:'Check the official scholarship/admission website.'}))
+  ];
+  for (const item of candidates) {
+    const key = `dlh_notice_${activeUser.uid}_${item.id}`;
+    if (localStorage.getItem(key)) continue;
+    try {
+      new Notification(item.title, { body:item.body, tag:item.id });
+      localStorage.setItem(key, new Date().toISOString());
+    } catch (err) { console.warn('Browser notification could not be shown:', err); }
+  }
+}
+$('enableReminderNotifications').addEventListener('click', async () => {
+  const status = $('reminderNotificationStatus');
+  if (!('Notification' in window)) { status.textContent='This browser does not support notifications. You can still see reminders inside DailyNest.'; return; }
+  try {
+    const permission = await Notification.requestPermission();
+    status.textContent = permission === 'granted' ? 'Notifications enabled. DailyNest will check due reminders while it is open.' : 'Notification permission was not granted. In-app reminders will continue to work.';
+    if (permission === 'granted') dnCheckDueReminders();
+  } catch (err) { status.textContent='Could not enable notifications in this browser.'; }
+});
+setInterval(dnCheckDueReminders, 60 * 1000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) dnCheckDueReminders(); });
+window.addEventListener('focus', dnCheckDueReminders);
+
+// Form handlers
+$('khataPersonFilter').addEventListener('change',dnRenderExtra);
+$('upiDate').value=today; $('studyDate').value=today; $('reportMonth').value=today.slice(0,7); $('calendarDate').value=today;
+$('upiForm').addEventListener('submit',e=>{e.preventDefault();const item={id:Date.now(),type:$('upiType').value,amount:Number($('upiAmount').value),person:$('upiPerson').value.trim(),date:$('upiDate').value,ref:$('upiRef').value.trim(),status:$('upiStatus').value};if(item.ref&&dnExtra.upi.some(x=>x.ref&&x.ref===item.ref)){return alert('Duplicate reference number detected. Transaction add nahi hui.');}dnExtra.upi.push(item);e.target.reset();$('upiDate').value=today;dnSaveExtra();});
+$('upiImport').onclick=async()=>{const f=$('upiCsv').files[0];if(!f)return alert('CSV file select karein.');const text=await f.text(),lines=text.split(/\r?\n/).filter(Boolean),rows=lines.slice(1);let added=0,dupes=0;for(const line of rows){const c=line.split(',').map(v=>v.trim().replace(/^"|"$/g,''));if(c.length<3)continue;const amount=Number((c[1]||'').replace(/[^0-9.-]/g,''));if(!Number.isFinite(amount)||amount<=0)continue;const ref=c[4]||c[5]||'';if(ref&&dnExtra.upi.some(x=>x.ref===ref)){dupes++;continue;}dnExtra.upi.push({id:Date.now()+added,type:/credit|received|deposit|cr/i.test(c[2]||'')?'income':'expense',amount,person:c[3]||c[2]||'Imported transaction',date:c[0]||today,ref,status:'Imported – verify'});added++;}dnSaveExtra();$('upiImportStatus').textContent=`${added} imported; ${dupes} duplicate references skipped. Please verify imported columns and values.`;};
+$('upiExport').onclick=()=>dnDownloadCsv('dailynest-upi.csv',[['Date','Person','Type','Amount','Reference','Status'],...dnExtra.upi.map(x=>[x.date,x.person,x.type,x.amount,x.ref,x.status])]);
+$('categoryBudgetForm').addEventListener('submit',e=>{e.preventDefault();const category=$('categoryBudgetName').value,limit=Number($('categoryBudgetLimit').value),old=dnExtra.categoryBudgets.find(x=>x.category===category);if(old)old.limit=limit;else dnExtra.categoryBudgets.push({id:Date.now(),category,limit});e.target.reset();dnSaveExtra();});
+$('shoppingForm').addEventListener('submit',e=>{e.preventDefault();const name=$('shopName').value.trim(),store=$('shopStore').value.trim(),price=Number($('shopPrice').value),url=$('shopUrl').value.trim();if(!name||!store||!Number.isFinite(price)||price<=0)return alert('Product, store aur valid price enter karein.');if(url&&!/^https?:\/\//i.test(url))return alert('Product link https:// se start hona chahiye.');dnExtra.shopping.push({id:Date.now(),name,store,price,url});e.target.reset();dnSaveExtra();});
+$('shopSearch')?.addEventListener('input',dnRenderExtra);
+$('billForm').addEventListener('submit',e=>{e.preventDefault();dnExtra.bills.push({id:Date.now(),name:$('billName').value.trim(),amount:Number($('billAmount').value||0),due:$('billDue').value,category:$('billCategory').value});e.target.reset();dnSaveExtra();});
+$('studyForm').addEventListener('submit',e=>{e.preventDefault();dnExtra.study.push({id:Date.now(),subject:$('studySubject').value.trim(),topic:$('studyTopic').value.trim(),date:$('studyDate').value,duration:Number($('studyDuration').value||60),done:false});e.target.reset();$('studyDate').value=today;dnSaveExtra();});
+$('examForm').addEventListener('submit',e=>{e.preventDefault();const total=$('examTotal').value,obt=$('examObtained').value;if(total&&obt&&Number(obt)>Number(total))return alert('Obtained marks total marks se zyada nahi ho sakte.');dnExtra.exams.push({id:Date.now(),name:$('examName').value.trim(),date:$('examDate').value,total:total?Number(total):'',obtained:obt?Number(obt):''});e.target.reset();dnSaveExtra();});
+$('attendanceForm').addEventListener('submit',e=>{e.preventDefault();const held=Number($('attHeld').value),present=Number($('attPresent').value);if(present>held)return alert('Attended classes, classes held se zyada nahi ho sakti.');const name=$('attSubject').value.trim(),old=dnExtra.attendance.find(x=>x.subject.toLowerCase()===name.toLowerCase());if(old){old.held=held;old.present=present;}else dnExtra.attendance.push({id:Date.now(),subject:name,held,present});e.target.reset();dnSaveExtra();});
+$('scholarForm').addEventListener('submit',e=>{e.preventDefault();dnExtra.scholarships.push({id:Date.now(),name:$('scholarName').value.trim(),date:$('scholarDate').value,status:$('scholarStatus').value,docs:$('scholarDocs').value.trim()});e.target.reset();dnSaveExtra();});
+$('vacancyForm').addEventListener('submit',async e=>{e.preventDefault();if(!dnIsOwner())return $('ownerStatus').textContent='Owner permission required.';const title=$('vacancyTitle').value.trim(),url=$('vacancyUrl').value.trim();if(!/^https:\/\//i.test(url))return $('ownerStatus').textContent='Please https:// website URL enter karein.';const item={id:crypto.randomUUID(),title,category:$('vacancyCategory').value,url,description:$('vacancyDescription').value.trim(),active:true};try{dnVacancySites.push(item);await setDoc(doc(db,'publicSettings','studentVacancySites'),{sites:dnVacancySites,updatedAt:new Date().toISOString(),updatedBy:activeUser.uid});$('vacancyForm').reset();$('ownerStatus').textContent='Website link saved and Student Zone directory updated.';dnRenderVacancies();}catch(err){dnVacancySites=dnVacancySites.filter(x=>x.id!==item.id);$('ownerStatus').textContent='Save failed. Firestore Rules publish karein; koi change save nahi hua.';console.error(err);}});
+document.addEventListener('click',async e=>{const t=e.target;if(t.dataset.vacEdit!==undefined){const x=dnVacancySites[Number(t.dataset.vacEdit)];if(!x)return;$('vacancyTitle').value=x.title;$('vacancyCategory').value=x.category;$('vacancyUrl').value=x.url;$('vacancyDescription').value=x.description||'';dnVacancySites.splice(Number(t.dataset.vacEdit),1);$('ownerStatus').textContent='Edit form mein details load hui hain. Save website dabakar update karein.';}
+if(t.dataset.vacDelete!==undefined||t.dataset.vacToggle!==undefined){if(!dnIsOwner())return;const i=Number(t.dataset.vacDelete??t.dataset.vacToggle),old=dnVacancySites[i];if(!old)return;if(t.dataset.vacDelete!==undefined){if(!confirm(`Delete ${old.title}?`))return;dnVacancySites.splice(i,1);}else old.active=old.active===false;try{await setDoc(doc(db,'publicSettings','studentVacancySites'),{sites:dnVacancySites,updatedAt:new Date().toISOString(),updatedBy:activeUser.uid});dnRenderVacancies();$('ownerStatus').textContent='Directory updated.';}catch(err){$('ownerStatus').textContent='Update failed. Firestore Rules check karein.';console.error(err);}}
+const remove=(key,arr)=>{if(t.dataset[key]!==undefined){dnExtra[arr]=dnExtra[arr].filter(x=>String(x.id)!==String(t.dataset[key]));dnSaveExtra();}};remove('upiDelete','upi');remove('shopDelete','shopping');remove('catbudgetDelete','categoryBudgets');remove('billDelete','bills');remove('studyDelete','study');remove('examDelete','exams');remove('attDelete','attendance');remove('scholarDelete','scholarships');
+if(t.dataset.studyDone!==undefined){const x=dnExtra.study.find(x=>String(x.id)===String(t.dataset.studyDone));if(x){x.done=!x.done;dnSaveExtra();}}
+});
+function dnDownloadCsv(filename,rows){const csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));const a=document.createElement('a');a.href=url;a.download=filename;a.click();URL.revokeObjectURL(url);}
+$('reportMonth').addEventListener('change',dnRenderExtra);$('reportDownload').onclick=()=>{const m=$('reportMonth').value;dnDownloadCsv(`dailynest-report-${m}.csv`,[['Date','Type','Category','Description','Amount'],...expenses.filter(x=>String(x.date||'').startsWith(m)).map(x=>[x.date,x.type,x.category,x.note,x.amount])]);};
+$('financeAnalyze').onclick=()=>{const month=today.slice(0,7),r=expenses.filter(x=>String(x.date||'').startsWith(month)),inc=r.filter(x=>x.type==='income').reduce((s,x)=>s+x.amount,0),out=r.filter(x=>x.type==='expense').reduce((s,x)=>s+x.amount,0),pending=khata.filter(x=>!x.settled).reduce((s,x)=>s+(x.type==='receive'?x.amount:-x.amount),0);let tips=[];if(!r.length)tips.push('Is month ke expenses add karein, tab analysis useful hoga.');else{tips.push(`Is month income ${cash(inc)} aur expenses ${cash(out)} hain.`);if(out>inc)tips.push('Expenses income se zyada hain. Non-essential spending review karein.');else tips.push(`Current recorded net balance ${cash(inc-out)} hai.`);if(budget&&out>budget)tips.push(`Monthly budget ${cash(out-budget)} se cross ho gaya hai.`);else if(budget)tips.push(`Budget mein ${cash(budget-out)} remaining hai.`);}tips.push(`Recorded pending khata ka net amount: ${cash(pending)}.`);$('financeAdvice').innerHTML='<ul>'+tips.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>';};
+$('calendarDate').addEventListener('change',dnRenderCalendar);function dnRenderCalendar(){const d=$('calendarDate').value;const items=[...tasks.filter(x=>x.date===d).map(x=>({label:'Task: '+x.title,type:'DailyNest'})),...dnExtra.study.filter(x=>x.date===d).map(x=>({label:x.subject+': '+x.topic,type:'Study'})),...dnExtra.exams.filter(x=>x.date===d).map(x=>({label:x.name,type:'Exam'})),...dnExtra.bills.filter(x=>x.due===d).map(x=>({label:x.name+' – '+cash(x.amount),type:'Bill'})),...dnExtra.scholarships.filter(x=>x.date===d).map(x=>({label:x.name,type:'Scholarship deadline'}))];$('calendarItems').innerHTML=items.length?items.map(x=>`<div class="resource"><strong>${esc(x.type)}</strong> · ${esc(x.label)}</div>`).join(''):'No saved activities for this date.';} 
+$('khataPersonFilter').addEventListener('change',dnRenderExtra);
+$('lectureGenerate').onclick=()=>{const title=$('lectureTitle').value.trim()||'Untitled Lecture',text=$('lectureTranscript').value.trim();if(text.length<80)return $('lectureStatus').textContent='Please paste a longer lecture transcript (at least 80 characters).';const sentences=text.split(/(?<=[.!?।])\s+/).filter(Boolean);const words=text.split(/\s+/);const summary=sentences.slice(0,Math.min(8,Math.max(3,Math.ceil(sentences.length*.25)))).join(' ');const definitions=sentences.filter(s=>/\bis\b|\bare\b|means|कहलाता|है।|अर्थ|परिभाषा/i.test(s)).slice(0,10);const questions=sentences.filter(s=>s.length>35).slice(0,20).map((s,i)=>`${i+1}. Explain: ${s.slice(0,150)}${s.length>150?'…':''}`);const mcqs=sentences.filter(s=>s.length>45).slice(0,20).map((s,i)=>`${i+1}. Which statement is discussed?\nA. ${s.slice(0,100)}\nB. None of these\nAnswer: A (review against the original lecture)`);dnCurrentLecture={title,language:$('lectureLanguage').value,summary,definitions,questions,mcqs,transcript:text,createdAt:new Date().toISOString()};$('lectureOutput').innerHTML=`<h2>${esc(title)}</h2><p><strong>Summary</strong><br>${esc(summary)}</p><h3>Topic-wise notes / key statements</h3><ul>${sentences.slice(0,15).map(s=>`<li>${esc(s)}</li>`).join('')}</ul><h3>Definitions / important statements</h3><ul>${(definitions.length?definitions:['No clear definition sentence detected; review transcript manually.']).map(s=>`<li>${esc(s)}</li>`).join('')}</ul><h3>Practice questions (draft prompts)</h3><ol>${questions.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><h3>MCQ practice prompts</h3><pre>${esc(mcqs.join('\n\n'))}</pre><p class="notice">These are transcript-based draft notes and practice prompts, not verified AI answers. Review with your lecture/textbook.</p>`;$('lectureSave').hidden=false;$('lectureStatus').textContent='Draft study guide generated from pasted text.';};
+$('lectureSave').onclick=()=>{if(!dnCurrentLecture)return;dnExtra.lectures.push(dnCurrentLecture);dnSaveExtra();$('lectureStatus').textContent='Lecture notes saved to your Student Zone account.';};
+// IndexedDB-only document locker; documents are not sent to Firebase.
+const dnDbPromise=new Promise((resolve,reject)=>{const req=indexedDB.open('DailyNestDocumentLocker',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('docs'))req.result.createObjectStore('docs',{keyPath:'id'});};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);});
+async function dnLockerList(){const dbx=await dnDbPromise;return new Promise((resolve,reject)=>{const r=dbx.transaction('docs').objectStore('docs').getAll();r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});}
+async function dnLockerRender(){try{const docs=await dnLockerList();$('lockerRows').innerHTML=docs.length?docs.map(x=>`<div class="resource"><strong>${esc(x.name)}</strong> · ${(x.size/1048576).toFixed(2)} MB · Saved on this device <button class="secondary" data-locker-download="${x.id}">Download</button> <button class="delete" data-locker-delete="${x.id}">Delete</button></div>`).join(''):'No documents saved on this device.';}catch(e){$('lockerRows').textContent='Document storage is unavailable in this browser.';}}
+$('lockerAdd').onclick=async()=>{const files=[...$('lockerFiles').files];if(!files.length)return alert('Select files first.');const allowed=/\.(pdf|jpe?g|png|docx?|xlsx?|txt)$/i;for(const f of files){if(!allowed.test(f.name))return alert(`File type not allowed: ${f.name}`);if(f.size>50*1024*1024)return alert(`${f.name} is larger than the 50 MB app limit.`);}try{const dbx=await dnDbPromise,tx=dbx.transaction('docs','readwrite'),store=tx.objectStore('docs');files.forEach(f=>store.put({id:crypto.randomUUID(),name:f.name,size:f.size,type:f.type,blob:f,createdAt:new Date().toISOString()}));tx.oncomplete=()=>{$('lockerStatus').textContent=`${files.length} file(s) saved in this browser/device only.`;dnLockerRender();};tx.onerror=()=>{$('lockerStatus').textContent='Storage failed. Browser storage may be full.';};}catch(e){$('lockerStatus').textContent='Could not access browser storage.';}};
+document.addEventListener('click',async e=>{const t=e.target;if(t.dataset.lockerDownload){const docs=await dnLockerList(),x=docs.find(y=>y.id===t.dataset.lockerDownload);if(x){const u=URL.createObjectURL(x.blob),a=document.createElement('a');a.href=u;a.download=x.name;a.click();URL.revokeObjectURL(u);}}if(t.dataset.lockerDelete){const dbx=await dnDbPromise;dbx.transaction('docs','readwrite').objectStore('docs').delete(t.dataset.lockerDelete);dnLockerRender();}});
+// Render after the initial login callback and on navigation into date-driven pages.
+const dnOriginalNav=nav;nav=function(id){dnOriginalNav(id);if(id==='activityCalendar')dnRenderCalendar();if(id==='documentLocker')dnLockerRender();if(id==='ownerPanel'&&!dnIsOwner())nav('dashboard');};
+dnRenderExtra();dnRenderCalendar();
+
+const dnOriginalPersist = persist;
+persist = function(){ dnOriginalPersist(); dnRenderExtra(); };
+
+// Installable app shell / basic offline cache (Firebase data still requires internet).
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(err => console.warn('Offline app shell registration failed:', err)));
+}
