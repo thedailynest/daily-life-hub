@@ -2,6 +2,14 @@
 
 Static DailyNest web app for GitHub Pages.
 
+
+## Backup & Restore improvements
+- Backup downloads include the signed-in account ID and export timestamp.
+- The restore screen shows selected file details and, for valid backups, the backup date plus expense/khata/task counts.
+- Validation reports specific problems such as invalid JSON, wrong app, unsupported backup version, another account, or incomplete data.
+- Restore downloads a safety copy before writing to Firestore and reports common permission/network failures separately.
+- Restore must be tested with a backup belonging to the same signed-in account; never use another user's backup.
+
 ## Firebase Authentication setup
 - Firebase Authentication → Sign-in method → Email/Password must be enabled.
 - Firebase Authentication → Settings → Authorized domains: add `thedailynest.github.io` if it is not already listed.

@@ -205,39 +205,110 @@ function downloadJsonBackup(data, suffix='backup') {
   a.download = `dailynest-${suffix}-${new Date().toISOString().slice(0,10)}.json`;
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+  return { fileName: a.download, createdAt: backup.exportedAt };
 }
+function readableDate(value) {
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? 'Not available' : date.toLocaleString();
+}
+function formatFileSize(bytes) {
+  if (!Number.isFinite(bytes)) return 'Unknown size';
+  if (bytes < 1024) return `${bytes} bytes`;
+  if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+  return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+}
+function inspectBackup(parsed, file) {
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return { error: 'JSON ka format galat hai. DailyNest backup JSON select karo.' };
+  if (parsed.app !== 'DailyNest') return { error: 'Yeh DailyNest backup file nahi hai. Sahi DailyNest JSON file select karo.' };
+  if (parsed.schemaVersion !== 1) return { error: 'Backup version supported nahi hai. DailyNest ke latest version se naya backup banao.' };
+  if (parsed.userUid !== activeUser?.uid) return { error: 'Yeh backup kisi doosre account ka hai. Sirf isi login account ka backup restore ho sakta hai.' };
+  if (!parsed.data || typeof parsed.data !== 'object' || Array.isArray(parsed.data)) return { error: 'Backup ke andar data section missing ya damaged hai.' };
+  const d = parsed.data;
+  const requiredLists = ['expenses', 'khata', 'tasks'];
+  const missing = requiredLists.filter(key => !Array.isArray(d[key]));
+  if (missing.length) return { error: `Backup data incomplete hai: ${missing.join(', ')} list missing ya invalid hai.` };
+  if (!Number.isFinite(Number(d.budget)) || !(d.goal === null || (typeof d.goal === 'object' && !Array.isArray(d.goal)))) return { error: 'Budget ya savings goal ka data invalid hai. Restore nahi kiya gaya.' };
+  return { data: d };
+}
+function showBackupFileDetails(file, parsed, validation) {
+  const box = $('backupFileDetails');
+  if (!file) { box.textContent = 'No backup file selected yet.'; return; }
+  const base = `<strong>File:</strong> ${esc(file.name)}<br><strong>Size:</strong> ${formatFileSize(file.size)}<br><strong>Modified:</strong> ${readableDate(file.lastModified)}`;
+  if (validation?.error) { box.innerHTML = `${base}<br><span class="detail-error"><strong>Validation:</strong> ${esc(validation.error)}</span>`; return; }
+  if (parsed) {
+    const d = parsed.data || {};
+    box.innerHTML = `${base}<br><strong>Backup date:</strong> ${readableDate(parsed.exportedAt)}<br><strong>Expenses:</strong> ${d.expenses.length} · <strong>Khata:</strong> ${d.khata.length} · <strong>Tasks:</strong> ${d.tasks.length}<br><strong>Budget:</strong> ${cash(d.budget)}<br><span class="detail-ok"><strong>Validation:</strong> File structure and account match verified.</span>`;
+  } else box.innerHTML = base;
+}
+$('backupFile').addEventListener('change', async () => {
+  const file = $('backupFile').files?.[0];
+  const status = $('restoreStatus');
+  status.textContent = '';
+  if (!file) { showBackupFileDetails(null); return; }
+  if (!file.name.toLowerCase().endsWith('.json') || (file.type && file.type !== 'application/json' && file.type !== 'text/json')) {
+    showBackupFileDetails(file, null, { error: 'File extension .json nahi hai. Original DailyNest .json backup choose karo.' });
+    return;
+  }
+  try {
+    const parsed = JSON.parse(await file.text());
+    const result = inspectBackup(parsed, file);
+    showBackupFileDetails(file, result.data ? parsed : null, result);
+    if (result.error) status.textContent = result.error;
+  } catch (error) {
+    showBackupFileDetails(file, null, { error: 'JSON file read nahi ho paayi ya file damaged hai. Nayi backup copy select karo.' });
+    status.textContent = 'File valid JSON ke roop mein open nahi hui. Current data ko touch nahi kiya gaya.';
+  }
+});
 $('downloadBackup').addEventListener('click', async () => {
   const status = $('backupStatus');
-  if (!activeUser || !cloudReady || !cloudUserId) { status.textContent = 'Pehle login aur cloud data load hone dein.'; return; }
+  if (!activeUser || !cloudReady || !cloudUserId) { status.textContent = 'Pehle login karo aur cloud data load hone do.'; return; }
   try {
     await cloudSaveQueue;
     const snap = await getDoc(doc(db, 'users', cloudUserId, 'appData', 'main'));
+    let data = currentBackupData();
     if (snap.exists()) {
       const d = snap.data();
-      downloadJsonBackup({ expenses: Array.isArray(d.expenses) ? d.expenses : [], khata: Array.isArray(d.khata) ? d.khata : [], tasks: Array.isArray(d.tasks) ? d.tasks : [], budget: Number(d.budget || 0), goal: d.goal || null });
-    } else downloadJsonBackup(currentBackupData());
-    status.textContent = 'Backup download ho gaya. File ko safe jagah par rakhna.';
-  } catch (error) { console.error(error); status.textContent = 'Backup nahi ban paya. Internet aur Firestore access check karo.'; }
+      data = { expenses: Array.isArray(d.expenses) ? d.expenses : [], khata: Array.isArray(d.khata) ? d.khata : [], tasks: Array.isArray(d.tasks) ? d.tasks : [], budget: Number(d.budget || 0), goal: d.goal || null };
+    }
+    const result = downloadJsonBackup(data);
+    status.textContent = `Backup download ho gaya: ${result.fileName} · ${readableDate(result.createdAt)}. File ko safe jagah par rakho.`;
+  } catch (error) {
+    console.error('Backup download failed:', error);
+    status.textContent = error?.code === 'permission-denied' ? 'Backup nahi ban paya: Firebase permission denied. Firestore Rules check karo.' : 'Backup download nahi ho paya. Internet connection aur Firebase access check karke dobara try karo.';
+  }
 });
 $('restoreBackup').addEventListener('click', async () => {
   const status = $('restoreStatus');
   const file = $('backupFile').files?.[0];
-  if (!activeUser || !cloudReady || !cloudUserId) { status.textContent = 'Pehle login aur cloud data load hone dein.'; return; }
-  if (!file) { status.textContent = 'Pehle JSON backup file select karo.'; return; }
+  if (!activeUser || !cloudReady || !cloudUserId) { status.textContent = 'Pehle login karo aur cloud data load hone do.'; return; }
+  if (!file) { status.textContent = 'Pehle apni DailyNest .json backup file select karo.'; return; }
+  if (!file.name.toLowerCase().endsWith('.json')) { status.textContent = 'Selected file .json nahi hai. Restore cancel kar diya gaya.'; return; }
+  let parsed;
+  try { parsed = JSON.parse(await file.text()); }
+  catch (error) { console.error('Backup JSON parse failed:', error); status.textContent = 'JSON file damaged hai ya format galat hai. Sahi backup select karo. Current data nahi badla.'; showBackupFileDetails(file, null, { error: 'JSON parse failed.' }); return; }
+  const validation = inspectBackup(parsed, file);
+  if (validation.error) { status.textContent = validation.error + ' Current data nahi badla.'; showBackupFileDetails(file, null, validation); return; }
+  showBackupFileDetails(file, parsed, validation);
+  const d = validation.data;
+  if (!confirm(`Restore se current data replace hoga. Selected backup: ${file.name}\nBackup date: ${readableDate(parsed.exportedAt)}\nExpenses: ${d.expenses.length}, Khata: ${d.khata.length}, Tasks: ${d.tasks.length}\nPehle current data ki safety copy download hogi. Kya continue karein?`)) return;
+  const button = $('restoreBackup');
+  button.disabled = true;
+  status.textContent = 'Restore chal raha hai… tab close mat karo.';
   try {
-    const parsed = JSON.parse(await file.text());
-    const d = parsed?.data;
-    const valid = parsed?.app === 'DailyNest' && parsed?.schemaVersion === 1 && parsed?.userUid === activeUser.uid && d && Array.isArray(d.expenses) && Array.isArray(d.khata) && Array.isArray(d.tasks) && Number.isFinite(Number(d.budget)) && (d.goal === null || (typeof d.goal === 'object' && d.goal !== null));
-    if (!valid) { status.textContent = 'Backup invalid hai ya kisi doosre account ka hai. Current data change nahi hua.'; return; }
-    if (!confirm('Restore se current Expenses, Khata, Tasks, Budget aur Goal replace honge. Pehle current data ki safety copy download hogi. Kya continue karein?')) return;
     await cloudSaveQueue;
-    downloadJsonBackup(currentBackupData(), 'before-restore-safety-copy');
+    const safety = downloadJsonBackup(currentBackupData(), 'before-restore-safety-copy');
     const restored = { expenses: d.expenses, khata: d.khata, tasks: d.tasks, budget: Number(d.budget), goal: d.goal, updatedAt: new Date().toISOString() };
     await setDoc(doc(db, 'users', cloudUserId, 'appData', 'main'), restored, { merge: true });
     expenses = d.expenses; khata = d.khata; tasks = d.tasks; budget = Number(d.budget); goal = d.goal;
     save('expenses', expenses); save('khata', khata); save('tasks', tasks); save('budget', budget); save('goal', goal);
-    render(); status.textContent = 'Backup successfully restore ho gaya. Current data ki safety copy bhi download hui.';
-  } catch (error) { console.error(error); status.textContent = 'Restore fail hua. Current data ko change nahi kiya gaya ho sakta hai; console/error check karein.'; }
+    render();
+    status.textContent = `Restore successful! ${file.name} se data wapas aa gaya. Safety copy bhi download hui: ${safety.fileName}.`;
+  } catch (error) {
+    console.error('Restore failed:', error);
+    if (error?.code === 'permission-denied') status.textContent = 'Restore nahi hua: Firebase ne write permission deny ki. Firestore Rules check karo. Safety copy agar download hui hai to use safe rakho.';
+    else if (error?.code === 'unavailable' || !navigator.onLine) status.textContent = 'Restore nahi ho paya: internet/Firebase connection unavailable hai. Data update nahi hua ho sakta; connection check karo. Safety copy safe rakho.';
+    else status.textContent = 'Restore complete nahi ho paya. Error console mein log hua hai. Safety copy download hui ho to use delete mat karna; data ko dashboard se verify karo.';
+  } finally { button.disabled = false; }
 });
 $('date').textContent=new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});['txDate','kdate'].forEach(x=>$(x).value=today);
 function nav(id){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('[data-view]').forEach(x=>x.classList.toggle('active',x.dataset.view===id));$('page').textContent=document.querySelector(`[data-view="${id}"]`)?.textContent.trim()||id;$('sidebar').classList.remove('open');window.scrollTo(0,0)}
