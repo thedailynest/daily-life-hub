@@ -1,5 +1,5 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
-import { getFirestore, doc, getDoc, setDoc } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
+import { getFirestore, doc, getDoc, setDoc, collection, getDocs, deleteDoc } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
 import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, sendPasswordResetEmail, signOut, onAuthStateChanged, updateProfile } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
 
 // Add your EmailJS values here after creating an EmailJS email template.
@@ -113,6 +113,9 @@ let cloudReady = false;
 let cloudUserId = null;
 let activeUser = null;
 let cloudSaveQueue = Promise.resolve();
+let autoBackupTimer = null;
+let autoBackupInProgress = false;
+const AUTO_BACKUP_RETENTION_DAYS = 7;
 
 async function loadUserCloudData(user) {
   cloudReady = false;
@@ -140,6 +143,7 @@ async function loadUserCloudData(user) {
     renderProfile(user);
     render();
     showWorkspace();
+    ensureDailyAutoBackup();
   } catch (error) {
     console.error('Firestore load failed:', error);
     authMsg('Cloud data load nahi ho paya. Firestore Rules aur internet check karo, phir dobara login karo.');
@@ -195,6 +199,67 @@ $('profileLogout').addEventListener('click', () => $('logoutBtn').click());
 
 function currentBackupData() {
   return { expenses, khata, tasks, budget, goal };
+}
+function setAutoBackupStatus(message, isError = false) {
+  const el = $('autoBackupStatus');
+  if (!el) return;
+  el.textContent = message;
+  el.classList.toggle('detail-error', isError);
+  el.classList.toggle('detail-ok', !isError);
+}
+function todayBackupId() {
+  return `daily_${new Date().toISOString().slice(0, 10)}`;
+}
+async function writeAutomaticBackup({ onlyIfMissing = false } = {}) {
+  if (!activeUser || !cloudReady || !cloudUserId) return;
+  if (autoBackupInProgress) {
+    clearTimeout(autoBackupTimer);
+    autoBackupTimer = setTimeout(() => writeAutomaticBackup({ onlyIfMissing }), 5000);
+    return;
+  }
+  autoBackupInProgress = true;
+  try {
+    await cloudSaveQueue;
+    const backupRef = doc(db, 'users', cloudUserId, 'autoBackups', todayBackupId());
+    if (onlyIfMissing) {
+      const existing = await getDoc(backupRef);
+      if (existing.exists()) {
+        setAutoBackupStatus(`Automatic cloud backup active · Last saved: ${readableDate(existing.data().updatedAt || existing.data().createdAt)}.`);
+        return;
+      }
+    }
+    const now = new Date().toISOString();
+    const backup = {
+      app: 'DailyNest', schemaVersion: 1, userUid: cloudUserId,
+      createdAt: now, updatedAt: now, data: currentBackupData()
+    };
+    await setDoc(backupRef, backup);
+    setAutoBackupStatus(`Automatic cloud backup saved · ${readableDate(now)}.`);
+    // Keep only the latest seven daily backup documents for this account.
+    const allBackups = await getDocs(collection(db, 'users', cloudUserId, 'autoBackups'));
+    const ordered = allBackups.docs
+      .map(item => ({ ref: item.ref, updatedAt: item.data().updatedAt || item.data().createdAt || '' }))
+      .sort((a, b) => String(b.updatedAt).localeCompare(String(a.updatedAt)));
+    await Promise.all(ordered.slice(AUTO_BACKUP_RETENTION_DAYS).map(item => deleteDoc(item.ref)));
+  } catch (error) {
+    console.error('Automatic cloud backup failed:', error);
+    const message = error?.code === 'permission-denied'
+      ? 'Automatic backup permission denied. Firebase Firestore Rules check karo.'
+      : 'Automatic backup abhi save nahi hua. Internet/Firebase connection check karo; device data safe hai.';
+    setAutoBackupStatus(message, true);
+  } finally {
+    autoBackupInProgress = false;
+  }
+}
+function scheduleAutomaticBackup() {
+  if (!cloudReady || !cloudUserId) return;
+  clearTimeout(autoBackupTimer);
+  setAutoBackupStatus('Changes saved. Automatic cloud backup pending…');
+  autoBackupTimer = setTimeout(() => writeAutomaticBackup(), 10000);
+}
+function ensureDailyAutoBackup() {
+  if (!cloudReady || !cloudUserId) return;
+  writeAutomaticBackup({ onlyIfMissing: true });
 }
 function downloadJsonBackup(data, suffix='backup') {
   const backup = { app: 'DailyNest', schemaVersion: 1, userUid: activeUser.uid, exportedAt: new Date().toISOString(), data };
@@ -302,6 +367,7 @@ $('restoreBackup').addEventListener('click', async () => {
     expenses = d.expenses; khata = d.khata; tasks = d.tasks; budget = Number(d.budget); goal = d.goal;
     save('expenses', expenses); save('khata', khata); save('tasks', tasks); save('budget', budget); save('goal', goal);
     render();
+    scheduleAutomaticBackup();
     status.textContent = `Restore successful! ${file.name} se data wapas aa gaya. Safety copy bhi download hui: ${safety.fileName}.`;
   } catch (error) {
     console.error('Restore failed:', error);
@@ -326,9 +392,11 @@ function persist(){
     const ref = doc(db, 'users', cloudUserId, 'appData', 'main');
     cloudSaveQueue = cloudSaveQueue
       .then(() => setDoc(ref, payload, { merge: true }))
+      .then(() => scheduleAutomaticBackup())
       .catch(error => {
         console.error('Firestore save failed:', error);
         authMsg('Data device par save hai, lekin cloud sync mein dikkat aayi. Internet/Firestore Rules check karo.');
+        setAutoBackupStatus('Cloud sync failed; automatic backup is waiting for a successful sync.', true);
       });
   }
 }
