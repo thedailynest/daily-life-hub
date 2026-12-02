@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Existing DailyNest data remains private to each signed-in account.
+    match /users/{userId}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Public directory: all signed-in users can read vacancy links;
+    // only the configured owner account can publish changes.
+    match /publicSettings/studentVacancySites {
+      allow read: if request.auth != null;
+      allow create, update, delete: if request.auth != null
+        && request.auth.uid == 'OsPh1HAVzIfwTkxg4A9YyC0Jwxp1';
+    }
+  }
+}

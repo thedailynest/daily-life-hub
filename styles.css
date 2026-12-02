@@ -7,3 +7,9 @@
 .profile-card{display:flex;align-items:center;gap:16px}.profile-avatar{width:64px;height:64px;flex:0 0 64px;border-radius:50%;display:grid;place-items:center;background:#eeeaff;color:var(--purple);font:800 26px Manrope}.profile-card h2{font-size:19px;margin:0 0 6px}button:disabled{opacity:.6;cursor:wait}
 
 .backup-details{background:#f8f7ff;border:1px solid #ece9ff;border-radius:9px;padding:12px;margin:8px 0 14px;line-height:1.7;overflow-wrap:anywhere}.backup-details strong{color:var(--ink)}.backup-details .detail-error{color:#b04444}.backup-details .detail-ok{color:#19865f}
+
+/* DailyNest expanded modules */
+#studentHome .quick{grid-template-columns:repeat(3,minmax(0,1fr))}.detail-ok{color:#16835c;font-weight:700}.resource p{margin:9px 0}.resource button{margin-left:5px}.resource label{margin:0;gap:12px}.resource input[type=checkbox]{width:auto}.summary ul{padding-left:20px}.summary li{margin:8px 0}.stats article{min-width:0}@media(max-width:720px){#studentHome .quick{grid-template-columns:1fr 1fr}.resource .inline{flex-wrap:wrap}}
+
+/* Smart Shopping comparison */
+.shop-product{padding:15px;margin-top:12px}.shop-product .panel-head{gap:12px;align-items:flex-start}.shop-product .panel-head strong{font-size:14px}.shop-price-list{display:grid;gap:8px;margin-top:12px}.shop-price-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px;background:#fafaff;border:1px solid var(--line);border-radius:8px}.shop-price-row a{display:inline-block;margin-top:4px;color:var(--purple);font-size:11px}.shop-price-value{text-align:right;font-weight:800;white-space:nowrap}.shop-price-value small{display:block;font-size:10px}.shop-price-row .delete{margin:0}.shop-product>.muted{margin:6px 0 0}@media(max-width:520px){.shop-price-row{grid-template-columns:minmax(0,1fr) auto;gap:8px}.shop-price-row .delete{grid-column:1/-1;justify-self:end}}

@@ -1,0 +1,10 @@
+{
+  "name": "DailyNest",
+  "short_name": "DailyNest",
+  "description": "Everyday finance, productivity and Student Zone tools.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#6958e8"
+}
