@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dailynest-shell-v5';
+const CACHE_NAME = 'dailynest-shell-v6';
 const APP_SHELL = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './news.json'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
@@ -12,7 +12,11 @@ self.addEventListener('fetch', event => {
   const isNews = new URL(request.url).pathname.endsWith('/news.json');
   if (isNews) {
     event.respondWith(fetch(request, {cache:'no-store'}).then(response => {
-      if (response && response.ok) caches.open(CACHE_NAME).then(cache => cache.put(request, response.clone()));
+      if (response && response.ok) {
+        // Clone synchronously before returning the original response to the page.
+        const responseForCache = response.clone();
+        event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.put(request, responseForCache)));
+      }
       return response;
     }).catch(() => caches.match(request)));
     return;
