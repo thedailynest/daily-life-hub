@@ -315,7 +315,16 @@ async function writeAutomaticBackup({ onlyIfMissing = false } = {}) {
       createdAt: now, updatedAt: now, data: currentBackupData()
     };
     await setDoc(backupRef, backup);
-    setAutoBackupStatus(`Automatic cloud backup saved · ${readableDate(now)}.`);
+    // Publish backup metadata only (never the user's backup payload) for the owner dashboard.
+    try {
+      await setDoc(doc(db, 'publicSettings', 'backupStatus', 'users', cloudUserId), {
+        uid: cloudUserId, lastBackupAt: now, backupType: 'daily', schemaVersion: 1
+      });
+      setAutoBackupStatus(`Automatic cloud backup saved · ${readableDate(now)}.`);
+    } catch (metadataError) {
+      console.warn('Backup saved, but owner dashboard metadata could not be updated:', metadataError);
+      setAutoBackupStatus(`Automatic cloud backup saved · ${readableDate(now)}. Owner dashboard report needs updated Firestore Rules.`);
+    }
     // Keep only the latest seven daily backup documents for this account.
     const allBackups = await getDocs(collection(db, 'users', cloudUserId, 'autoBackups'));
     const ordered = allBackups.docs
@@ -693,7 +702,22 @@ document.addEventListener('click',async e=>{const t=e.target;if(t.dataset.locker
 
 // Owner console: owner-only Firestore controls and user-submitted support tickets.
 async function dnOwnerRefresh(){if(!dnIsOwner())return;try{const settingsSnap=await getDoc(doc(db,'publicSettings','siteControls'));const cfg=settingsSnap.exists()?settingsSnap.data():{};$('ownerMaintenanceToggle').checked=!!cfg.maintenance;$('ownerMaintenanceStatus').textContent=cfg.maintenance?'ON':'OFF';$('ownerAnnouncementText').value=cfg.announcement||'';$('ownerUpdatedAt').textContent=cfg.updatedAt?new Date(cfg.updatedAt).toLocaleString('en-IN'):'—';const tickets=await getDocs(collection(db,'supportTickets'));const rows=tickets.docs.map(d=>({id:d.id,...d.data()}));$('ownerComplaintCount').textContent=String(rows.filter(x=>x.status!=='Resolved').length);$('ownerComplaintRows').innerHTML=rows.length?rows.sort((a,b)=>String(b.createdAt||'').localeCompare(String(a.createdAt||''))).map(x=>`<div class="resource"><strong>${esc(x.subject||'Feedback')}</strong> · ${esc(x.category||'Other')} · ${esc(x.status||'Open')}<p>${esc(x.message||'')}</p><small>${esc(x.email||'')} · ${esc(x.createdAt||'')}</small><br><button class="secondary" data-ticket-status="${esc(x.id)}" data-next-status="${x.status==='Resolved'?'Open':'Resolved'}">Mark ${x.status==='Resolved'?'Open':'Resolved'}</button></div>`).join(''):'No feedback submitted yet.';await dnOwnerRefreshBackup();}catch(e){console.error(e);$('ownerSettingsStatus').textContent='Admin data load nahi hua. Firestore Rules publish karein.';}}
-async function dnOwnerRefreshBackup(){if(!dnIsOwner())return;$('ownerBackupStatus').textContent='Per-user automatic backups remain private. Owner-wide backup inspection and restore is marked backend-required; each user can verify and restore their own backup in Backup & Restore.';}
+async function dnOwnerRefreshBackup(){
+  if(!dnIsOwner()) return;
+  const status=$('ownerBackupStatus');
+  status.textContent='Checking backup metadata…';
+  try {
+    const snap=await getDocs(collection(db,'publicSettings','backupStatus','users'));
+    const rows=snap.docs.map(d=>({uid:d.id,...d.data()})).sort((a,b)=>String(b.lastBackupAt||'').localeCompare(String(a.lastBackupAt||'')));
+    const latest=rows[0];
+    const latestText=latest?.lastBackupAt ? new Date(latest.lastBackupAt).toLocaleString('en-IN') : 'No backup report received yet';
+    status.innerHTML=`<strong>${rows.length}</strong> account(s) have reported an automatic backup. Latest report: <strong>${esc(latestText)}</strong>.`+
+      (rows.length ? `<div class="resource"><strong>Recent backup reports</strong>${rows.slice(0,10).map(r=>`<p><code>${esc(r.uid)}</code> · ${esc(r.lastBackupAt?new Date(r.lastBackupAt).toLocaleString('en-IN'):'Unknown date')}</p>`).join('')}</div>` : '<p class="muted">Reports appear after each account successfully creates its next automatic cloud backup. Existing backup files are not read or exposed here.</p>');
+  } catch(e) {
+    console.error('Owner backup status refresh failed:',e);
+    status.textContent=e?.code==='permission-denied'?'Permission denied. Publish the updated firestore.rules file, then refresh.':'Could not load backup reports. Check internet and Firestore Rules.';
+  }
+}
 $('ownerSaveSettings')?.addEventListener('click',async()=>{if(!dnIsOwner())return;try{await setDoc(doc(db,'publicSettings','siteControls'),{maintenance:$('ownerMaintenanceToggle').checked,announcement:$('ownerAnnouncementText').value.trim(),updatedAt:new Date().toISOString(),updatedBy:activeUser.uid});$('ownerMaintenanceStatus').textContent=$('ownerMaintenanceToggle').checked?'ON':'OFF';$('ownerSettingsStatus').textContent='Website settings saved.';}catch(e){console.error(e);$('ownerSettingsStatus').textContent='Save failed. Firestore Rules check karein.';}});
 $('ownerUserAccessForm')?.addEventListener('submit',async e=>{e.preventDefault();if(!dnIsOwner())return;const uid=$('ownerTargetUid').value.trim();if(!uid||uid===activeUser?.uid)return $('ownerUserStatus').textContent='Owner account ko block nahi kar sakte.';try{await setDoc(doc(db,'publicSettings','userAccess','members',uid),{blocked:$('ownerUserAction').value==='blocked',updatedAt:new Date().toISOString(),updatedBy:activeUser.uid});$('ownerUserStatus').textContent=$('ownerUserAction').value==='blocked'?'App access blocked for this UID.':'App access restored for this UID.';e.target.reset();}catch(err){console.error(err);$('ownerUserStatus').textContent='Access update failed. Firestore Rules publish karein.';}});
 $('ownerRefreshBackup')?.addEventListener('click',dnOwnerRefreshBackup);
