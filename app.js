@@ -529,19 +529,24 @@ async function dnLoadVacancySites() {
     $('vacancyList').innerHTML = '<article class="panel">Vacancy links load nahi hue. Firebase Rules publish hain ya nahi, check karein.</article>';
   }
   dnRenderVacancies();
-  dnSyncOwnerNavigation();
 }
 function dnIsOwner() { return dnIsOwnerUser(activeUser); }
+function dnUpdateOwnerVisibility(user = activeUser) {
+  const allowed = dnIsOwnerUser(user) && user.emailVerified === true;
+  ['ownerNav', 'ownerNavLabel', 'ownerTopNav'].forEach(id => {
+    const el = $(id);
+    if (el) el.hidden = !allowed;
+  });
+  return allowed;
+}
 function dnRenderVacancies() {
   const groups = ['Government Jobs','Private Jobs','Internships','Results & Admit Cards','Scholarships'];
   $('vacancyList').innerHTML = dnVacancySites.length ? groups.map(group => {
     const rows = dnVacancySites.filter(x => x.category === group && x.active !== false);
     return rows.length ? `<article class="panel"><h2>${esc(group)}</h2>${rows.map(x => `<a class="resource" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><strong>${esc(x.title)}</strong><br><span class="muted">${esc(x.description||'Open official website')}</span> ↗</a>`).join('')}</article>` : '';
   }).join('') || '<article class="panel">Abhi koi active vacancy website add nahi hai.</article>' : '<article class="panel">Abhi owner ne website links add nahi kiye hain.</article>';
-  if ($('ownerNav')) {
-    $('ownerNav').hidden = !dnIsOwner(); $('ownerNavLabel').hidden = !dnIsOwner();
-  }
-  if (dnIsOwner()) dnRenderOwnerVacancies();
+  const ownerAllowed = dnUpdateOwnerVisibility();
+  if (ownerAllowed) dnRenderOwnerVacancies();
 }
 function dnRenderOwnerVacancies() {
   if (!$('ownerVacancyRows')) return;
@@ -594,21 +599,11 @@ function dnRenderExtra() {
   dnRenderVacancies();
 }
 // Restore extra feature data from existing Firestore document after account data is loaded.
-function dnSyncOwnerNavigation(user = activeUser) {
-  const allowed = !!user && String(user.email || '').trim().toLowerCase() === DN_OWNER_EMAIL;
-  const top = $('ownerTopNav');
-  const side = $('ownerNav');
-  const label = $('ownerNavLabel');
-  if (top) top.hidden = !allowed;
-  if (side) side.hidden = !allowed;
-  if (label) label.hidden = !allowed;
-  return allowed;
-}
-
 const dnOriginalLoadUserCloudData = loadUserCloudData;
 loadUserCloudData = async function(user) {
   await dnOriginalLoadUserCloudData(user);
-  dnSyncOwnerNavigation(user);
+  // Refresh owner controls immediately after the signed-in profile is established.
+  dnUpdateOwnerVisibility(user);
   try {
     const snap=await getDoc(doc(db,'users',user.uid,'appData','main'));
     const data=snap.exists()?snap.data().dailynestExtra:null;
@@ -705,7 +700,7 @@ $('ownerRefreshBackup')?.addEventListener('click',dnOwnerRefreshBackup);
 $('supportForm')?.addEventListener('submit',async e=>{e.preventDefault();if(!activeUser||!cloudReady)return $('supportStatus').textContent='Please login first.';try{const id=crypto.randomUUID();await setDoc(doc(db,'supportTickets',id),{uid:activeUser.uid,email:activeUser.email||'',category:$('supportCategory').value,subject:$('supportSubject').value.trim(),message:$('supportMessage').value.trim(),status:'Open',createdAt:new Date().toISOString()});e.target.reset();$('supportStatus').textContent='Feedback submitted. Thank you.';}catch(err){console.error(err);$('supportStatus').textContent='Could not submit. Firestore Rules update required.';}});
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-ticket-status]');if(!b||!dnIsOwner())return;try{await setDoc(doc(db,'supportTickets',b.dataset.ticketStatus),{status:b.dataset.nextStatus,updatedAt:new Date().toISOString(),updatedBy:activeUser.uid},{merge:true});dnOwnerRefresh();}catch(err){console.error(err);}});
 // Render after the initial login callback and on navigation into date-driven pages.
-const dnOriginalNav=nav;nav=function(id){dnOriginalNav(id);dnSyncOwnerNavigation();if(id==='activityCalendar')dnRenderCalendar();if(id==='documentLocker')dnLockerRender();if(id==='ownerPanel'&&!dnIsOwner())nav('dashboard');if(id==='ownerPanel'&&dnIsOwner())dnOwnerRefresh();};
+const dnOriginalNav=nav;nav=function(id){dnOriginalNav(id);if(id==='activityCalendar')dnRenderCalendar();if(id==='documentLocker')dnLockerRender();if(id==='ownerPanel'&&!dnIsOwner())nav('dashboard');if(id==='ownerPanel'&&dnIsOwner())dnOwnerRefresh();};
 dnRenderExtra();dnRenderCalendar();
 
 const dnOriginalPersist = persist;
