@@ -92,3 +92,17 @@ EmailJS public key is designed for browser use; do not put private keys or email
 - Service worker cache was versioned and `news.json` is fetched network-first so fresh news is not stuck behind a stale cache.
 
 The ZIP has been checked for JavaScript syntax and Python syntax. Live GitHub Actions execution, publisher-feed availability and Firebase login/cloud sync still need to be tested after upload. No Firestore rules, authentication configuration or cloud user data are changed by this news feature.
+
+
+## Consolidated homepage/news update
+- Restores the approved four-card homepage, live personal snapshot, rule-based assistant and browser voice input.
+- Adds Daily News display backed by `news.json`; the GitHub Actions RSS updater is included.
+- Existing student and personal-finance modules remain in the richer feature build.
+- Voice recognition, notifications and service workers depend on browser support and explicit permissions.
+- Features requiring a secure backend, third-party API, native Android access or moderation workflow are not activated by a static GitHub Pages site alone.
+
+
+Important update note: This package intentionally does not include a replacement `news.json` or an additional scheduled workflow. Keep the existing `news.json` (which already contains fetched headlines) and your current `.github/workflows/main.yml`; it already runs `python scripts/update_news.py`. This avoids replacing live news data with an empty placeholder or creating duplicate schedules.
+
+## Latest consolidated owner + locker update
+See `LOCKER-AND-OWNER-SETUP.md` for the confirmed 5 MB per-file / 250 MB per-user locker limits, current device-storage behavior, Owner Console controls, and required Firestore setup. This build does not claim that Drive/Firebase file uploads, Firebase Auth account disabling, global backup restoration, or enforced MFA are active without a trusted backend/provider setup.
