@@ -31,14 +31,15 @@ service cloud.firestore {
       allow create, update, delete: if isOwner();
     }
 
-    // Backup dashboard metadata only. Users write their own timestamp/UID metadata;
-    // only the verified owner can read the directory. Backup payloads remain private under /users.
+    // Backup metadata only. Users can write their own status; owner can read the list.
+    // The private backup JSON remains under /users/{uid}/autoBackups and is not exposed here.
     match /publicSettings/backupStatus/users/{userId} {
-      allow create, update: if signedIn() && request.auth.uid == userId
+      allow create, update: if signedIn()
+        && request.auth.uid == userId
         && request.resource.data.uid == userId
         && request.resource.data.keys().hasOnly(['uid', 'lastBackupAt', 'backupType', 'schemaVersion']);
       allow read: if isOwner();
-      allow delete: if isOwner();
+      allow delete: if false;
     }
 
     // Users can submit their own support tickets; only owner can review/manage all tickets.
