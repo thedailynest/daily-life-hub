@@ -1,7 +1,7 @@
-const CACHE_NAME = 'dailynest-shell-v7';
-const APP_SHELL = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './news.json'];
+const CACHE_NAME = 'dailynest-shell-v8';
+const APP_SHELL = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './news.json', './govt.js', './schemes.json', './govt-updates.json'];
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE_NAME).then(cache => Promise.all(APP_SHELL.map(url => cache.add(url).catch(() => null)))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key)))).then(() => self.clients.claim()));
@@ -9,7 +9,7 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
-  const isNews = new URL(request.url).pathname.endsWith('/news.json');
+  const isNews = /\/(news|govt-updates|schemes)\.json$/.test(new URL(request.url).pathname);
   if (isNews) {
     event.respondWith(fetch(request, {cache:'no-store'}).then(response => {
       if (response && response.ok) {

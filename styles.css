@@ -80,3 +80,17 @@
 /* Backup access remains visible on phones and in My Profile. */
 .profile-backup-panel{border:1px solid #dce7f2;background:linear-gradient(110deg,#f7fbff,#fff)}
 .profile-backup-panel button{min-height:42px}
+
+/* Government hub */
+.gv-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}.gv-tabs button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer}.gv-tabs button.on{background:var(--purple);color:#fff;border-color:var(--purple)}
+.gv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:12px 0}.gv-card h3{margin:0 0 6px;font-size:16px}.gv-card p{margin:8px 0}.gv-card details{margin:8px 0;font-size:13px}.gv-card summary,.gv-finder summary{cursor:pointer;font-weight:700;color:var(--purple)}
+.gv-badge{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;background:#eceaff;color:var(--purple);margin-right:6px}.gv-badge.mp{background:#e6f6ee;color:#16835c}.gv-badge.match{background:#fff3d6;color:#9a6700}
+.gv-why{font-size:12px;color:#16835c;font-weight:700}.gv-btn{display:inline-block;margin-top:6px;background:var(--purple);color:#fff!important;text-decoration:none;font-weight:700;font-size:13px;border-radius:10px;padding:9px 14px}
+.gv-filters{display:grid;gap:10px}.gv-filters input,.gv-filters select{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;font:inherit}.gv-chips{display:flex;gap:6px;flex-wrap:wrap}.gv-chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer}.gv-chip.on{background:var(--purple);color:#fff;border-color:var(--purple)}
+.gv-needs{border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;flex-wrap:wrap;gap:6px 16px}.gv-needs label{flex-direction:row;align-items:center;gap:6px;margin:0}.gv-count{margin:6px 2px}
+.gv-updates ul{list-style:none;margin:8px 0 0;padding:0}.gv-updates li{padding:9px 0;border-top:1px solid var(--line)}.gv-updates li:first-child{border-top:0}.gv-updates a{font-weight:600;color:var(--ink);text-decoration:none}.gv-updates a:hover{color:var(--purple)}.gv-updates small{display:block;color:var(--muted);margin-top:3px}
+.gv-help{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.gv-hl{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink)}.gv-hl b{font-size:20px;color:var(--purple);min-width:62px}.gv-hl small{display:block;color:var(--muted);font-size:11px}
+.gv-link{background:none;border:0;color:var(--purple);font-weight:700;cursor:pointer;padding:0;text-decoration:underline}
+
+/* Mobile header fix: keep the top menu inside the screen (scrolls sideways inside the bar) */
+@media(max-width:1100px){header.topbar{min-width:0;max-width:100%}header.topbar .brand,header.topbar .account-menu,header.topbar #menu{flex:0 0 auto}header.topbar .topnav{flex:1 1 0;min-width:0;overflow-x:auto;justify-content:flex-start;margin:0;scrollbar-width:none}header.topbar .topnav::-webkit-scrollbar{display:none}header.topbar .topnav button{flex:0 0 auto}}

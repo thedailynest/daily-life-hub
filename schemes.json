@@ -1,0 +1,916 @@
+{
+ "updated": "2026-12-05",
+ "note": "Ye list DailyNest ne general jaankari se banayi hai. Rashi, tareekh aur eligibility badalti rehti hai; apply karne se pehle official website par zaroor verify karein.",
+ "categories": [
+  {
+   "id": "farmer",
+   "label": "Farmers & Agriculture"
+  },
+  {
+   "id": "health",
+   "label": "Health"
+  },
+  {
+   "id": "housing",
+   "label": "Housing & Energy"
+  },
+  {
+   "id": "women",
+   "label": "Women & Child"
+  },
+  {
+   "id": "student",
+   "label": "Students & Education"
+  },
+  {
+   "id": "business",
+   "label": "Business & Loans"
+  },
+  {
+   "id": "pension",
+   "label": "Pension & Insurance"
+  },
+  {
+   "id": "skill",
+   "label": "Jobs & Skills"
+  },
+  {
+   "id": "banking",
+   "label": "Banking & Food"
+  },
+  {
+   "id": "mp",
+   "label": "Madhya Pradesh"
+  }
+ ],
+ "schemes": [
+  {
+   "id": "pm-kisan",
+   "name": "PM-KISAN Samman Nidhi",
+   "level": "central",
+   "cats": [
+    "farmer"
+   ],
+   "summary": "Eligible kisan parivaron ko seedha bank mein income support.",
+   "benefit": "₹6,000 per year, 3 kiston mein, seedha bank account mein.",
+   "eligibility": "Eligible kisan parivar (zameen records ke saath). Kuch categories (jaise income-tax dene wale, sanstha-gat zameen dharak) excluded hain. eKYC zaroori hai.",
+   "documents": [
+    "Aadhaar",
+    "Zameen ke record",
+    "Bank account (Aadhaar se linked)",
+    "Mobile number"
+   ],
+   "how": "pmkisan.gov.in par 'Farmers Corner' se new registration karein ya CSC/local agriculture office jayein.",
+   "link": "https://pmkisan.gov.in/",
+   "elig": {
+    "occupations": [
+     "farmer"
+    ]
+   }
+  },
+  {
+   "id": "pmfby",
+   "name": "PM Fasal Bima Yojana",
+   "level": "central",
+   "cats": [
+    "farmer"
+   ],
+   "summary": "Prakritik aapda, keede ya bimari se fasal nuksan par bima.",
+   "benefit": "Fasal nuksan par bima claim; kisan ka premium kam rakha jata hai.",
+   "eligibility": "Adhisuchit fasal ugane wale kisan (maalik ya batai-dar, scheme rules ke anusar).",
+   "documents": [
+    "Aadhaar",
+    "Bank account",
+    "Zameen/ bowai ka praman",
+    "Fasal ka vivaran"
+   ],
+   "how": "Bank, CSC ya pmfby.gov.in se, season ki last date se pehle apply karein.",
+   "link": "https://pmfby.gov.in/",
+   "elig": {
+    "occupations": [
+     "farmer"
+    ]
+   }
+  },
+  {
+   "id": "kcc",
+   "name": "Kisan Credit Card (KCC)",
+   "level": "central",
+   "cats": [
+    "farmer",
+    "business"
+   ],
+   "summary": "Kheti, pashupalan aur machhli palan ke liye kam byaaj par short-term loan.",
+   "benefit": "Fasal aur kheti ke kharch ke liye credit limit; scheme ke niyam anusar byaaj mein chhoot.",
+   "eligibility": "Kisan, batai-dar, pashupalak aur machhua (bank ke niyam anusar).",
+   "documents": [
+    "Aadhaar",
+    "PAN (agar ho)",
+    "Zameen ke record",
+    "Photo"
+   ],
+   "how": "Apne bank ya cooperative bank ki shakha mein KCC form bharein.",
+   "link": "https://www.myscheme.gov.in/",
+   "elig": {
+    "occupations": [
+     "farmer"
+    ]
+   }
+  },
+  {
+   "id": "pm-kmy",
+   "name": "PM Kisan Maandhan (Kisan Pension)",
+   "level": "central",
+   "cats": [
+    "farmer",
+    "pension"
+   ],
+   "summary": "Chhote aur seemant kisanon ke liye budhape ki pension yojana.",
+   "benefit": "60 saal ke baad monthly pension (scheme ke niyam anusar).",
+   "eligibility": "Chhote/seemant kisan, entry age 18–40 saal.",
+   "documents": [
+    "Aadhaar",
+    "Bank account",
+    "Zameen ke record"
+   ],
+   "how": "Nazdiki CSC par registration karein ya maandhan.in dekhein.",
+   "link": "https://maandhan.in/",
+   "elig": {
+    "occupations": [
+     "farmer"
+    ],
+    "minAge": 18,
+    "maxAge": 40
+   }
+  },
+  {
+   "id": "pmjay",
+   "name": "Ayushman Bharat PM-JAY",
+   "level": "central",
+   "cats": [
+    "health"
+   ],
+   "summary": "Gareeb aur kamzor parivaron ke liye cashless ilaaj ka health cover.",
+   "benefit": "Eligible parivar ko ₹5 lakh tak ka saalana cashless health cover; 70+ saal ke senior citizens ke liye alag vistaar bhi hai.",
+   "eligibility": "Parivar ki eligibility official list (SECC/ scheme criteria) par nirbhar hai. Portal par apni eligibility check karein.",
+   "documents": [
+    "Aadhaar",
+    "Ration card",
+    "Parivar ki pehchaan ka praman"
+   ],
+   "how": "pmjay.gov.in par 'Am I Eligible' se check karein, phir Ayushman card ke liye empanelled hospital / CSC jayein.",
+   "link": "https://pmjay.gov.in/",
+   "elig": {}
+  },
+  {
+   "id": "pmay",
+   "name": "PM Awas Yojana (Urban/Gramin)",
+   "level": "central",
+   "cats": [
+    "housing"
+   ],
+   "summary": "Pakka ghar na hone par ghar banane ya kharidne mein sahayata.",
+   "benefit": "Eligible parivar ko ghar ke liye aarthik sahayata ya subsidy.",
+   "eligibility": "Jinke paas pakka ghar nahi hai aur jo scheme ke aay/ category niyam poore karte hain.",
+   "documents": [
+    "Aadhaar",
+    "Income praman",
+    "Bank account",
+    "Zameen/ ghar ke kagaz (jahan zaroori)"
+   ],
+   "how": "Shahri ke liye pmaymis.gov.in; gramin ke liye gram panchayat / janpad office.",
+   "link": "https://pmaymis.gov.in/",
+   "elig": {
+    "requires": [
+     "noHouse"
+    ]
+   }
+  },
+  {
+   "id": "pmuy",
+   "name": "PM Ujjwala Yojana",
+   "level": "central",
+   "cats": [
+    "women",
+    "housing"
+   ],
+   "summary": "Gareeb parivaron ki mahilaon ko LPG connection.",
+   "benefit": "LPG connection (scheme ke niyam anusar sahayata).",
+   "eligibility": "Gareeb parivar ki vayask mahila, jiske ghar mein pehle se LPG connection nahi hai.",
+   "documents": [
+    "Aadhaar",
+    "Ration card / parivar praman",
+    "Bank account",
+    "KYC form"
+   ],
+   "how": "pmuy.gov.in se form ya nazdiki LPG distributor.",
+   "link": "https://www.pmuy.gov.in/",
+   "elig": {
+    "gender": "female"
+   }
+  },
+  {
+   "id": "pmjdy",
+   "name": "PM Jan Dhan Yojana",
+   "level": "central",
+   "cats": [
+    "banking"
+   ],
+   "summary": "Zero-balance basic bank account.",
+   "benefit": "Basic bank account, RuPay debit card aur scheme ke niyam anusar accident cover.",
+   "eligibility": "Koi bhi bharatiya nagrik jiska bank account nahi hai.",
+   "documents": [
+    "Aadhaar ya koi valid ID",
+    "Photo"
+   ],
+   "how": "Kisi bhi bank shakha ya Bank Mitra se account kholein.",
+   "link": "https://pmjdy.gov.in/",
+   "elig": {}
+  },
+  {
+   "id": "pmsby",
+   "name": "PM Suraksha Bima Yojana",
+   "level": "central",
+   "cats": [
+    "pension"
+   ],
+   "summary": "Sasta accident insurance.",
+   "benefit": "Accident mein maut/ purn viklangta par ₹2 lakh, aanshik par ₹1 lakh; premium ₹20 per year.",
+   "eligibility": "Umra 18–70 saal, bank account ke saath auto-debit.",
+   "documents": [
+    "Aadhaar",
+    "Bank account"
+   ],
+   "how": "Apne bank/ net banking se enroll karein.",
+   "link": "https://jansuraksha.gov.in/",
+   "elig": {
+    "minAge": 18,
+    "maxAge": 70
+   }
+  },
+  {
+   "id": "pmjjby",
+   "name": "PM Jeevan Jyoti Bima Yojana",
+   "level": "central",
+   "cats": [
+    "pension"
+   ],
+   "summary": "Sasta life insurance.",
+   "benefit": "₹2 lakh ka jeevan bima; premium ₹436 per year.",
+   "eligibility": "Umra 18–50 saal, bank account ke saath auto-debit.",
+   "documents": [
+    "Aadhaar",
+    "Bank account"
+   ],
+   "how": "Apne bank/ net banking se enroll karein.",
+   "link": "https://jansuraksha.gov.in/",
+   "elig": {
+    "minAge": 18,
+    "maxAge": 50
+   }
+  },
+  {
+   "id": "apy",
+   "name": "Atal Pension Yojana",
+   "level": "central",
+   "cats": [
+    "pension"
+   ],
+   "summary": "Asangathit kshetra ke liye pakki pension.",
+   "benefit": "60 saal ke baad ₹1,000 se ₹5,000 monthly pension (yogdan ke anusar).",
+   "eligibility": "Umra 18–40 saal; bank account zaroori. Income-tax dene wale eligible nahi hain (scheme niyam).",
+   "documents": [
+    "Aadhaar",
+    "Bank account",
+    "Mobile number"
+   ],
+   "how": "Apne bank mein APY form bharein.",
+   "link": "https://jansuraksha.gov.in/",
+   "elig": {
+    "minAge": 18,
+    "maxAge": 40
+   }
+  },
+  {
+   "id": "ssy",
+   "name": "Sukanya Samriddhi Yojana",
+   "level": "central",
+   "cats": [
+    "women",
+    "pension"
+   ],
+   "summary": "Beti ki padhai aur shaadi ke liye bachat yojana.",
+   "benefit": "Post office/bank mein bachat khata; byaaj dar sarkar samay-samay par tay karti hai.",
+   "eligibility": "Beti ki umra 10 saal se kam par khata khulta hai.",
+   "documents": [
+    "Beti ka birth certificate",
+    "Mata-pita ka ID aur address praman"
+   ],
+   "how": "Post office ya authorised bank mein khata kholein.",
+   "link": "https://www.indiapost.gov.in/",
+   "elig": {
+    "requires": [
+     "girlChild"
+    ]
+   }
+  },
+  {
+   "id": "mudra",
+   "name": "PM Mudra Yojana",
+   "level": "central",
+   "cats": [
+    "business"
+   ],
+   "summary": "Chhote vyapar ke liye bina guarantee ka loan.",
+   "benefit": "Shishu, Kishore, Tarun categories mein loan (limit scheme ke anusar badal sakti hai).",
+   "eligibility": "Gair-krishi chhote vyapar/ udyog (dukaan, service, manufacturing).",
+   "documents": [
+    "Aadhaar",
+    "PAN",
+    "Vyapar ka praman/ yojana",
+    "Bank statement"
+   ],
+   "how": "Bank/ NBFC/ udyamimitra se apply karein.",
+   "link": "https://www.mudra.org.in/",
+   "elig": {
+    "occupations": [
+     "business"
+    ],
+    "requires": [
+     "loan"
+    ]
+   }
+  },
+  {
+   "id": "standup",
+   "name": "Stand-Up India",
+   "level": "central",
+   "cats": [
+    "business",
+    "women"
+   ],
+   "summary": "SC/ST aur mahila udyamiyon ke liye bank loan.",
+   "benefit": "₹10 lakh se ₹1 crore tak ka bank loan (nayi enterprise ke liye).",
+   "eligibility": "SC/ST ya mahila udyami; manufacturing, service ya trading ki nayi (greenfield) enterprise.",
+   "documents": [
+    "Aadhaar",
+    "PAN",
+    "Project report",
+    "Jaati praman (SC/ST ke liye)"
+   ],
+   "how": "standupmitra.in par apply karein ya bank se milein.",
+   "link": "https://www.standupmitra.in/",
+   "elig": {
+    "any": [
+     {
+      "categories": [
+       "SC",
+       "ST"
+      ]
+     },
+     {
+      "gender": "female"
+     }
+    ],
+    "requires": [
+     "loan"
+    ]
+   }
+  },
+  {
+   "id": "svanidhi",
+   "name": "PM SVANidhi",
+   "level": "central",
+   "cats": [
+    "business"
+   ],
+   "summary": "Street vendors ke liye working capital loan.",
+   "benefit": "Chhota working-capital loan, samay par chukane par agle loan ka mauka.",
+   "eligibility": "Shahri street vendor (vending certificate/ survey ke anusar).",
+   "documents": [
+    "Aadhaar",
+    "Vending praman/ ID",
+    "Bank account"
+   ],
+   "how": "pmsvanidhi.mohua.gov.in ya nagar nigam se.",
+   "link": "https://pmsvanidhi.mohua.gov.in/",
+   "elig": {
+    "occupations": [
+     "vendor"
+    ]
+   }
+  },
+  {
+   "id": "vishwakarma",
+   "name": "PM Vishwakarma",
+   "level": "central",
+   "cats": [
+    "skill",
+    "business"
+   ],
+   "summary": "Parampragat shilpkaaron aur kaarigaron ke liye.",
+   "benefit": "Pehchaan, skill training (stipend ke saath), toolkit sahayata aur credit support.",
+   "eligibility": "Scheme mein shamil 18 trades ke kaarigar/ shilpkaar (criteria portal par).",
+   "documents": [
+    "Aadhaar",
+    "Mobile number",
+    "Bank account",
+    "Trade ka vivaran"
+   ],
+   "how": "pmvishwakarma.gov.in par registration (CSC ke through).",
+   "link": "https://pmvishwakarma.gov.in/",
+   "elig": {
+    "occupations": [
+     "artisan"
+    ]
+   }
+  },
+  {
+   "id": "pmkvy",
+   "name": "Skill India / PMKVY",
+   "level": "central",
+   "cats": [
+    "skill"
+   ],
+   "summary": "Muft ya sasti short-term skill training aur certificate.",
+   "benefit": "Skill training aur certification.",
+   "eligibility": "Training centre aur course ke anusar; aam taur par youth.",
+   "documents": [
+    "Aadhaar",
+    "Education certificate",
+    "Bank account"
+   ],
+   "how": "skillindiadigital.gov.in par course dhoondhein.",
+   "link": "https://www.skillindiadigital.gov.in/",
+   "elig": {
+    "requires": [
+     "skill"
+    ]
+   }
+  },
+  {
+   "id": "mgnrega",
+   "name": "MGNREGA",
+   "level": "central",
+   "cats": [
+    "skill"
+   ],
+   "summary": "Gramin parivaron ko rozgar ki guarantee.",
+   "benefit": "Maangne par ek parivar ko saal mein 100 din tak mazdoori ka kaam.",
+   "eligibility": "Gramin parivar ke vayask sadasya jo unskilled manual kaam karna chahte hain.",
+   "documents": [
+    "Job card",
+    "Aadhaar",
+    "Bank account"
+   ],
+   "how": "Gram panchayat mein job card ke liye apply karein.",
+   "link": "https://nrega.nic.in/",
+   "elig": {
+    "area": "rural"
+   }
+  },
+  {
+   "id": "eshram",
+   "name": "e-Shram (Asangathit Mazdoor)",
+   "level": "central",
+   "cats": [
+    "skill",
+    "pension"
+   ],
+   "summary": "Asangathit kshetra ke mazdooron ka national registration.",
+   "benefit": "e-Shram card/ UAN; accident insurance jaise labh scheme ke niyam anusar.",
+   "eligibility": "Asangathit mazdoor, umra 16–59 saal, jo EPFO/ESIC ke member nahi hain.",
+   "documents": [
+    "Aadhaar",
+    "Aadhaar se linked mobile",
+    "Bank account"
+   ],
+   "how": "eshram.gov.in ya CSC par muft registration.",
+   "link": "https://eshram.gov.in/",
+   "elig": {
+    "occupations": [
+     "labour"
+    ],
+    "minAge": 16,
+    "maxAge": 59
+   }
+  },
+  {
+   "id": "suryaghar",
+   "name": "PM Surya Ghar Muft Bijli",
+   "level": "central",
+   "cats": [
+    "housing"
+   ],
+   "summary": "Ghar ki chhat par solar lagane par subsidy.",
+   "benefit": "Rooftop solar par subsidy aur bijli bill mein bachat.",
+   "eligibility": "Apna ghar/ chhat wale parivar jinke paas valid bijli connection hai.",
+   "documents": [
+    "Bijli bill",
+    "Aadhaar",
+    "Bank account"
+   ],
+   "how": "pmsuryaghar.gov.in par registration karein.",
+   "link": "https://pmsuryaghar.gov.in/",
+   "elig": {}
+  },
+  {
+   "id": "pmmvy",
+   "name": "PM Matru Vandana Yojana",
+   "level": "central",
+   "cats": [
+    "women",
+    "health"
+   ],
+   "summary": "Garbhwati aur stanpan karane wali mahilaon ko poshan sahayata.",
+   "benefit": "Scheme ke niyam anusar kiston mein nakad sahayata.",
+   "eligibility": "Garbhwati/ stanpan karane wali mahila (pehle jeevit bachche ke liye, scheme niyam anusar).",
+   "documents": [
+    "Aadhaar",
+    "MCP card",
+    "Bank account"
+   ],
+   "how": "Anganwadi kendra / ASHA se sampark karein.",
+   "link": "https://pmmvy.wcd.gov.in/",
+   "elig": {
+    "gender": "female",
+    "requires": [
+     "pregnant"
+    ]
+   }
+  },
+  {
+   "id": "janaushadhi",
+   "name": "Jan Aushadhi Kendra",
+   "level": "central",
+   "cats": [
+    "health"
+   ],
+   "summary": "Sasti generic dawaiyan.",
+   "benefit": "Branded dawaiyon se kafi sasti generic dawaiyan.",
+   "eligibility": "Koi bhi nagrik.",
+   "documents": [],
+   "how": "Nazdiki Jan Aushadhi Kendra dhoondhne ke liye portal dekhein.",
+   "link": "https://janaushadhi.gov.in/",
+   "elig": {}
+  },
+  {
+   "id": "nfsa",
+   "name": "Ration Card / Muft Anaaj (NFSA)",
+   "level": "central",
+   "cats": [
+    "banking"
+   ],
+   "summary": "Rashtriya Khadya Suraksha Adhiniyam ke tahat subsidised/ muft anaaj.",
+   "benefit": "Eligible parivar ko ration card par anaaj.",
+   "eligibility": "Priority household / Antyodaya parivar (rajya ki list ke anusar).",
+   "documents": [
+    "Aadhaar",
+    "Parivar ke sadasyon ke ID",
+    "Address praman"
+   ],
+   "how": "Apne rajya ke khadya vibhag ki website/ ration office se apply karein.",
+   "link": "https://nfsa.gov.in/",
+   "elig": {}
+  },
+  {
+   "id": "startup-india",
+   "name": "Startup India",
+   "level": "central",
+   "cats": [
+    "business"
+   ],
+   "summary": "Startups ke liye recognition aur sarkari labh.",
+   "benefit": "Recognition, tax/ compliance labh aur funding ke mauke (scheme ke niyam anusar).",
+   "eligibility": "DPIIT-recognised startup banne ke criteria poore karne wali company.",
+   "documents": [
+    "Company registration",
+    "Business details"
+   ],
+   "how": "startupindia.gov.in par registration.",
+   "link": "https://www.startupindia.gov.in/",
+   "elig": {
+    "occupations": [
+     "business"
+    ]
+   }
+  },
+  {
+   "id": "nsap",
+   "name": "Rashtriya Samajik Sahayata (NSAP Pension)",
+   "level": "central",
+   "cats": [
+    "pension"
+   ],
+   "summary": "Budhape, vidhwa aur viklang pension.",
+   "benefit": "Eligible BPL vyaktiyon ko monthly pension (rajya anusar rashi alag).",
+   "eligibility": "Buzurg, vidhwa aur viklang vyakti jo BPL/ rajya ke criteria mein aate hain.",
+   "documents": [
+    "Aadhaar",
+    "BPL/ income praman",
+    "Age praman",
+    "Bank account"
+   ],
+   "how": "Gram panchayat / nagar nigam / samajik nyay vibhag se apply karein.",
+   "link": "https://nsap.nic.in/",
+   "elig": {}
+  },
+  {
+   "id": "mp-ladli-behna",
+   "name": "Mukhyamantri Ladli Behna Yojana (MP)",
+   "level": "mp",
+   "cats": [
+    "mp",
+    "women"
+   ],
+   "summary": "MP ki eligible mahilaon ko monthly aarthik sahayata.",
+   "benefit": "Monthly seedhi aarthik sahayata (rashi aur niyam sarkar badalti rehti hai).",
+   "eligibility": "MP ki sthayi nivasi eligible mahila; umra aur parivar ki aay ki seema portal par dekhein.",
+   "documents": [
+    "Samagra ID",
+    "Aadhaar",
+    "Bank account (Aadhaar linked)"
+   ],
+   "how": "Portal/ nazdiki camp / ward-gram office se jaankari lein.",
+   "link": "https://cmladlibahna.mp.gov.in/",
+   "elig": {
+    "state": "mp",
+    "gender": "female"
+   }
+  },
+  {
+   "id": "mp-ladli-laxmi",
+   "name": "Ladli Laxmi Yojana (MP)",
+   "level": "mp",
+   "cats": [
+    "mp",
+    "women"
+   ],
+   "summary": "MP mein beti ke bhavishya ke liye bachat-aadharit yojana.",
+   "benefit": "Beti ki padhai aur vivah ke liye aarthik sahayata (niyam anusar).",
+   "eligibility": "MP mein janmi beti, parivar scheme ke criteria ke anusar.",
+   "documents": [
+    "Beti ka birth certificate",
+    "Samagra ID",
+    "Mata-pita ka ID"
+   ],
+   "how": "Anganwadi kendra / sambandhit vibhag se registration karein.",
+   "link": "https://www.mp.gov.in/",
+   "elig": {
+    "state": "mp",
+    "requires": [
+     "girlChild"
+    ]
+   }
+  },
+  {
+   "id": "mp-kisan-kalyan",
+   "name": "Mukhyamantri Kisan Kalyan Yojana (MP)",
+   "level": "mp",
+   "cats": [
+    "mp",
+    "farmer"
+   ],
+   "summary": "PM-KISAN labhaarthi MP kisanon ko rajya ki taraf se atirikt sahayata.",
+   "benefit": "PM-KISAN ke alawa rajya ki sahayata (rashi sarkar tay karti hai).",
+   "eligibility": "MP ke PM-KISAN labhaarthi kisan.",
+   "documents": [
+    "PM-KISAN registration",
+    "Aadhaar",
+    "Bank account"
+   ],
+   "how": "Krishi vibhag se jaankari lein.",
+   "link": "https://www.mp.gov.in/",
+   "elig": {
+    "state": "mp",
+    "occupations": [
+     "farmer"
+    ]
+   }
+  },
+  {
+   "id": "mp-medhavi",
+   "name": "Mukhyamantri Medhavi Vidyarthi Yojana (MP)",
+   "level": "mp",
+   "cats": [
+    "mp",
+    "student"
+   ],
+   "summary": "MP ke medhavi chhatron ko uchch shiksha mein fees sahayata.",
+   "benefit": "Eligible chhatron ko course fees mein sahayata (scheme ke niyam anusar).",
+   "eligibility": "MP ke medhavi chhatra jo scheme ki merit/ income shartein poori karte hain.",
+   "documents": [
+    "Marksheet",
+    "Samagra ID",
+    "Income praman",
+    "Admission praman"
+   ],
+   "how": "MP scholarship/ uchch shiksha vibhag portal se.",
+   "link": "https://scholarshipportal.mp.nic.in/",
+   "elig": {
+    "state": "mp",
+    "occupations": [
+     "student"
+    ]
+   }
+  }
+ ],
+ "scholarships": [
+  {
+   "id": "nsp",
+   "name": "National Scholarship Portal (NSP)",
+   "summary": "Central aur kai rajya ki scholarships ka ek hi portal.",
+   "link": "https://scholarships.gov.in/"
+  },
+  {
+   "id": "mp-scholar",
+   "name": "MP Scholarship Portal",
+   "summary": "Madhya Pradesh ke chhatron ke liye rajya ki scholarships.",
+   "link": "https://scholarshipportal.mp.nic.in/"
+  },
+  {
+   "id": "inspire",
+   "name": "INSPIRE Scholarship (DST)",
+   "summary": "Science mein behtar chhatron ke liye.",
+   "link": "https://online-inspire.gov.in/"
+  },
+  {
+   "id": "aicte",
+   "name": "AICTE Pragati/ Saksham",
+   "summary": "Technical education ki chhatraon aur divyang chhatron ke liye (NSP ke zariye).",
+   "link": "https://scholarships.gov.in/"
+  },
+  {
+   "id": "ncs-ed",
+   "name": "Digital India (DigiLocker) - Marksheet/Certificate",
+   "summary": "Scholarship form ke liye digital documents.",
+   "link": "https://www.digilocker.gov.in/"
+  }
+ ],
+ "exams": [
+  {
+   "name": "National Career Service (NCS)",
+   "group": "Rozgar portal",
+   "link": "https://www.ncs.gov.in/",
+   "note": "Sarkari aur private jobs ki search."
+  },
+  {
+   "name": "Employment News",
+   "group": "Sarkari",
+   "link": "https://www.employmentnews.gov.in/",
+   "note": "Sarkari bharti ki saptahik suchna."
+  },
+  {
+   "name": "UPSC",
+   "group": "Sarkari",
+   "link": "https://upsc.gov.in/",
+   "note": "IAS, IPS aur anya central services ki exams."
+  },
+  {
+   "name": "SSC",
+   "group": "Sarkari",
+   "link": "https://ssc.gov.in/",
+   "note": "Central sarkari vibhagon ki bharti."
+  },
+  {
+   "name": "IBPS",
+   "group": "Banking",
+   "link": "https://www.ibps.in/",
+   "note": "Bank PO/ Clerk ki exams."
+  },
+  {
+   "name": "Indian Railways (RRB)",
+   "group": "Railway",
+   "link": "https://indianrailways.gov.in/",
+   "note": "Railway bharti ki jaankari."
+  },
+  {
+   "name": "NTA",
+   "group": "Entrance",
+   "link": "https://nta.ac.in/",
+   "note": "JEE Main, NEET, CUET jaisi exams."
+  },
+  {
+   "name": "MPESB (MP Employees Selection Board)",
+   "group": "MP",
+   "link": "https://esb.mp.gov.in/",
+   "note": "MP ki sarkari bharti pariksha."
+  },
+  {
+   "name": "MPPSC",
+   "group": "MP",
+   "link": "https://mppsc.mp.gov.in/",
+   "note": "MP Public Service Commission."
+  },
+  {
+   "name": "Apprenticeship India",
+   "group": "Training",
+   "link": "https://www.apprenticeshipindia.gov.in/",
+   "note": "Apprenticeship ke mauke."
+  },
+  {
+   "name": "Join Indian Army",
+   "group": "Defence",
+   "link": "https://joinindianarmy.nic.in/",
+   "note": "Army bharti ki jaankari."
+  }
+ ],
+ "helplines": [
+  {
+   "name": "Emergency (All-in-one)",
+   "number": "112",
+   "note": "Police, fire, ambulance - ek hi number",
+   "group": "Emergency"
+  },
+  {
+   "name": "Police",
+   "number": "100",
+   "note": "",
+   "group": "Emergency"
+  },
+  {
+   "name": "Fire",
+   "number": "101",
+   "note": "",
+   "group": "Emergency"
+  },
+  {
+   "name": "Ambulance",
+   "number": "108",
+   "note": "Rajya ke anusar 102/108",
+   "group": "Emergency"
+  },
+  {
+   "name": "Women Helpline",
+   "number": "181",
+   "note": "Mahilaon ki sahayata",
+   "group": "Women & Child"
+  },
+  {
+   "name": "Child Helpline (CHILDLINE)",
+   "number": "1098",
+   "note": "Bachchon ki madad",
+   "group": "Women & Child"
+  },
+  {
+   "name": "Cyber Crime / Online Fraud",
+   "number": "1930",
+   "note": "Paise ke online fraud ki turant report",
+   "group": "Safety"
+  },
+  {
+   "name": "Senior Citizen Helpline",
+   "number": "14567",
+   "note": "Buzurgon ke liye",
+   "group": "Safety"
+  },
+  {
+   "name": "Free Legal Aid (NALSA)",
+   "number": "15100",
+   "note": "Muft kanooni salah",
+   "group": "Safety"
+  },
+  {
+   "name": "Tele-MANAS (Mental health)",
+   "number": "14416",
+   "note": "Mansik swasthya salah",
+   "group": "Health"
+  },
+  {
+   "name": "Ayushman Bharat Helpline",
+   "number": "14555",
+   "note": "PM-JAY jaankari",
+   "group": "Health"
+  },
+  {
+   "name": "Aadhaar (UIDAI)",
+   "number": "1947",
+   "note": "Aadhaar sambandhi madad",
+   "group": "Services"
+  },
+  {
+   "name": "Voter Helpline",
+   "number": "1950",
+   "note": "Election Commission",
+   "group": "Services"
+  },
+  {
+   "name": "PM-KISAN Helpline",
+   "number": "155261",
+   "note": "Kisan samman nidhi jaankari",
+   "group": "Services"
+  },
+  {
+   "name": "National Consumer Helpline",
+   "number": "1915",
+   "note": "Consumer shikayat",
+   "group": "Services"
+  },
+  {
+   "name": "Highway Helpline",
+   "number": "1033",
+   "note": "Highway par madad",
+   "group": "Services"
+  }
+ ]
+}
