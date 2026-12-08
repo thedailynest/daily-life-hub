@@ -1,10 +1,11 @@
 {
-  "name": "DailyNest",
-  "short_name": "DailyNest",
-  "description": "Everyday finance, productivity and Student Zone tools.",
+  "name": "NEXORA — Global Digital Ecosystem",
+  "short_name": "NEXORA",
+  "description": "One Platform. Two Worlds. Endless Possibilities.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f7fb",
-  "theme_color": "#6958e8"
+  "background_color": "#0e1424",
+  "theme_color": "#5969e8",
+  "icons": [{"src":"assets/nexora-mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
 }

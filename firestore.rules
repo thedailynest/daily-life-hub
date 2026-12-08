@@ -2,49 +2,22 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     function signedIn() { return request.auth != null; }
-    function isOwner() { return signedIn() && request.auth.token.email == 'dailynest.owner@gmail.com' && request.auth.token.email_verified == true; }
-    function userNotBlocked(uid) {
-      return !exists(/databases/$(database)/documents/publicSettings/userAccess/members/$(uid))
-        || get(/databases/$(database)/documents/publicSettings/userAccess/members/$(uid)).data.blocked != true;
+    function isOwner() {
+      return signedIn()
+        && request.auth.token.email == 'dailynest.owner@gmail.com'
+        && request.auth.token.email_verified == true;
     }
-
-    // Private user records. Existing data paths are preserved; a blocked UID loses access.
-    match /users/{userId}/{document=**} {
-      allow read, write: if signedIn() && request.auth.uid == userId && userNotBlocked(userId);
+    // New NEXORA data is isolated by Firebase UID. These rules do not expose legacy DailyNest paths.
+    match /nexoraUsers/{userId}/{document=**} {
+      allow read, write: if signedIn() && request.auth.uid == userId;
     }
-
-    // Public vacancy directory: signed-in users can read; only owner can publish.
-    match /publicSettings/studentVacancySites {
+    match /nexoraPublic/{document=**} {
       allow read: if signedIn();
-      allow create, update, delete: if isOwner();
+      allow write: if isOwner();
     }
-
-    // Public maintenance / announcement settings.
-    match /publicSettings/siteControls {
-      allow read: if signedIn();
-      allow create, update, delete: if isOwner();
-    }
-
-    // User access control is private to the owner; users can read their own status.
-    match /publicSettings/userAccess/members/{userId} {
-      allow read: if isOwner() || (signedIn() && request.auth.uid == userId);
-      allow create, update, delete: if isOwner();
-    }
-
-    // Backup metadata only. Users can write their own status; owner can read the list.
-    // The private backup JSON remains under /users/{uid}/autoBackups and is not exposed here.
-    match /publicSettings/backupStatus/users/{userId} {
-      allow create, update: if signedIn()
-        && request.auth.uid == userId
-        && request.resource.data.uid == userId
-        && request.resource.data.keys().hasOnly(['uid', 'lastBackupAt', 'backupType', 'schemaVersion']);
-      allow read: if isOwner();
-      allow delete: if false;
-    }
-
-    // Users can submit their own support tickets; only owner can review/manage all tickets.
-    match /supportTickets/{ticketId} {
-      allow create: if signedIn() && request.resource.data.uid == request.auth.uid
+    match /nexoraSupport/{ticketId} {
+      allow create: if signedIn()
+        && request.resource.data.uid == request.auth.uid
         && request.resource.data.status == 'Open';
       allow read: if isOwner() || (signedIn() && resource.data.uid == request.auth.uid);
       allow update, delete: if isOwner();
