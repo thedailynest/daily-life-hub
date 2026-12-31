@@ -1,73 +1,689 @@
 {
-  "generatedAt": "2026-12-31T08:18:52.848472Z",
+  "generatedAt": "2026-12-31T17:26:19.828323Z",
   "provider": "Google News RSS",
   "items": [
     {
-      "title": "Thursday briefing: What was it like to report on the biggest stories of 2026? - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUlF2d2FORjFkdHNpVy1Oa1hVUFlIUEM2MEFEaTZfSzVaYjNaSGVKQzNZTXZCTnVpU3lOcEJMZl9PNGdKZ29QbGNFMjM2TGFPYk1WY0xqQTJiNTJHRXNSVDdKQ25rbVZTMk9wWGt5eGh3TFZucDMtSnZydklDeXFWUVR3ZW41YnVwNWE0N2tzVExrVHNXY3ltM3pkcjhTNEJjNElzZlI3SnB3WFNpUEVGTkxsbV9qSGpMSTNILUpB?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-31T08:17:32Z",
+      "title": "टाइगर स्टेट MP में बाघों की मौत का रिकॉर्ड: एक साल में 65 की गई जान, 27 की मौत रिजर्व के बाहर - AajTak",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcHd3UE1MMjBVbkJIdWpHNnZrNi1ScXg0X0ZTOHRUUjZqOHhSYkV0QmZWMGhYakNuS1hSWmJwZXlIYzIxYlc1eFV5cmxCc2luNjBQLUdTZUNfQzBQUGlhclZHSk52ZFNZaGpqbGJ0amJvZmFJNjhqMHo4b1VjRUM3cS1zTFJlVVRRN0tVeG9HTWtjUkk5NHNXcGZKMVh4WUVnY0ZrRUZSekM0MjNmRUxseVpVMWd1Wm0xbXfSAb8BQVVfeXFMUGFsZFZVb0FGUTZKdXoxWkh4VElENWpuc3F1VTZTSkJtdldEd0tUOTVXaXRpcFNNOWRldUhlV2c4SG1XZlZ1TTVlV3ctUE1ndjE1Qm1NMGtPaFFwQlhQMWFSanFpUW9zbnFFVzVnaDJPWVRhMFd3YnZvbVVnQzdTTkphVmhsNWo0OUFNVVpqV0VaUFJZeHN5ckc5azVjQ2hucWZaWkg0RnM4M015eFk3WTJpMzlzSGt4X2NiMDBESDg?oc=5",
+      "source": "AajTak",
+      "published": "2026-12-31T17:10:28Z",
+      "category": "mp",
+      "language": "hi"
+    },
+    {
+      "title": "Pope at Audience: Priests must approach contemporary world with wisdom - Vatican News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQUNFUl9qblU1Q04xOFkySmdUTkJockxMckZ3cy1JWk5TeVJMTnVCUG55c21RNGFBVEk5YmZvaFNvOFREZ3pFN2pDSHFXQXFSaG1OM2NLVF9weUpSM0w3LWhLc1ZrMTlfUDc1WTdsWmRNeWdYVWRsV2FMYk5NTnl5VDdIY0xtRmItXzc2dW1MQlU1aHJkMmhRRU5uYUFGZnM3ZDI5MDR2Q2xVMV9VVnpWSXRHVVY?oc=5",
+      "source": "Vatican News",
+      "published": "2026-12-31T16:33:55Z",
       "category": "world",
       "language": "en"
     },
     {
-      "title": "उज्जैन : महाकाल आणि हरसिद्धी मंदिराबाहेरून भाविकांचे ब्रँडेड बुटांची चोरी मध्य प्रदेशातील उज्जैन येथील महाकाल आणि हरसिद्धी मंदिराबाहेरून भाविकांचे ब्रँडेड बूट चोरल्याप्रकरणी दिल् - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FTEZBZ0FNbEo0TTExbGQyN0tZMHFpVjM3dGp4cm1weld6dTJUNWVFbTh6cGFxN0VrSkV6aEpLRVhTWFBfSDhEN3UtNWhRVm5iVVFEWmhB?oc=5",
-      "source": "Instagram",
-      "published": "2026-12-31T08:10:18Z",
+      "title": "Police expect 100,000 visitors at India Gate today | Latest News Delhi - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWEs2ZFp2RzN0QkdTUTBDMTVJdEVZN1BPWFVTTmpCb21kVTVUS3ZKU2s0WXAxekpqYks2MzNSX0NyT05zdVlIRWZaY0gtMUVCZHY2Q2VzS0x3V04wVTJFT0ZmMHRibi1Xa2dycjloSkpLenNfbTE4SXh3dkhCeDhpamh3R24wTUhrUFRJSi05NlRkZXFJQlZBUTFiRHpzcHZJM2FxSm1zUnQxRWpsc2l2bjY5UUluZ0FXRVRuUNIBwgFBVV95cUxNVWw4TXhKVGQ0ZFF3NklQVHJvbkF5b1pTdUdwWVJOdXN6WUN4eHo3c2VaN1lTMzRVRE5mX0xycTNYNTVkRVBFdFNVS1VSMHdzREI5UVdyVXIzY2JWX1JZd3VvRjhQdWhpSTJWS2hUTHVoMHRCclloMHVhaHZoeVZVV1UyWjdDd2ZITUd2Ty1SeUNUZDBpSC1JcHZQLWY5clRzQkdkaVV1dl9zelFydzMwLTF0OUZWRENzaWFHdFM1UXpEQQ?oc=5",
+      "source": "Hindustan Times",
+      "published": "2026-12-31T16:26:16Z",
+      "category": "india",
+      "language": "en"
+    },
+    {
+      "title": "MP News: उत्तर प्रदेश के दोनों उपमुख्यमंत्रियों से मिले विष्णुदत्त शर्मा, विशेष संपर्क अभियान पर हुई चर्चा | Vishnudutt Sharma met with both Deputy Chief Ministers of Uttar Pradesh; discussions were held regarding the ' - bhaskarhindi.com",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWFh1SmR6QVgzemNFQkF5QWRUeEdFS2RRMzd4ZkVDcFAyb3dGdzctLW5Fb2RQOFFkZDhhZTRKVU9VN1VVSTU2d3lWQmVrZDJBVkxfNTk4b3F6SE5VS2JkV01vTGotY0lpbVQtWFd5TU9fTHhpeVBWS29sZ08xNlRqaXc1b2NsZmpxTXFycDZOV1FBX0dvamxHU1FOSFRmMUZyVXFBbGRLeGtfNHlYRUs5RlZnbDJIa3JpM08tell0cDNBTmdGQk14ak9UYmZYa3lBaXRNeEpOOVdaTWFtSXVnR1Q3WGd5XzBuVTZ3Z183T3gzLWNvTW9qdzhCTXJKVWl5Q0pvamk1ckxnSUJHczJJ?oc=5",
+      "source": "bhaskarhindi.com",
+      "published": "2026-12-31T16:23:38Z",
       "category": "mp",
       "language": "hi"
     },
     {
-      "title": "IIRF AI Rankings 2026: IIT Kharagpur Tops, Check Complete List of AI Institutions in India Here - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNTFrbFBmcHh1aE04RVlyRmFmRlFlR0pDbm5zQXFBVUk5OVJ2VGtKa05ZekxURDRaOWNuRjdMc1JXLXgxVjNHYjc5dVB4OFg2UUR0ZVVDdVVHS2QzbFVRWDgyQ3Q2czNsTHhkOEltTjhmR3E5VTlrUHQ2ZVdkUlUtelZWbEo0Z0Z3NjgzM3NUWWx6UXFzYzJnMDF5LVhwY090ckg4YTNhVGRKR29fUGNUWFRESGxkTWFKQTdDbU9qRFh0c2Q5Wk5LTnZMV1Y?oc=5",
+      "title": "Ajit Agarkar hails Indian women's cricket team’s historic Lord's Test win - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjdqTHJ2V0VISzZBYlVYR2RGekhtR1pHUU5Od0dDTG51VFZFQkZVQ1R5dDlaRnM1Nlp0cnB3WUFIRmk4elNiNzUyN0Q1T01vc2d1UXZFX0luNlRXLUsySjhXZkFOaWVPOXFUdlZLWEg0YlBQQzJYRVdWeEltWjNRbXgzZ0JDNUFZU3lvMkZvNy1GTUxwWjhZcnhjUVBVSEtlYkNNQVdhLUJ6NHRrN3gyT1YzQU5taWljaXlKSlNERGljSmpkV3Jjc201ekI?oc=5",
+      "source": "ANI News",
+      "published": "2026-12-31T16:13:00Z",
+      "category": "sports",
+      "language": "en"
+    },
+    {
+      "title": "India, Great Britain among direct qualifiers for 2028 Olympic cricket - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU2hueDlfREswWDNCN1VScWp0LWE4MHdRcnF2LUZQRkQ5bVJJSDVFY1ZNLXp0WXFWQm8xb2dIRmpTbXdVeFkweHY0dUZheVBadnRKcmlfUGN2V2lRV0o1ZzBPbE5DR1d3WWY5TmRDMGdpczdOdzltYkxOaDVCT09YNEFEUllZSXFVWXo5WWdCbF9WMG8?oc=5",
+      "source": "Yahoo Sports",
+      "published": "2026-12-31T16:05:04Z",
+      "category": "sports",
+      "language": "en"
+    },
+    {
+      "title": "India Men's Cricket Schedule 2027: Border-Gavaskar Trophy, Asia Cup And ODI World Cup; Check Full Fixtures - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObzdTN1dvWE96R05aeWV3bWNKZHRWSVZvRUsta05sTElLb0hpaUIzQjFLSnI4QV9OVDFrUUh1SnAzb0NWNWluSnFhRXdSME5RckVXcjNwWWV6RTczYkVlblFQa21uMncwS0F1bWJLaGhNYm9sdkJNbkQ5UUladjlMY3RXcFBnaDg2aDdiTzQ5WDVEUmVIa1hqYTB0T3I3LWFnWEdpeC1mdkY1YXBSV3c2aHJaeW13NHhVbG8yb0VfbXNvdVBsTWVwUjZvcXprREVEd3E4NlNfWVNDUlBRcnc?oc=5",
+      "source": "NDTV Profit",
+      "published": "2026-12-31T15:57:03Z",
+      "category": "sports",
+      "language": "en"
+    },
+    {
+      "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations - PBS",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDczQ245N3ZKVEdJQ0VmX29Mck9zQU9iV1A3LXdNZVRaSWR0aEFNYVJJVDNiVFdnM3ZzVHQtMDd1MVN0ZkE5dlNzUmtHZWRTd05IeWllVFYwbjBQX0hMdlRwd1JXcFAwSm9YcEM5bXh5TUlzczItVTJtYy1Sc1RkT2ROai1IOHRkUXJ3UUhBYW11WXY4R1NtWl82WGxacHZIWDdRY1VB?oc=5",
+      "source": "PBS",
+      "published": "2026-12-31T15:54:38Z",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "title": "महाजन: फर्स्ट इंडिया की खबर का असर - First India News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zRnBVWFRiYTR0bGZYbXJoOEdpYURBMmhFdEx3SjJ2VW5sQ1lDeXdiYXZWUkVqME9JaEhxMlVWWUNUcUcwTHhCbG42MTg3T3dPalBmelhySWdvQQ?oc=5",
+      "source": "First India News",
+      "published": "2026-12-31T15:54:00Z",
+      "category": "india",
+      "language": "hi"
+    },
+    {
+      "title": "MP में IAS अधिकारियों के तबादले, गृह विभाग की जिम्मेदारी अमित राठौर को, तीन जिलों को मिले नए कलेक्टर - Navbharat Live",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV0dXbGJDQVNqYVJiS2NDSHlrMDk4ZzR3M0ZueDZuTXlrSXZWd2Q5UC1xOF9XN3NGa0J0SFBZUWpZMlhYQTNVY0NOWTVlQTBaWjJydUhKTk5sQXlpdjZ4NDUzejc2bUQyQmxCa2hwUmVCUXlCRVg4SmI5Ry11STZtS0QxemxURm9nbDlhZHUxRGJwbmVPenlNY2FEc2lhQzJzdHd3eGVPTHl4T2xIS2g5b3BEd1l3YldsYUtfNGxCQzRVSDVWb1FWZNIB1gFBVV95cUxPU2MxeU9UcGlSdVBHTGdNdXNXTk9NWHZzQlpTLTBnc196NFlYZWV4LXd1SWlwaU9EU3hQOEswSEI1N29nb0xWb0pPc1ZGM01EVUVXZGtwUDNGQUxDa2g5MFFMeFRmd0QtMkVXeWV0RmQwOTFCX2s3aVNVbnZtX0RjRGdGS21UQWNabnQwa1RIc205TGEybmNJOGljQ05BYXo5UFJRN3laZU0xU3h1cHhhREJibkpQU2gxbTJoc2tOR05OTDlUUHJsUFNQbmFrOG0ybUFQUHZn?oc=5",
+      "source": "Navbharat Live",
+      "published": "2026-12-31T15:49:23Z",
+      "category": "mp",
+      "language": "hi"
+    },
+    {
+      "title": "Thursday briefing: What was it like to report on the biggest stories of 2026? - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUlF2d2FORjFkdHNpVy1Oa1hVUFlIUEM2MEFEaTZfSzVaYjNaSGVKQzNZTXZCTnVpU3lOcEJMZl9PNGdKZ29QbGNFMjM2TGFPYk1WY0xqQTJiNTJHRXNSVDdKQ25rbVZTMk9wWGt5eGh3TFZucDMtSnZydklDeXFWUVR3ZW41YnVwNWE0N2tzVExrVHNXY3ltM3pkcjhTNEJjNElzZlI3SnB3WFNpUEVGTkxsbV9qSGpMSTNILUpB?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-31T15:47:32Z",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "title": "‘Stop picking fights with India’: Why Maldives President Muizzu is facing backlash - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZTVvZmk3NDJJZHVmZzZvZk1RbDZGZnliX3paSEFTUXB4ZlY5dlRCZjdic3J3Y0k0THJqTWxHQ1NWeGxWZ3kyMDVURFhmV3hBLVBjYzc1U0tfYWkwU0FRN21LU0I1R2tkQlJxM1pNWXVMWUEyZHYzQTg2MkZiQXdxX0Q5T0pNZFRUTUZaQzJOVVhmMnl1VEJodUhGOEM1V1dnSW4wX1hQWVFjSW9BUTdUUGFHZUxncXRWekNDNmFwYjRTV1BsSTRvNHBxVUllZDlRandKMThZSUVhcmc5MnB0ZGY3OGTSAesBQVVfeXFMTzRFUFM5Um45TzdVdFNmNW9KMTVFLXhVZ3hZbk0ya0tpQmlIU2V5Q2RyM2gtTUJZTVpWMUpxaUhOR1JJN0djOHB2RXNld25qbXh1Z3UyZ2JLV1JDTWdVLUZ3OUFUc0M5aS1FbmtuSHkxWFBTV2YzMEVEMHJZWmVjNEZ2aU82c1NleC1SaEgxVW5FSG5UOGxzNWZMM3hrSk1uNTNNY1lyalpMeTE0VnJzRzJXb0FjY1N6bWt3NDg3Wk1NZDRQYzN4NDRLSnh2ZEMxblluRGJ1N2JXcW43LVZNNHFaMm9ucC1NeGp5Zw?oc=5",
+      "source": "The Indian Express",
+      "published": "2026-12-31T15:32:47Z",
+      "category": "india",
+      "language": "en"
+    },
+    {
+      "title": "Nasser Hussain says England batting 'awful' in second-Test defeat to South Africa - but confident Stephen Fleming will have serious words - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQekMtRlZHT2pReUNtU09HYTU2a3dFYVluU1d5MHJWQnAybTZIWFlIX2VLZVdwYkpKTmVXZHRIWTlxS3ZyZW84MXBFODFHYm9fYzZ2M0g0NG5UcGxXTU9QR2RXUzFDZnVpSzNfSmNwbE05SndlVG55SENzdjZCSGIyMHRaaVdfM2V0ODZZTFJiTEtNTW0xSFhRbXY2NFhqWUl3VTBSM2FSLWpMVUcxcHhSV3RZNDUzcGZzcDI5X0JVOUF3dm5IbTMxdERLeGpIVEVVQmNoaVIwTlM0TV9vT1RTQVRMZWt2T3ZLb3QwLVZxUzJTUXpBbWNqeVhxdEd5YTV2TTdfWVdBcWNwVFA3VkE?oc=5",
+      "source": "Sky Sports",
+      "published": "2026-12-31T15:13:48Z",
+      "category": "sports",
+      "language": "en"
+    },
+    {
+      "title": "पहला वनडे: 25 साल बाद भारत में द्विपक्षीय सीरीज खेलेगा जिम्बाब्वे, सौरव गांगुली ने तैयारियों का लिया जायजा - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNWtxbG9mekMxU2J0b3QzamJxTGpKN2s4bmxCV0hSQXg5UU9hdnZCaXA5cUdJNGl3WEZGYk1NZU9Ob2lEdUo1WWRNUVl6UURfMm5yQ3g2SzhFcURfc1BTVk4zUGQ0UEtNUUlvQW11RWVVbWNGVkY4VmRCdFVSZHZaZW05YXp4MmxuV2V5WHpLakdsUEN3WHRUMFZRNExrU3JoN1FnM2d5RkpZQ2NiaFJTTjVSaDFNb2xId3pxX0Z2ak5Vc09ZRTJ5NnVOOVJnTnlBN0pFR0ZMT05VMDF1a2h4OUdfbXJiY1Fob2FmbzgydU9GVHlmc1HSAfsBQVVfeXFMTXpCTUZCNVprcUctdGZ3S3NsLXpvRkZiMTdDanM1U2ZjR3JkdnByLU1qd1hLYTdrWFhxcGZlcExfTnloWFo5OXJ1SjQ1MGpwSENJUEMtMXkyU2pHelVRM1FIMDVTUEkzS25ZVXB0TDRwdERRamMtdHl2UUxUTGdFd01GUGFMMlFSVXVmU3RHM3pzOFJWNTMyc2didUw0NE5scDBZZk1FWW84dlhxNnRFRU0tMXNiM1FhOW93SDJ2VjVvdXpaWXZLQldiUXYzSmRRVGppZS1IMEZRaHppVDhua2U1U0dRMVVJN1FibEUyclZkUU95SUxORGZrckE?oc=5",
+      "source": "Amar Ujala",
+      "published": "2026-12-31T15:08:19Z",
+      "category": "sports",
+      "language": "hi"
+    },
+    {
+      "title": "जेईई मेन 2027: पहला सत्र 20 जनवरी से, एनटीए ने जारी किया परीक्षा कार्यक्रम; जानें शिफ्ट का समय और पूरा शेड्यूल - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZGNhZHlZdlpManl0OGpHcDNmMVh2aGxEbjJ5cEFOSDhWZFcyV2VMM0RhdmVDb2Q4TUVZck1hcXFSd2s4X0ZVVnhqU0pCR0NiY1ZyWXhnSVZIVEJCV1Jhel9VZlJtSDl4dnJKcnVibTVvT0xyRWVidG1pSmdINE8xNG9MYW82Z0tlWDdNS0JOS1FUYmhPeFdkb1pPVDYxMjNWcGFLdnRxaUtheEctUG91Qlp3MWlrMk9ZUDlPSl8zQ3g5X0VDOFhEajJB?oc=5",
+      "source": "Amar Ujala",
+      "published": "2026-12-31T15:02:03Z",
+      "category": "education",
+      "language": "hi"
+    },
+    {
+      "title": "Russia-Ukraine war: New year ceasefire appears to hold - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
+      "source": "BBC",
+      "published": "2026-12-31T14:55:56Z",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "title": "Xi Says 'Historic' Meeting With Trump, Putin Positive For Global Stability - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWg4Sk5SX0ZfbW92OHp5aTI3b1NkZHhuSERtUTIyeDI3c2VzUGUxMTBxWG9yWDJTMUx2UE5QYmVFZHl5OHRkOWdBMEV0d24ydXpycHBjMGV4OEJPSFNiV0F6eDdFRHl2djlUSTVYc2lWR2FVNG5QUG5mUnRxYk5oN084YnJOd0JwZGFXSHM3S1NjcnBRRUtMOUdmRS11UFN2WVhYTjAyaVVqbGJOdmE2Q0pB0gG6AUFVX3lxTE0tUEMxX0FYaVJlRXpqdHBLODVJbmZzWGkxNXBRMFoyWHd1WEhxYnN3WEV3Z1JETEhidjl6RnhRUnc5LVVMSXJkMGhRQloxekw5R3hrVWNaZ2lFaktVYWhIUjB2T3FuM05sYXFlWWY1UmwxOFZ3OHlKWmtETjU3TW1BSDRPQ2hnM2dRQ2VrU1dIa1F0WktvNFRLUDNMRjFYV1NzUkExaGxmLXFiMFNVRDluZThNNnIzb2pxQQ?oc=5",
+      "source": "NDTV",
+      "published": "2026-12-31T14:55:02Z",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "title": "Financial changes from January 2027: New banking rules, SMS alerts, compensation for digital fraud, credi - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNVFpnaTJLVkdtUHB0aTcyTllRcmdXeFRKdnlTOS1nRTBWZjdldzFLZ0dFR1NBcjZULTJrTC1WNWdoMTJ2ZVNqUWhXZTAwbExpc09RU3JXc0pNRUJTZGRaUWVjbEJqbmlRU0pjUldPR2VFTnJnVmRxLVhxYnE4NEtOTkphei1BLWdHVEFzRDJ0cjFxZG5YSFl6NjVhS3VSZGQ4bWlVWkVMNnBUdW9Nd0tyQmw2LTdmOHdxNXpQaFZQZ190bW4zTFBpSTI1Mzl6Z0xEa3BPT3d5Q3Vyb21RZVFUMk9aSVFZcS1TaEowaWdrdVh4d05jVnJhNlZnb09YZy1tdnJEaU96ZlpwM00xaXdxaGMzQm9WYWtMc0tHUm50TVRLbF92el9fZEdBeTbSAbICQVVfeXFMUGJ3akhHUmFrTDNSQVUwOTFaQXZJWGltVndGMGk0MllYbUxJS3pVQ0dIcERocnVLOXRHc0VzYW1QWE95Q2U1VUxPREc0eXdjckNDbENQaUhmNEx3QVFPNTItb1A0VzdQcVdaVkJnamQ5elEzRTdJSktBZFg2Rm5oQ1UzUDY4Mk1obUduaDVTUHZHdVVsdFNwTFhMMkg5aEdvWURhMFdIT2dsOW5EUzZBRDQ5X2FERkZMTTd2Wk12Rm1qWjdXVWU0TmxmMTZtZ0lSRDNxM2RRU2JkeUk0X3NsMGlreV9MbzJJS1FfaUg0Y1FSOTJkT0tIdXJNRG9za0dvTmNrVzEwSWUwb2dhSkcyWEJYdDNGTy1QalQtMmU0Y1ZnZGZiMmFRQllqbnhFMlQyRkdn?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-31T14:54:22Z",
+      "category": "business",
+      "language": "en"
+    },
+    {
+      "title": "LA28 Olympics: India qualify for men's and women's cricket events as ICC confirms qualification pathway - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQNnNYbW1QQUpxUWFMU0J0YWU4YklXZzNuRllBNkRXdVZuMXo5WlJzVG9VZnpzeFRuNDU3Zm5Odnd4cTRiQ09FZUdfdGhHNU5UdWp2VTBtZjJiV2Z5RFlqQUpoVjMxSE5DQkRyRXNRd19jSm4xeEt2TEFJaTJfX0h4YWVxbG9FUmp3c0FOcGhXSjBJTFJ6ZEoxSk5XVjhxQk1oRUF1YUlfSmw5SkZaODBJSng5ekpXR1BVYkxrYVBZZ3AzZ2FlV28wd0Fqd28wYU9xOFJoYThCMWQtaXZzUGhQRFh5Ukg1dWZJQ1lpeC0yTjNsVks1bnlQdkdqdTJHQnZxMmJiYmxHTWFJVnVXVFBN0gGUAkFVX3lxTFA3dTRtXzNyRU5OcHlJeUptelJ6TEE1OWhVZjI0OTF4d0xRRlMwU0FoS2Fnc0R0anN1OC16Vm1OMVgwclVCUnJlQnVibXpaS3dWTEQ2T1BQRlBWb1hodnl3RFp1N1MyZ1NOWmxMR3EyUHdrSXhQa2YtbzFoUTZHVkx6X25lNTdhS210eGxsMEFwdWZGMXJNbklkUnV4dlVKZm14bnVDTHhyOW05Z2tjV0wyM1lMNy1nU2R4MU5ON3VZZUxqSTNVMGFiLTRJSm1rTU4ycEt3UnZIQjF2LXlEWHFLWV85SnVhTkgtVVJ1M0QxbjhKRHN5dV9jS2s1RGtUOVpFMS1MRHM5M3ppT2ROcktVb1NSaA?oc=5",
+      "source": "The Times of India",
+      "published": "2026-12-31T14:53:00Z",
+      "category": "sports",
+      "language": "en"
+    },
+    {
+      "title": "Delhi Metro To Run Till 1 am On New Year's Eve - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUxGTkRIdlJnMHNJUmVDb0VxdW91SEpybFhXa2pmNzZrYktnbzBmeDZKT3ZtemZneko5clNxcGFLaHpfRklFbGROVXVabHUyd25mNGNuSEpHLVJRTlhOYWdKZlJReGNaWHRwX0xvUkl6VFlnMldCNUdpZDRpNGhkTVVRVDVqMDN5MTFrdGpiRdIBlwFBVV95cUxPaEo0ME5rcVZKa3AzdDA3eE5xakNkY0syQTBRY2VpdFpsYUR2RTNaTjduOUVXV2Z6Q2pFMHhOTzhqM3ZwNms0NlI5NTFiaGVudHlvTGlTMEw3ZVNqRU1rMy1GLW1ndmR4Y21pRGVEOGFyRU1pYU9VVEdMR3I3TmpmdzZWazdLem5KZUszN1Z1a1RFUDNYRGpn?oc=5",
+      "source": "NDTV",
+      "published": "2026-12-31T14:52:42Z",
+      "category": "india",
+      "language": "en"
+    },
+    {
+      "title": "समुद्री सुरक्षा एवं सहयोग बढ़ाने पर भारत-तंजानिया के नौसैनिकों की वार्ता - Dainik Hawk",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVJ6SmpmY3QyOHdWWjhPWUxhZFhWZlh3RmotYlZYbC1GUGh3TWltaEhQZkJvYmdiUjNJa21EQWNiZ0xmMk9GVjFyOXo2SFBYNXkyUXktZl9KVGhPWmpucHZQVjg3ZWZCdWRweU55bkRLbW5TalF3TFNrSldpTm91dE9DTDAxZlFBa2dMTkZMYkM4UkpLNF92VWxDOFQ1akVFYndNRnRUb2hlWXFRS1FsRUJjWQ?oc=5",
+      "source": "Dainik Hawk",
+      "published": "2026-12-31T14:42:46Z",
+      "category": "education",
+      "language": "hi"
+    },
+    {
+      "title": "Top Engineering Colleges in Karnataka 2027: Check Fees, Admission Process and Cut off Details Here - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVVA2R25oVDJoLU5xV1dNV01GZjZzVXB0MTkyUXZ5LXMtRGZQdUhXd1JSaHBUdExqNlFjTUNJUkhCcms3SFdKZ0NORHhoYVBfU0NZTHhjVU9qeHNMLWM0VkNKeXQzZUhIb25GYUxLUkV6TEpmbUdOd3ZPb0JXNDB0Z1gwOHNDT2c3RmVaWEk0amZpckZxdVZPQ05UTFg4TFpyMW1iRWJzRVFRYU1OQ0d2TGoyVEpYaHBudzQ0dkR6QVd5ODY4a0ZJbG81RzNIaWRkWDMzdnRIdDRsSkt3cUHSAeQBQVVfeXFMT3ZjLU4ybGROZVhpQTFVTWZHdHZmbi15MU9EbVZIZFhwNFNwdFlHaG9WbnUyZVltaDJlVFhzNU1OZUZ4dUlua2dnUTV2QTIxbTN4QjAzVjk4S2Fhb3B3b1Yyb0lvdVQtQm1Fd3c4RjBJTURWN3pJZGlJUUE2bnlHNEk5amE4LUp5UE8zaFpQVkVqWk1iMjBuUjctemZ0a2hsN1hJRHJ3N0E5a2QtblUtZ0VRWTliZVl2THI4cXNLdmVEdlhkVjloT1VaWHo4TFdKekVJTFRzUnpYUERRaFhWTTctWlct?oc=5",
       "source": "Jagran Josh",
-      "published": "2026-12-31T08:03:05Z",
+      "published": "2026-12-31T14:34:56Z",
       "category": "education",
       "language": "en"
     },
     {
-      "title": "Madhya Pradesh employees protest revised office timings, threaten mass leave in January - HR Katha",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZmd6c2VpbDE0amVrQ0dHMkZtWElFVXR5eHdYY1JJVV96ZFR0dU42b0FOYUI2aUhHY2c5SzQ3dGxvTVljTmdfSzZNUEw2WHlHSXBlenpvTTdCSEktTGY1TTZrUWNMLVIzWGwzLXJfOEgyRDdxalZvS2lOb2EyelBUbVR2QUlkWklTcmZITks1QnlCTDNzNFRrb0R6YTBTMlREWUpFMTVHaWFCVjZRZVJtTW1keFVQZlE?oc=5",
-      "source": "HR Katha",
-      "published": "2026-12-31T08:00:07Z",
-      "category": "mp",
+      "title": "ईडन गार्डन्स भारत और जिम्बाब्वे के बीच खेला जाएगा पहला वनडे इंटरनेशनल, सौरव गांगुली ने तैयारियों का लिया जायजा | ??? ????????: ???? ?? ?????????? ?? ??? ???? ????? ???? ???? ?????????, ???? ??????? ?? - bhaskarhindi.com",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNamFuWXlrbV9FSVJ0YkRsdEpXaXhZbzRka1pXX0NlU3pyOGkwODQ1Tl9PN2dfQ1cxaXBEMnBSYkRDZVBrSVg3VEtna004c1lLTUt5Rl9iTUktUGZ1RExXNUxVTm1neEY2WDNqWVdQcFhMaHM0R0JRXzdlUmNGZmtRVkJWSWJUc05QODBnV0FlSVB1dG9iYU83ZzJvS2VGcm5wcWdXQ244Tm1DY1l1Z0lUaFVBU21JQklIa25XOURHczVfRk5tb0t6R2I3SjZBV0RHOTE3WmJ0R3FoY040MnFqZk5ualVjV1JLbnJaQVJBeWVZR2NvZGQ2UV94MA?oc=5",
+      "source": "bhaskarhindi.com",
+      "published": "2026-12-31T14:24:51Z",
+      "category": "sports",
+      "language": "hi"
+    },
+    {
+      "title": "English cricket warned to expect major finance hit after slump in Indian media rights - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3FsZGpTUjg5SU1Rd1hrUzlwYUJrM3lBMWFkaThlZXZ1NXUtUEgzbGpOU3RHTVBFRmhGWG4wU0IxUlpqazAxQjlSY2tIS0EtSTltT20xbzIxQ1lHM1c2NDUyTVdNaFdfcXVHOWxiR0RCeXV2bUhLSWtSR25pTzU3WHgxWnVYT1lBWDZ3TU1EcjB1YnlWdGg2MmNXUnY?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-31T14:20:00Z",
+      "category": "sports",
       "language": "en"
     },
     {
-      "title": "खुशखबरी ! नए साल में SBI में 17,000 पदों पर होगी भर्ती, यहां देखें पूरी डिटेल - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTWFUME95TnVDbjBzX2JIZ3FxVVhkU1E3Vm1aeFlTUG9tZjFvRkJmalF3VlV2TGZ1VTQwekVCUkg4aDhaeHVuLXd6UHpvR3dCRmhPR3dGLWxSSjFTeV9rdWJwX2c2OERfRGM4OUxNRGZaWUxORzVnU29icUtoMW5rbWtpaS0wRVBrb3p1WVN2Q0ptOXFPemwxZ2M1U2ZJTjZ1VlQ1Y1UwUm1FSUJLckRHdlAzWWpBam9IQ3ZwM25FMlhqb3B5VFhVOWM4ajFpN1RGQjBqbHJEUllCcHdGUFQ5MFFaOVRlOWdVc1poSHh3dWtiZw?oc=5",
+      "title": "India, Hosts USA Among 5 Teams To Secure Direct Qualification In Men's Cricket Event At LA Olympics - NDTV Sports",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZDlBcllyenVDamx0amlneFpnUDBVXzdlUWk0SFR1SmxoWDdQQ0VkOG53OWdjS0JvREZ4eTByV2NEYW1kSHF6NTRYMURobGxjZXhuLXplMThpWHhza1JYdW5pR3RlMWdKbWZLUjZQOEliUUJzYkNieDRlSXhUaWRPNG03MGxMTXJzYVNiQjlhQl9wUGdzRFlVakFhckc3cEpkbHRGT3QxRkdqdEJnZklUam1MYzNmZDNCWkRvWWxRX1liUVdwVFdjYW1kN0pHV2FnRjVnUA?oc=5",
+      "source": "NDTV Sports",
+      "published": "2026-12-31T14:15:00Z",
+      "category": "sports",
+      "language": "en"
+    },
+    {
+      "title": "India's cricket media rights boom losing steam? Global cricket braces for financial hit: Report - Telegraph India",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWDJwNUc4Q2EyOTJEcF96MFd4ZXVtVm5sajBDMDMycE95c0YwYWRJU3VnMXFDaGdfWHRnLWlzSnhNVmt4REp2RUpFV0xyZHBzSkZwMWVwS3V5V0pTT2paVVZkOUk0bWRHRWFvWnVKRFZvY3dsUU4tdS04T3pCanZ5LXUzUjlkbXlBaXRVVEY4QU5VZzBpemJhNEoyQnVsSzJGX05QQ0tmVXNwRWZuU0E4eF9jd0dKZ0pyV01PcW9UR2drNzJBdzlITGdSM1hPUDg0VFktMkMxX1RWeTg3eF9KSTc4dHfSAeoBQVVfeXFMTnBNek5NdS0wMnQ3MnczVnZVMk40eUtRNDdJUi1FOUZkLUNyeTdpY2RmVE9tRHZldWRBTVVweXBQcEhTTFF0NHZBUFBNc2dYTW1fR05VcmU5SU5scWZxYWJHNnM5aDZna0VCWHdla05DckdOSERWaThSTFFHZGp5RzVONW9ibmdxYk9haFkzV3BqY3ZhRHhFbXBpNjFiUUc3OU40SjhBLWZrTVppRVlDT0MyUHRiSElfZW5oZjYwWWpOTXNHUkpIc2pNZ3NxdXRHNF9nSGdnaHRUZEJQczd4akZEZ2RzLWFYalR3?oc=5",
+      "source": "Telegraph India",
+      "published": "2026-12-31T14:13:33Z",
+      "category": "sports",
+      "language": "en"
+    },
+    {
+      "title": "India's cricket round-up: How did the men's and women's team fare in 2026 - India Today",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONTEyWURWb29BdEZBLXdQN0d5YlRNaWdCb1YzYU1OdWV1TFVCbjlpdmpLYWdyejRPU3NKNkV6RndWajlUeGY2d2dlS3JGUHMxRnE4Mlg4UWhxZEV2Um9OWDVwbUtYZ0RXSk1lcHgwQWdXTnphM21iMHB3ZmhyV0xLQm1udkJYQnhabkNoSjNNRG1NU3RwbGMyd0lSV1pPdnBiRWF4WU03akU5Q3R0R3ZrSVc5eU9BTkQ0cXZMTHNyclJoSldhNGo2bFBwT2duZ9IB0wFBVV95cUxORHlzWHRBZkRiRG5VSlNDeDdXT3FzN215dkgwREdUb0FpblRhSnhUaHh2Z2dLUlBiUnl3RXdpZURyUnMwYjB3dzlWUHN6WHVYdU1KUGJLR1lub0luRGVxN25rd291cGg5V2g4VURwREZqNkNmdnk4TEsyaElFQy10dThoZEdBaHNWdHFfMjRiSHd4RW51WjhQUGRYQnRjQ29wVmVIejV0VzRyajh1bDROQWJIZGNfS2YydDJOMnJoejBxdDFIOXJWMDMybVZfbXVaMzVn?oc=5",
+      "source": "India Today",
+      "published": "2026-12-31T14:11:07Z",
+      "category": "sports",
+      "language": "en"
+    },
+    {
+      "title": "Former RBI Deputy Governor S.S. Mundra has questioned the restrictions on domestic business groups owning Indi - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY1RWN2JneWM2cWlzNXZYbV9SX243UE5xc1ExOGE5RDNkV2hEbDN1OElfaUFEcDdiZDVpall5ZGVUUm1MTDFtTkplUDhXM25VdkVNSHNXeVo2NEV0Z2ZRUHV4QVA5eXM3Wl85MzIyRXlXV19kV09DQmgzOVgzNEVpVnNyZVpsLW12dUQwbFVGa3ppQlowd001V2tGQ082T01ITjZDb0oyYnJVd01RRW9kWHlybVBUaVhnbTVpZGZCVGZuOThyWUg3cVVnNXVrVHBXcDRsZVNGWTVKSm5vbG9uX0FGRnpUSG9r0gHuAUFVX3lxTFBLa0EtZ1NoRzcxV25sdkpKaUVFNGJLdkNfNzJTc0dxYXVyQzAtLTRyclUwVGdvVHh0Smg5TmhjNnBjYzZjQ29KYk4yNi1waTNXUkMwZHZqNnphYnM5Sl9icnNMZXBYVUtXVW5rUEtzckZoM2JxdlVIU2RjT0pkSjBkZTRmSEJocFB1aXM4b0ExcGgySUpXajF2WjRkZjJ1cURFRC1hQnlDdUxXemNacE91M1lDNFk3c0FhNXl1TGpyNXNJVVE2LW5nWWxmc2hnQjVDWHVyZUY3UXpUcVZIaFlGREM3S2RtSzhaN3lDRkE?oc=5",
+      "source": "CNBC TV18",
+      "published": "2026-12-31T14:00:21Z",
+      "category": "business",
+      "language": "en"
+    },
+    {
+      "title": "Education 2027: नए साल में शिक्षा क्षेत्र में होंगे बड़े बदलाव, CBSE से NEET तक बदलेंगे ये नियम - Special Coverage News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNenhscTdBYWNSSUN0ekZXTjlrc09zb2RETVlwYmtOUW1peGVQaVdtdEdsdUJuNGtaU1Z6LVlVUFlDYTFvZktmVW40clVjLS02V1pMem5nU2hyOUx4RGYxbzJkanlwZ0VCZUNadjRCZG1ZSGlJV2YxbzRNcml0WFR5UkZZUlo4VU43MGpLMjh3dk52S2JydUhyZjI1TWNTN3hIYXJjVVhCejdGb1R0aUN4Wmhn?oc=5",
+      "source": "Special Coverage News",
+      "published": "2026-12-31T13:50:31Z",
+      "category": "education",
+      "language": "hi"
+    },
+    {
+      "title": "At least 65 feared dead in Indian-administered Kashmir avalanche - Sky News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWRQYUpucUZ5VjlNYWhOUW1sUURNMjVrU2M3bVljLU15N1BvY0hrX2xkQVJwdFVVdEREallvSnFqcElpNlpKZlNiUGUta3dVbUpGcUplVUR1eTBwXzZrTmEyM3pFRUtUZjVQOTBrVWR5ZUtYcVVPRm5IOF9ENHd4LTRwa0lySWdORHNDcnp0dXI3M3BoSktTQ2Rab3lpSWsxa1E?oc=5",
+      "source": "Sky News",
+      "published": "2026-12-31T13:47:09Z",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "title": "India secure direct entry to LA28 Olympics as cricket makes historic return after 128 years - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZGNGRHk3eUROVzhjT19pZ29aWl9tcG44NEFMX2d6X3pYaFFHVlRiczhHRm1UQ0d4azMtVnpfaVF3ZG4tTTB0Vk11dHRNY2R4MXhzdjg1TkpkZ1d5b1lmbDFVZHZmYnpNRGdVMXBwNXhQbHFTSmd2Q2drd0pWbnNqb0JoZ01lbTJ1RzQwRG5uSmhHd0NMZkVtblRZUkJhTEZCZVZtTWdKcGJiTlVkMm5jQ2djT3JmZlRpNVFHX19JNU5DSFMtVHRsQXQtNWxidjNVbm1fSy1iU1V2ckFnR25xS0htem9ibDlEWTA3VVdRTGVKZ0M1bVA5b9IB_gFBVV95cUxQMHhEUkZESS1OU2xERURvTXVNbUYxX2pmcW5RbVFuUUd2ZXRTT1VuYU9Qb2VwaTAwOXo0bmd0b1Axb1IwU3h0QTlKc1A1RFFOOUh4WEZvMWdDemN2MjZjLWw1eUtSX3FSOVRGZ0lhQnY0NHFwemczSmtxbFFZREhWUzhBV2VUUVg4dFpjY0RPd1dNQVdBeXJTSkgzaGtVWlh5M1NnaFpIaVVUSWVsLWNMZnF6OTNUaU04MDM2TU9OLV9OQ19IMVhMVHprU2cwdUZjMkpWcHROLXR4X0hxdW9uTkFTZjhzVDRscVV1N0JBMFVFSllidkREMWpwZjhTQQ?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-31T13:41:11Z",
+      "category": "sports",
+      "language": "en"
+    },
+    {
+      "title": "2027 और आपकी जेब: क्या बदलेगी तस्वीर? आयकर, बैंक फ्रॉड और शेयर बाजार तक; जानें आम आदमी के 11 सवालों के जवाब - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUHNKV3AzTnUxNExZVmF0S0xxTzl5OWVYM0pPSUw3SUVQZUlDUWxLUTBZaGJNMFhHYmp5R3lpaV93X3YwLUQzb0V0SGpfNmQwVXRMNFNIaWo0QjJvSE5SdWpnQ2x3dFJPb3NHNDRnb09ueURSVWluc3RFeUliSFh1VVFSQTVyck11cUFpOGhBYUthV0J1RU52amFtT09tb2Z3QkswS2dBVE0xWUdzWVg3MHllNzMwdGNfdVVZQ25lX1F0aHd3N0xqSF9FdlNmb1o5WHFnaUFpLWktSHZhclROZTAwelB6eGhz0gHuAUFVX3lxTFBkWlQzNEJCUjNPckJDZnd6N0JNSkJ6Qkl4a3JKWGtyMzhZRXFmaE1ZbnF4TERLb1dqQzY2cHdMczkzQW5aNVpvUE96bHJBeTBmMXhQS0JiUHRhTWRXVlI3ZURBX0ZtRVdhVldmYzRqRC1TZk5TNFpwaS04cDltSFRlcWNKTWJ2cktCUGlMTzZ6Zl9VRnVlbDJoYi1mU0czdDRhN1JabW9vVHZIOUxSdXJPVXBvSS1BbHlHM1JUTzBvT1d3SHpKOFpqSkNkcURvb005RF9teHFaMVFKWHNZVXB6WFVfaG56WjdlNzJHTkE?oc=5",
+      "source": "Amar Ujala",
+      "published": "2026-12-31T13:32:00Z",
+      "category": "business",
+      "language": "hi"
+    },
+    {
+      "title": "Indian Education in 2026: 7.03 Crore Students Get Free Textbooks, 2.61 Lakh Eligible For Scholarships Worth Rs 313.90 Crore - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOR2FnUkdHQVpHcGRIbnFrNkthVnAtMlJYMVlsanB5WUJ4R0FtVGoxUlQtU0VYYS1BSHZoazFxeGR6bTVfRGxXLW5pNklUWVRwWmxjMzNjZXM3WnNHZGRHRFZjVGw0YUZwcFRJT3FhYkx2YlpkWGNObGRUUzExYUZMWkpMUGJ5X25taVo1dFB6NDlGUUh4ZFBpZDlOQzYwMlBYcmZ0NzFfMUtJZWVGbkdBNU5JT0p6RHhMRDJRVXFvcWFJcm5saGlIRkkxcFd5OXlLQVRNVDZ0ZkJ6M3FKano5WnRPczZNdG1VYTNJMGRPV0RfTnNpT3Fj0gH3AUFVX3lxTE5HYWdSR0dBWkdwZEhucWs2S2FWcC0yUlgxWWxqcHlZQnhHQW1UajFSVC1TRVhhLUFIdmhrMXF4ZHptNV9EbFctbmk2SVRZVHBabGMzM2Nlczdac0dkZEdEVmNUbDRhRnBwVElPcWFiTHZiWmRYY05sZFRTMTFhRkxaSkxQYnlfbm1pWjV0UHo0OUZRSHhkUGlkOU5DNjAyUFhyZnQ3MV8xS0llZUZuR0E1TklPSnpEeExEMlFVcW9xYUlybmxoaUhGSTFwV3k5eUtBVE1UNnRmQnozcUpqejladE9zNk10bVVhM0kwZE9XRF9Oc2lPcWM?oc=5",
       "source": "Jagran Josh",
-      "published": "2026-12-31T07:57:18Z",
+      "published": "2026-12-31T13:24:19Z",
+      "category": "education",
+      "language": "en"
+    },
+    {
+      "title": "'No one owns Indian cricket': India great slams selectors over Yashasvi Jaiswal's... - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVnNHd3B4cGI1OWdHMUFpaFdoeHZRRWNpN0FTejRxVDhFZ1BMd0otc2VCcHowVFZHQ3I5b0RlWTJqRy1VUXZ2YkxPOHFBVzFuY29sNHVmR3FDMVd4cG10dVYwVlNwaHZNZm9rWk5IeE91TDcxbTJGZnBQZUc3NnJDV2haUW1DdG9IRmdSNFcwYWx5TkRtY0JIaFpaMXpkQy03bjF4NWN0bWl4d0FzeFBGV1dCc2ZuNnBmb1o5NG5lVzRlM3JBcVFETzJabWdvRkZNVXVrZl85MHlQXzdvbXkwU3hRbGpTelAzajNMeE90YmZHZ9IB9wFBVV95cUxPclhHa2VYc1FWWWdsMlVzcHNhSnNQbjBZWUFEZFd0UmF5T2tmZEt4WUhVWHJLeUpCdkF0QnNYTXROZzBDYmxFaE5jZ3BkNkxQYTkzVTk0ZElFRlBUdlhEcmRMaE1YSldMOTd4RnhmcDBSdVc2SVhnVXhNRVkza3dLM3Q4X2Z3TWZ1QXBNZWVDenRjUlN2ZzJpcUw4OTh3U2haajNFVDZsaFRNeTVnaXJobWNaSjBzRGRnSVBIanRyN2kycF9XbjE3aVpSN00xLXVsQXNwTFRkNkx3QnR1X0hxckNLeEl2dmNfU1JmU1RjMUVZZDhERklr?oc=5",
+      "source": "Moneycontrol.com",
+      "published": "2026-12-31T13:20:16Z",
+      "category": "sports",
+      "language": "en"
+    },
+    {
+      "title": "India qualify for cricket in LA 2028 Olympics, Pakistan face tough road - India Today",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbmtHOWVGcjNZSDYzZFFvd291Z1czWUJxdFZQQklabGV1Zk44OFZabkJfZXB2eHdWTVVNcksyS0NqRmM0eUJCajROSEFMZWZCdm1aTnlja0hFNHJBS2VOeXpSTzh3SWVYVS1lSWdIby1jdXQ0a2tXcmpaTXBxZndGTFdqcjFFN2lYNmU3ZDlKdThzcm1IdFZMQ2pVaWRmV1NLWFpNUUEtNHBFUHV1c244WldPbEVlM1MtNkZLcEJIcUgzdTM1WTlz0gHMAUFVX3lxTE5Wd1FscENNM0xXZjBydWQzUTVIRGRkdWdmQzAxMGhOVkhPMHFIVERqd3JDcVBiR0NIakZEek42bzd3cVFuajAtSkVzdVJGZzdHZkN2ZW9neGpfNnEyRjJLWE1ReFpPVGVqTWJCVDBLZ1N2V0d2c2ZWZkJJNTNRT1pWXzczSzcwTFYtMHRodDFLcG9Nbi1wenNaTktJbEw2anhxSE5iS0t5MzlTNHBHZXdINXM1SjRndzR0VjFVTmhYZHpGVURveGZXZ0dzTQ?oc=5",
+      "source": "India Today",
+      "published": "2026-12-31T13:19:57Z",
+      "category": "sports",
+      "language": "en"
+    },
+    {
+      "title": "Happy New Year 2027: Why India Celebrates Multiple New Years - First India News",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWTdhTlBQN201ZnRtMTQ3MGpSb3R2c3NGY054VEd6eXlDSi03RjBTNUE0VVVndGltQmZyanpIaDJIYlNtZVQzUzZnd3hRTlotV0FSZC1oNElBMmpPeGFSU2Y2cG1rVkRVdnlkd3BWMkt6U001WEhpMG12d0VhQ1BUWURvcjBxY05oVlFSXzd5MVNLOGVuaktpc3hXMXZ5NUxsUGQzdUM3ZUhPbWRlRTE5Q2ZfUWNneEUyeTFvbmtYQ1FtM2hyeUlpZnRuaE9RZU9EWkE?oc=5",
+      "source": "First India News",
+      "published": "2026-12-31T13:09:00Z",
+      "category": "india",
+      "language": "hi"
+    },
+    {
+      "title": "India's GDP growth revised upwards to double digits for both FY22 and FY23 - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVGItdG1CZDNRY1F6UnZhUTRRWnhuR1BvSVFqYXBQNjdWV2hrOEhwQTBLdlJRZDVLcmo4ejl2TXd3VC1OWktIM21vTzhwT2Vxb1dhcVE0c0tlb0NyNFBzRnlERFFZYnQ1ejd6Z2xxelgzRk0wTEZhUHlocHozeDhRdmRhU1VmRWhEOFdHTlU2Y1FNSHlob2tsUHJnTk1uY1VCTDNCenQtc0FMOFRiTWVQTHBJRXdza1l3cy0xbUlPN3ZhbDBLd01wbU04WkzSAdIBQVVfeXFMT25oWm5aaGs0UUgyQ0hNQnRsY2dRMUxrdUhyQ0c1SUtYeENocVcwcVM0OU9pWlRkanFhWDRtWVdXMncyYi16U1NjTWlMQlFLY2lQeW1wNHYwVlpnbkVlZnZkYnllM0pya1pYUUxPTWdyendWczBUeTY2ZjJqdHZZeWZ5LVRybzFkbHVHcW5KQ2lGUDZFeXZpWnhXZDMyNXBRRFp2UDNWb3hEN3JPWUV4YWZjRWFVMVRXN1RmUFdBN0ZQekpVZVdGWk9IWWhGMmppSkt3?oc=5",
+      "source": "Business Standard",
+      "published": "2026-12-31T13:06:00Z",
+      "category": "india",
+      "language": "en"
+    },
+    {
+      "title": "भर्तियों में गड़बड़ी से युवाओं का भविष्य खराब कर रही सरकार, कांग्रेस ने 28 मामलों पर मांगा जवाब - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPR1hjRW9vMkw0WUZwcGQwOVhGRWF4RGkzY0lzYWs1WGladkVEWV9qWVRlMWVfQU51QWhqejkwMS1sS2NTMVdBTHJsV2t3UV9mREsyTUpKaTQ2UU50eHE3azdMb19MRlMwRXFHZUowdFJjN1NUcHRXZzZ1WkFpUXNzNUR4Q0h0UWl6ckVEOV82Q0o2MTJYcFhvUHRwblFHcUhQTlA2elIzY2hjQnZDdFhCZGpmQWNtWEkwd094MHNJMnRsWm8zSV9QOHRTdWF1LVdmNlQ3SlNyVmxmUGphVjBF0gHkAUFVX3lxTFBjRFlKeFd0R1JHa0Z1NTVNd2VyZFRsb2NZQUMwYk9fV3dlQXlSd0NzalpYUnVHeDd2Nl85eUNoY2MxQUZtVjdkR1poaFlSUjFIcGZYVm1aUFB3ZzE1OU5oRDJIdkNRU25oaVAza01HSFpmb0lMd3drWVdOQV85bzJnbHB0bF9qc1YxREJrSUFycVltTlg0TDBsMWtPRHNjQktSY045ODFtQ19pcHZ3QWNhUnRaU3dwZ3NFY3JVR1ZGeGR3UU1oSmlBRHFSNHA2Z05RSFJrYUswanFDNHV5cFdVeE1BNw?oc=5",
+      "source": "ETV Bharat",
+      "published": "2026-12-31T12:59:08Z",
+      "category": "education",
+      "language": "hi"
+    },
+    {
+      "title": "CSIR NET Answer Key December 2026 Out: Challenge by Jan 3 - AglaSem News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdFRZcGRSY1oyWW8yYkp4M2VPU2hqR3NEdENCTWZKRFhnVTc4b09lWnlCU0haSFY5WU5ESk91V2sxbkRLOVlrTzU1ZEE1WXhVRXdKSjU4ZEZXVjAtYnBiTEtKSHlLZlVkUUVlY0NrZDA2dXB0Q1BNb2VVYklWbVRMbFRhVlduZw?oc=5",
+      "source": "AglaSem News",
+      "published": "2026-12-31T12:42:23Z",
+      "category": "education",
+      "language": "en"
+    },
+    {
+      "title": "Delhi Govt Jobs Vacancy 2027: 1994 पदों पर निकली वैकेंसी, नर्सिंग ऑफिसर से लेकर टीचर तक बनने का मौका; इस डेट से करें अप्लाई - DNA India",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTmdndS1Fa0c3UnpnQjdwenFZSk5Udmg1dWYwaGZ0bnFITFNqd3BTNlNQNU12Z0s1ZjNlVThaMU9QZlRiZ1pJaFAtdVR4ZzA2WDlpLTA4T05sazZRSk5PRHhxY0FBemxWWG10QWNsRHRpRmZFVEtiNHd0TzNvbXR5NXBWclUxVGZlblM0c0FqRjY3b0o5M3lGM0lWN1Y0eVBTNkdGZjVYOTRRa3dqaElPUl91Q0xyTWg2TS1yQTlLa1BXUnRNMnlZbUJxTDZDQXNPbW5jX0RUWmxOLUNBOEJsQ2ZwTUZrdWNTbUJ3cnNQeGZrZUtSc3Rjdkg5aEdSZw?oc=5",
+      "source": "DNA India",
+      "published": "2026-12-31T12:32:06Z",
       "category": "jobs",
       "language": "hi"
     },
     {
-      "title": "MP में 2 साल में शुरू होंगे 6 मेडिकल कॉलेज; MBBS की 1900 सीटें बढ़ेंगी, पीपीपी मॉडल से होगा विस्तार - Nai Dunia",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORUZHM0pNd2QweUwwSXlnSmlmbThhWVYxa2dMblZmTVRsZTZjOFhxbDVicG1qa1RnYWhxaGpnaU9XSE1pYUdaaUFYNGVtcDlzZnEtV1pxNFRxVm5WM2M0c09rVENCTmZGRnd6QlZHV1dITXRyUGt4U0pTN3UxZmtpUEdkNHgteC1sSzVvRHN2Vlk4OVp2R0tHTWpIV0w3M1kyRHZ1OEhKRkRwQW1iS1JleDM2VXltLWpMZnlzWldn?oc=5",
+      "title": "IIT AI & Data Science Cutoff Ranks: Total Seats, Category-wise JEE Advanced Closing Ranks - Shiksha.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3R3ZW5JZW80cmJEdkw0aXVVTTljTXlOaTZubExjaVRUWE85U2h3SFNtb09EeU1jYnlhaVg3c1djYUhxejhKNFJPSDdLMF9tVHpINmJ2eVhndEU2U3dud2R0QnFrOWFJeHlFYm85OUxaVmE3RHF5OUZZYnBsd3IzVzlEakUtOHVZTVVZZ0NZNnZFaThqZEE?oc=5",
+      "source": "Shiksha.com",
+      "published": "2026-12-31T12:19:42Z",
+      "category": "technology",
+      "language": "en"
+    },
+    {
+      "title": "New Year 2027: The countries that will ring in January 1 hours before India - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMEdLeTdmd3RLamxrSVhxOHJiNkxfR3B2Y2FtSjMydzctV2tMZnZBZlczVEtSS1ZsODNKX0RQajV3NGlwcHhHMGd5VG5id0RvUXQ3eXlhaHNJMHZKMDRQZkIzOVhlalktNEJNNXF3QllCNVowUGdRejZya3NyTF9MRWc1XzJlYnpGd1NoQTk2N2RZYTRFMWJ2UzgyUm5SZ2d6MXdEVmsybFpQZGFxX0ZPV3NmQmVEZEs0ZDllVlNUd0JWQ1pRVm1SMjBwQ3VZMEHSAdQBQVVfeXFMTWJkY2lrLUdFTFpwN1lXREVWWVhFQkR1Zk9DdWNMbkMteDUzMm0tUWtXUmgyR3BBYkpyMEZmQ3BHTERfQjBjZE9aUERnTVN1NXJCWkxud1RyVnNDZHhyek96QzdmbjBTazhDZTdXZzlRdXk1VXFLeDBoVWkyX1VOc3pnSG1UMU92STVUY211Ujl6cGZ3S0JZMlZyd05vSEZJeVl5WGlUT3BoakdRMm1MTElhN3NxeFB0MUlORTF1RU1ZcFhDWDBwWC15eTNnN0x3Z1VIQno?oc=5",
+      "source": "Business Standard",
+      "published": "2026-12-31T12:03:42Z",
+      "category": "india",
+      "language": "en"
+    },
+    {
+      "title": "अलविदा 2026: पर्यावरणीय वादों का साल, लेकिन प्रकृति को कितना मिला? - Down to Earth- Hindi",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnZHQ1RvdjlHNjhfSldZZXlINlRIOHBVRUxPbURHLWdoMFNmMVgyX0EtTEtCeEJaWVViQ2VWWnBKVTBFU1VkWnhEV21JLWw0eEZxWFQyRU1XRGRndE9peDFlX0pVLXlnY3o0ck5rUEdSMVVUTVdSNXdBVTZodUQtc29pTkNIYVh6aDB6UnV3aUpwblBhc3diblpPcF95OU85X0t2RHo5ZnlEdThOUVhRdU5qX0xlei14bXpaYWJiY3YzYUXSAdABQVVfeXFMT1RNVXFvQjhmbkJrbnpTcVNuYnRpN2dmSnNVVGluOVhBeHRMcTJrSXpSdnRRTmpna2RWS3czaGtmMVpIOW1aUGg1LUR6ZFJ3TzBDT2F1ZndKbUl4Xzc1Q1Qya05VNUhkeWxuN1UxZU9lLTVsOUxQMGR5MXhEMGpzOFlJTmdpSzlsa0s4ME5mb3l5d19jenJHRWpnNVVFRG9USy0yWUp6SHAxVm5vYThxNlNvY2k3dlAyZ2hXTnVYa0stdmtCdmhJRkxoZEdOMk5TVw?oc=5",
+      "source": "Down to Earth- Hindi",
+      "published": "2026-12-31T12:01:29Z",
+      "category": "technology",
+      "language": "hi"
+    },
+    {
+      "title": "India Sports Calendar 2027: वर्ल्ड कप से लेकर ओलंप‍िक... 2027 भारत के लिए खेलों के लिए बड़ा साल, देखें पूरा कैलेंडर और नए नियम - AajTak",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLVVtR1BiVXYwaFlnY05aOU5uVjEzSjcwZjhhaXYxS1BUR0htaU5SR3hvbTZOV2ZfbVJVd0liM0R0UmlrbVdGWGtrdlh4QVNVZkNGaWtCY0JuWERCek0yUTNvODdTbGFzcHVVekplNjZZUHdvc09RcUU2TDhSeThzZzFRMGNfSVFVeUpCQk9jckVkSHBRTGdmb1IyU1JJMmJYWW5oWDFfZmtJYjh6bHhRRWFfVmYwUldKeWdseDJZajEydDFGckZSVWFneFVZQzRPOXB6MlQzcVA0ZTF4cXgxWkFR0gHnAUFVX3lxTE1OelhmeUprUFROckZRVUtyS1BPaHFyZHBOYTFybzVVUU51UDhNV2lZVGJWZmkzZmdkeEdONVBWbHVTeHozSnpDeEZ2cXdkTFhrb2o1MGo4QUZVSm02ZFA0Nk5NSXp0ckpNNDg4NUEtYUYzV3dSVWx4UzZOTk80UUNzUmpocTNPN2l4SDVCSnhQTVcycl9xS0pkdU96T2NSSkZ5MEc0NlR0bm0xLUFGN1g5N2o5OVFaNURVT2NNR092VERnT2RnT0d2N3Yxejl6MlpiOUpkT3hqQlJRcWJybTdnTDk0WFFYZw?oc=5",
+      "source": "AajTak",
+      "published": "2026-12-31T11:59:56Z",
+      "category": "sports",
+      "language": "hi"
+    },
+    {
+      "title": "मध्य प्रदेश में 1 जनवरी 2027 से नशे के खिलाफ महाअभियान, युवाओं की भागीदारी पर रहेगा खास जोर - Navbharat Live",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOTgtck1PN1VmdmJNMHg0SlJMYUNjZnM5WVJ5U3ItWklaMEV6bmN1WnZ2MGNDMnJJRzMxUC05RTlyODliT3pud3NKdXhwYXltRHBXUW84Yi03M1I3R0ZzeXhvSllkNUI0TWpxQmkyR015b2pzZ2s2SzFGZDRXbjBsc1BiMnJUSDVaUG0tQnZzd2l3UjhoME9hejNzZGg4OEhsVzV2VkZfRk5wQzFwbEdz0gG8AUFVX3lxTE9BaXhHMkxFcHJ5NFNGb1RSbVFqRU9YSWNJMjYxYU04NlJRWlQ3bThQcTcyaVR6b1l1MzdFVnVzUHpXLW85UWlpQzlOVkJZRTNuVUpDU2N1dm9mN2xTY25xSDQtY2szMzM5SDZWT3lUT2pLY0wtLWkzUk94eGJTaS1jeTJVbk5JYTJNZEdfTUxLS1RyazVDc0s4ZV9YcTZ5a2NDa3cwWW4xMUk5ZmllM1RGLUFHMEdLOXY1WTI2?oc=5",
+      "source": "Navbharat Live",
+      "published": "2026-12-31T11:39:50Z",
+      "category": "mp",
+      "language": "hi"
+    },
+    {
+      "title": "School assembly news headlines for January 1, 2027: Top 12 national, international, sports and business news - Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLW9CSTYzVHQtcDR5MW1IZFRmSXh4bHVXZDZVUS1EZFdkcnZVOUttZmdoY2V1emR3M2tMZzhMMlB1bGVHRURwT01KSFh2UENTM2ZQSWRvcHpJZjJvWlVIR1ZkS2Y2dnZxZkluRVE3dTZtTU9tdjctalhfZlo4bGZlMm05akZvQWs4M2dpMDRPOFVackZYdkZocHVRN1ZDQkk4VWNfRkJqaTMtS3lVQlRLTHl1V3ZYU3piM2VwbklGUmV0U0d2MUFMME1ycFZfNzlSWlJWTExYem92a1Nuazdxc3BJY1B2WFJtdVZfTXdMZTdaT0lJLVdHR2lR0gH_AUFVX3lxTFB6Qk5ScC1rTHJjS1hOUlNtNWdlWjdmcnlteW9zNDJCeWVqbXBVU2dmQkZUVmpOQlBZd1N4N2dfd2p3bUxQakpZOGJ3b2xJemViNWpMM2FpaTE0LXdUQVVjYnRsUXJLRUt1aV9NT18wZUpfYzlzbkFGVFd5TU0wc1kxY2pSZW5MQlJEaWxlVVlYMV95YzZqdG9LYkk4bElvaVNCaVh4NHVkZjRBSGxzSkJ1Q1VBLVJYX3lNaE0zQW9qRE5pRkVlUU5IU2NtSDdxMEczSnZicmhoTWdKV3EzTi1wbWs2TDdiZGk5Ulp5a2c0RENCZHF1M1hzdks1RnVmWQ?oc=5",
+      "source": "Education Times",
+      "published": "2026-12-31T11:37:00Z",
+      "category": "india",
+      "language": "en"
+    },
+    {
+      "title": "Global New Year Celebrations Kick Off As New Zealand Rings In 2027 - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTzBiSktCWUdzTFM0SEVZMUxnU1V4R3J5TXV4eUZKSDl0NVBuRW41U3ZnOHBWVXh1cENFX1BUSWpJTjBlNlVwZmNBMTdDcEJxaW5YZlhyVzgtRnVWcGljaHZESWVkZDBRa0V6VmtTV3oxT0V5cE5uQS1ZVmkwblNkYURqeHAxVFdPejdLcFRzekxaZ3VacVRlWkpENUZDRzhZUEtBY0VYei1SS2_SAbMBQVVfeXFMTnNYQ0VaUjlnZFlZZzZLSVBla3NFZGw5VWcyWFlvNVMzQ21MZWhJazVlVjlTcFNtMC1iaFpQOEVXNTg4bVJKOGZ2TFVyeGRGLXVRS2x0SF9SWGVOS0VZdVdRQXZ0aWluZVFJOXdTaktiU1JaSVl4SHp2R08yM3dmTmMzdlJRLUNNT3E4ZVZ3Tm1LMFp2VTlOYkpjRW5hUGt5dHVUM2hnZ1dsOURDMmZQeE1DekE?oc=5",
+      "source": "NDTV",
+      "published": "2026-12-31T11:32:50Z",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "title": "भोपाल, मध्य प्रदेश में समान नागरिक संहिता (UCC) को लेकर चल रही चर्चाओं के बीच निकाह और मैरिज रजिस्ट्रेशन में तेजी आने की खबर है। रिश्तेदारी में शादी पर संभावित रोक के दावों के बीच कई परिवार जल्द रजिस्ट्रेशन कराने की कोशिश कर रहे हैं। हालांकि, 1 जनवरी से UCC लागू होने और इसके प्रावधानों को लेकर किए जा रहे दावों की आधिकारिक पुष्टि नहीं हुई है। #DynamiteNews #UCC #Bhopal #UniformCivilCode #MadhyaPradesh - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi6gZBVV95cUxPWVBsTzE5dkg2OVBQNWFnRVY5WkMwRGloWVJSbXRZRDdfZDZUTGtjUGJNNVE3OXFfWVlUQzJWMElyRU1ZeTFJcDRULUFVcW9rQ09XV0k2TU9BZFh6M0ZyWC1TekZ0b1gwWHlJQ293NGJZb1l1NlJQclhiVjgwS1hndTVSaDQzYzR1M0tPVVNmblNudDBMSzc2SDVMUFMxMXd2blg4UTdwelY2LWdFWkRBb1B3d1JwRmEzbFdWQ040a2htaWhMOVVzNWVvYkdtaVVIZ0dGSjZaS0dUS1RUZlJBQURpQktDZjZLYXlZSWdIZlpmejM3S0tIMUNHVUFtLXliT25hVXdNeGx1a0k2dUVjclBETVRNR1QtQkg3b1RoTmR6a29SR0VkbENka0JQM1Q1aDVKd1pMbDA1MjEySkpGcWFsTFNEOGZoYVIydkZBN1hVN1Z5NDVJQU04X0xYLW0wQnlONGY4ZzVNMmZESGthanloQlFHUThwX3hudXZvdGxMUTYwXzdMTVI1N0VObFlVbVh6NWcyN1Bibm1VS3hUTDN6R0tmbHRvRXFiX1ExQ0tHT1J6YW02WXhCSkN3cHUyNUVUbWtSb1Z4dFVFTUZNN0VZRFBTM3hqNllLS0REalRfcU1ONXU5YUpPZWNGTENyQzVIT1VVYVJfbnlTS21HV2JVX1ZySXhlTV9iWUF2SHR1QVZpbHl0M3BPcmx5dWxjQnRFRFRPNXhxTEpZcXZ4VHhKanJrYU50dkNGbFFjZE1SY0M1Y0czcVBPZGhrNGhfV2VqRUpudjBwVlVqektwUkh1QmFrSGR3WUhMMDFOTUNpRndod3ZvNWc4QkhYbzFkNG1vaDZJeUN1SmZ1NnluaFlHNGVKQUxkRlh5dlNadkg0ZUdsV2d2V1YzTXM4emdWeGktMmY0VGdQX1lmOHFlZ2JpUUdiLVozZkloYy1iMnl2dGZERnpITWhISlVFVGlkMERoaDlFbjBxNlQzcWhvbmloT2JzVFpiVFRyUjB6a0wyU016d2wtR2EzWTZtVGRkUU83Y18yWW1SQWwxNnJFanBhc1d2MGQ4WW5ySjc4OUFoMjJkQ0lpd2Y3UjhncFlrdU1rWDBwdnl4N2RUa25uemlwVFhLMEtmZkQwZVR1c2MzLUpPcS1vQ0l3?oc=5",
+      "source": "Facebook",
+      "published": "2026-12-31T11:30:11Z",
+      "category": "mp",
+      "language": "hi"
+    },
+    {
+      "title": "केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने सीएसआईआर के सेवानिवृत्त वैज्ञानिकों के प्रतिनिधिमंडल से भेंट की; उनके सुझावों को संबंधित स्वास्थ्य अधिकारियों के समक्ष रखने का आश्वासन दिया - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrSEhVTUZpT0dLNDZ5NlFRRlFxNFNILXBOcFN2WHlJSkxPRlU1TVFqMEhXbjhSTVJjaGZ2UTJOd0VVUlNUb3laRmplcmkycllxMVpZY0hGQkhQMGh2LTdGY3hENlNpdVZS?oc=5",
+      "source": "Press Information Bureau",
+      "published": "2026-12-31T11:26:00Z",
+      "category": "technology",
+      "language": "hi"
+    },
+    {
+      "title": "ग्रामीण भारत की नई उड़ान: 4.19 करोड़ बहनें बनीं 'लखपति दीदी', 53 ने छुआ 'करोड़पति' का आंकड़ा : शिवराज चौहान - Dainik Hawk",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQckJ1a0VmME5IVXRHdFpIeDhBdWQwOU8wM2d5c2djRlpLV0wwTGJ4dEh4TF9IVWExSEhZVF9obVBDSEV1LTUtWkx5Z1FCRlZ3R2xSRmZrbTZVcVpxUnMtVm51QWxsZ1ZZcnNjUTFWanU0WG9TYkl5TnJVOGMwVm9xa2JidzZMSlo2UER4eDQ1MWJBbEVTNGR1V2szcExaSEVFWEtuZ1JYcnVOX0tkMGJpdkgyMnVsY0ItNnVYTQ?oc=5",
+      "source": "Dainik Hawk",
+      "published": "2026-12-31T11:17:48Z",
+      "category": "india",
+      "language": "hi"
+    },
+    {
+      "title": "अब अकबर-बाबर नहीं, बच्चों को पढ़ाया जाएगा भारत का गौरवशाली इतिहास, संस्कृत देव भाषा: मिथिलेश तिवारी - Dainik Hawk",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONnJXc0paM0dudkdEM1g1TlhpejJjY1JXellsRHFJZDBqQU9yUk5MTTNzWFBDZ0VFVTIzNUdzUXFRbkt4aUczZTgxY2tPMVV4WTA0LVdKS19OdUdpWDRhLWZMc0xuR2NRM19POXBKUEFOY2habTFLak1YYTcwZ3hCTDAwMGJ3M250M1VabVBiXzEwNm54LUZBVzFtLVFmd3JUdTh6dEVDUVlfVXN6ekQtbVdKdTVKcTZyODdIZkpMY3BKeTVPcXNCUTBn?oc=5",
+      "source": "Dainik Hawk",
+      "published": "2026-12-31T11:12:47Z",
+      "category": "india",
+      "language": "hi"
+    },
+    {
+      "title": "15 से 29 वर्ष के युवाओं में बेरोजगारी दर 15.3%: डिग्री के बाद नौकरी ढूंढना क्यों मुश्किल हो रहा है - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdy1CSVU0VW01UERNeHIxS3JSb3o1azhUNDNLREpJaWlYU2xYTUx0SW4zemVyV2UzTFN3QzVYWUlfZkVUdTl5THRHeXluaWt6djNMNGY5NmIwRkdEOTgyOGJROE56eUEzMUhUZm5tV3dyR1ZGZjhESTEydjgtcXREQXE5TW5wV2piM05Db0E3YldmckJzZGI0R0tLdmZMZ1VtcmFuU0poUDRfWkVGbHfSAa4BQVVfeXFMTUphZ1hMTm9FdWlfZFBfSGFuVzBWcFJDdTZla1ktZEZiX2JMSUR6Yy1BNGd5akhvb05nU2Zmb2l6ZngyazZibGRQR250RnJfT2JlN05hcE1GMFkwQ3RPdHB1cUp0cnpNTFgzNVBUMmctRzMyaXFwMWRxdzdaUDRyNi1Jd3lYRjgxeWNvQ2RNU2tGX1U3dWh6RUQ1ZjVlQUUzQmFZYngyNzBZOTFDdmdR?oc=5",
+      "source": "DW.com",
+      "published": "2026-12-31T11:03:06Z",
+      "category": "jobs",
+      "language": "hi"
+    },
+    {
+      "title": "India's Post-Covid GDP Growth Average Revised To 11.2%, Up From 8.6% - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaUVHd21NSGFHUVBZekNjdUFqNVlwc3VFWVR5OWVrWFFlak5SNmdmWUlQRE92b1Y2Tkt2RVZacUI3ZUJubHFEUDc2MTdTX3ltZmdGR1hrT2dldFZFdWc1UlNfaGp3MENwVndvYkMzWmJuVFl1OXI2cG5ESHJ2NktaZXdJQVJJamo2Q3JUb1VrZjhaRkZuQ0kySzRvXzJPM2tZd2ctNjRKRW1FNnZFd2Q4Sm9NTFJKbXZqel9vak5sMkVDaXlJMlgzVjFGS3nSAdQBQVVfeXFMTnR2czFqWklwM3d6RG9aYjhfanFzSEo1TmNiZEcwUjhtdllrSzJ1S1JQdENIVl9xUExnTjRVZUg2UDBkazFFMXh3d3dVMnU3Tm5xZEI1VUdwTGp1Z1NpMy1xNk1PZkkzVm9RNmlWQk9VMGRyODBJMkh1RnJpNGRQaXdZY2tiUHd3MjRVQ3Y2N21DU1N3UFlBMU1JZkRqc1ZVZWp3S2JVbWNNUGVPMzhYQ2J1Q3FvUzJBRTh2eURIWU5zNXRsRWhYMmFBZWpDVkdEZFpQR18?oc=5",
+      "source": "NDTV",
+      "published": "2026-12-31T11:02:54Z",
+      "category": "india",
+      "language": "en"
+    },
+    {
+      "title": "AIMA MEDIA जन-जन की आवाज़ मध्य प्रदेश विशेष समाचार पत्र - AIMA Media",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fck44S3lXckZrR1hxanRvZ2VPY2N3blMtOERxTE9GTTJabDdUYTVmaWxlREJDZF9PN2ZRUEJpNWttcGZkQlBNSERiS25vclN6Si03MzNIVk5aOGhKdnc?oc=5",
+      "source": "AIMA Media",
+      "published": "2026-12-31T11:01:00Z",
+      "category": "mp",
+      "language": "hi"
+    },
+    {
+      "title": "NCERT Class 10 Social Science: नई किताब में 'ऑपरेशन सिंदूर' और 'नक्सल मुक्त भारत' का जिक्र, जानें क्या है खास - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbEFTVmpBOUdSRFJVSjdXYVlrRnhTWG1vbGJBZVZWQkVMdmYweGQzOGlrTXBhUXlzcE1aRk9SeGJqYWJyQml2V0RtNFhiWklVb295VUh3TW9nSEQ5ejJvUXlyTWlVc1I5R2ZTQlRwcllubVpObTQzMXNSMTJld2dtc3FLSDhkSUNHSG9kc25wdDdMbXVFdDRzaWFCY0pyZHZmbnNBdTRDcEt6STg1SGlWX2hqRUFoWERmVzNyWDBMTkNpd9IByAFBVV95cUxPU1Jqc1d5cWxiU0FvdHlETGtVelBLd2JmTjVqRk5WQzlqVHJidllzaVpPWmxxSmFvLUo3Vnd6dENJVjJUUmhqbmFaeHN0NWlXQ0tnZHVhQUpneFY1ZWhXQ1R5OGV4b0RfMUwxOS1KRDdZb2ExdzFweWVJTW5qZVkwRjZ5Y1dxeEFWY0JxQUJjRDQydGNiMGFWQzk5czNpMF9UMEM0RDNxMC0wU0NPMGZCUUNhSHdnRzJOV1BoZUdfZUNpRHdPN0xKOA?oc=5",
+      "source": "Jagran Josh",
+      "published": "2026-12-31T10:58:24Z",
+      "category": "education",
+      "language": "hi"
+    },
+    {
+      "title": "Noida News: किसानों की लंबित मांगों को लेकर भारतीय किसान यूनियन (टिकैत) का प्रदर्शन, 11 जनवरी को महापंचायत का ऐलान - Dainik Hawk",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMndFemhGbjNuMVZQWlJYbVp3cWRrSjNVb3JlenU5ekxqLU1oMUxTbUVCRU5pSjVkOXRvMGFwNUM0dU1BczMxS25ZZ2hJa25wNEZXOTdERWVtbmZ3WTFwakc0NWF2azFVMmZLV2RmZW5Qa0JkR0hQbnVRSG4yMVVBbmowdklVc28zVDV1R0x0YTU1d0czaHpxX1BIbkxRZ3NYMGs0eHY2YjhmRno4clRyODdqMWJENkp2QVk1MWRyWW03ckwtYTMzSXdHSUpwbVRVSVAwQVV1VQ?oc=5",
+      "source": "Dainik Hawk",
+      "published": "2026-12-31T10:57:47Z",
+      "category": "india",
+      "language": "hi"
+    },
+    {
+      "title": "चंडीगढ़ में रोजगार योजना से 1.23 लाख युवाओं को मिली नौकरी, कर्मचारियों और कंपनियों पर सरकार ने बरसाए 53.68 करोड़ रुपये - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRUpMelVXcWNKc2c1MFZsYjgwa2xPTE5Xcnljd1Rpd3ZlVkV1dEh4TE84VzktYnNmY0hnbWhhcWVBRjJNanRBeTZreEFRc05Cd3MzNlU3b2p2UmlBaUtiZDVjdGp6ODc1M3BsVXhiNnc2YVhDNld3eGtuWC00WkkwRnlYbEd5b3BJVGY1aHhSSl9QeERSY0RRR3FkVHRxaERORXBKYUFhMHV2YlpSYS1QczU2UzBtdDN1NHRlZ0YyaG5GRjRCTXRhNm82LU5BMkVCT1lpV0VXcG10eEh5VHZ4MnRKYnk4bTd2dndLczB1MnMxTVhXbzZhSHZDX2NNZ9IBgwJBVV95cUxQemM4YzlJRUtHZGRMaVQwV0JQLWJ6dzVsdVl5N21tR0NYX0NfYnpyaHFrVlRHUlVvdmhZalp2dmhDV081M1VzT3dyb3ZkUUZ6c0J2WXkxQkVKM1dIUG1DemdsZXFLUmlzQWZUWThId3hJcUlxMjlMM29mMkFwVm92MERRVkNqTnJHajJ3RHlfWTlvVlNrdnoyTUtuY3B2TDB2RjFJNFBINEhkeEhoRFh0Z2JUdEtTVnp0Ty1JZlo1ZWxLRF9uenZoUzZpWks0SG82aWxLTXpqVnBDYm5sREJIMDRUMGQxb1lIWVBZd1ZnV3FhX09zQnpEam44QVFVVmhjbFlZ?oc=5",
+      "source": "ETV Bharat",
+      "published": "2026-12-31T10:57:06Z",
+      "category": "jobs",
+      "language": "hi"
+    },
+    {
+      "title": "Sarkari Naukri 2027: 10वीं पास के लिए पुलिस में निकली वैकेंसी, 35 साल की उम्र वाले भी करें अप्लाई - DNA India",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORzBXR193Nl9LelZFak9yZE4wQ0tVeDd1amd2RGlXN2hLeGlSbVJLR0NzbXY2V3JsbDBQeVkxWm9FQWtvSEhROFpPeWxiWExwTEZMdXBLcmZsWjJaZE5xMjNTUmFHMW12NDNaZVppZk9OVWFFZ1g1dS1qSGp2ZUZJdUZwWnFFME5vOEVFblhXSGZtdDNJamVHaWVxSkhaaEhhM3pfSHZfcWhzclpwaW5YZ1ctR2VjeVpNUElTWkNfUzZpU0dfYi1XZW1oaF9OMDVhdlhfbllpdzBER0s2M2VJQWE2b011ZDYyclVV?oc=5",
+      "source": "DNA India",
+      "published": "2026-12-31T10:55:20Z",
+      "category": "jobs",
+      "language": "hi"
+    },
+    {
+      "title": "वर्ष 2026 में भारत और अमेरिका ने मजबूत किए रक्षा और प्रौद्योगिकी संबंध - Lokmat News Hindi",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORER2aDhMeS1aLTZ4YURCNnl5R2dVTkVHUVNnSlNxMzc4em5mS0c2aUxEdkxkV0EyazhZcWIyU0ZoSHdoS1ZSMmpGc3B3V1NjdzJCZ3RFMlRDRzJmZ3p3dHVrNUszWld3YUcxMnlDdlRIOF9YS2Z4SDdBV1RzMUs5RzNnbXphYmpNa2gyYWRIQ001OWxDNlBYQWZmaW1rdGJxVjh1TtIBqgFBVV95cUxOZnRGdE5CZEY5cmVZaHpiWkFISkhna3NRUGhKSzRmSGl5Ri1qLVh6WXhkRno5Q0J0REtXUVZiSjRNVWU1M2p6dnlGWkk3UDJsUzhpbW9kbXVtVHhGWl9UcDgtMHAxY19PTVNwd21EQ0llVjJOSWFSbUpXZEpuRXNQTXlQUzdrRzN5R1dtRmZnanhOd0J0Q3JuZU1TYk9Yd1ptcHJ3aHpHTUlrZw?oc=5",
+      "source": "Lokmat News Hindi",
+      "published": "2026-12-31T10:40:00Z",
+      "category": "technology",
+      "language": "hi"
+    },
+    {
+      "title": "2027-28 में 7.8 फीसदी की दर से बढ़ सकती है भारतीय अर्थव्यवस्था, महंगाई घटने की भी उम्मीद - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ1BIV0dhRDdNZkt0RkpReGVuaHAyemQ0bHhwdlJyTWNMTDJaaFdzMmxOd1NpMjJhWUl4Um5FdEkzbzRGSjhPUnVLbjJSRmk0NkxQazVTV1F2aWtjWGlPSlkwWVZ6X3d0TFNZZDNKMzF4OTlyNFU3Nk00a3VHMkhNdDF3N3J2N2k2LVpibVFyQ1dzOWxiYmR2OG02VUI5R1NHbmtpTFdHWFI2NUNmRWZXaDNMUlhWenUyU3oxMk9GcV9CcTRkdnM1NEprNlNEdmIwX1YybTZ1S1BLWHljVnM2V2hQaEIwNDhEMDZn0gHwAUFVX3lxTE1ZWDFHU21JRk5VcnNndzhMNHN4bnhGdmczSVZTMy1FTFpON0hTVUZ3Ylk1RG1pbFMtOW5UUzk5WUltbzh4Tk1HbF83alpyak5IaVVKSkUzWk9zOVhMbTRYdzFHaWdYRkhhUnF6cnM3MnYxSjVVY3JGVW42Uld5X0NUZFl3a0Y3ZE5wTTI2cmQyUHdQWVNRTm5DSUVUdkM3Y2VPTVdOMXpIQ3p2MlQtS29XVl85N1J5SDBpcVVPQ0VJcEhsT1BkRFJUYTRCY2ZHeWpfMTNzclFGbDc2MTFMOUZoODRxNHExcWNuU0dtNzNRLQ?oc=5",
+      "source": "Business Standard",
+      "published": "2026-12-31T10:33:48Z",
+      "category": "business",
+      "language": "hi"
+    },
+    {
+      "title": "Russia, Ukraine swap 350 prisoners of war in latest exchange | World News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3IwQ3pVejIxeXZxS1B2NkpCUldzbHlmZHplZVhialU1R21XX2o3VFVOT19BcnItRmVDcDdrUC1EcHhWWkxSbFhFdmNoMnlvYUhmeXpzUklEVWtIbGs4N3FTcnkwMDc3bjNKbFNwajZVOUhVY08wNEVXbUU2WkZVcXNPTGtaTmJpQ1RscjhqT0FaVC1GYUFhcFVEaFVDWTRiUVBZSm5uTGN5WDBkdEpVVTZ4YjJsWDR4dTRtU0J30gHDAUFVX3lxTE9ycVpyeWg0cXJtZy1CR2UzMlZEUE1OU2tjdzZuUzk2dW9aNkpXOS0zOXZxQWpZdXBnS3F5V0pZOUJwYVZjWktJWW5CS0JWajlBRnNwOW9LUksyU0ppemJHckNCakl3aVMzVG8yVkdpdUVmSzdGdXdHVC12Y25SZklPXzFkZG5uMEhFcXNURC1WWTdHM0p2RnpmVzFFMWJ6alZ3S1F2NUdJVTRjajJWWlhhaF9Ebl9kX0pOOU5GMEUzeDRQWQ?oc=5",
+      "source": "Hindustan Times",
+      "published": "2026-12-31T10:33:46Z",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "title": "न्यू ईयर 2027: आने वाले साल में भारतीय महिला क्रिकेट को मिलेगा नया सुपरस्टार? ये खिलाड़ी दावेदारों में शामिल - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa09kM1RPbW5pOXFJWWZlTkxtd1BhQjF1TnM2aUlDUzZ4TExFaWwxX21HaTVIYWxQZWJTN0ZjMTdyWFdHa1lQenVpeWtORkZ2eExaQ2ltSGdfSHRwSVB2b1F1SklsWGp3MTZDXzZPS3VHSmtoWkx6MjA0LTE5aWlhNG54UWtiY19VVjdHN0hpZUp4dFVTcThfZzl6YjJENXRWM0hsZ3FmSmc5MzIxc29GOVpBTUZDZnpLT1pxVXl1SVFkVGhQU3BqRmdFTFVjY2p1b1RDMEw0elRYM0QtVDk5Zkg3UHJZSVp0TENmaUk3NVhTNVdYa0phMUVPUdIBgAJBVV95cUxPUUtTQVJFb2JaTk0taHU3TjViUnlpNE9NWFgyOU9hSlNZOUJsMHgyQnJ5enhpR296NkM5WUN3S21BMWhIRlVQOEtwVllyUzRERHVZdEFrbjlHR0xpTnNuSHlIWDNsZEVGcEJFc2QtWDZRQTYwUE5YclZ0RGlWWnFzalVBYm95dk1NZ20tb19JYnoxN1N3Y1dJMU5MUDVJd21JMDFFTXEzaURIQjhqTkdvOTZtNUlFenRxeml4VWVPdVhVYTNVUDM2UlhrZ29YX3JXSmhJUUZrU29obm1RdEttZkdfQ2hQTktIVWpOM1E1QlhHQ09vNjNPeE5HVng0RHB4?oc=5",
+      "source": "Amar Ujala",
+      "published": "2026-12-31T10:33:26Z",
+      "category": "sports",
+      "language": "hi"
+    },
+    {
+      "title": "Government of India Calendar 2027 launched - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZDZYbkRkQ05vaUdTa2VmSm82OTJPZE80SW83NEozc284eUhQdGhFa2NqRFJwOGxiQ242aG9wbFNRZU5WV3MzbWFBWkJZSmR0dUxab2hweE95QlVualpvYjl2X0YySVlQSXJhYnR6T1pxQVBtVFpzazdXb0hSV2JuZjFKbHhXMllPZzdpTVFqSHh0Y1dVV0YwejVOUXNhdw?oc=5",
+      "source": "News On AIR",
+      "published": "2026-12-31T10:32:05Z",
+      "category": "india",
+      "language": "en"
+    },
+    {
+      "title": "मध्य प्रदेश के उज्जैन में महाकाल और हरसिद्धि मंदिर के बाहर श्रद्धालुओं के महंगे जूते चोरी करने वाले गिरोह का पुलिस ने पर्दाफाश किया है। CCTV फुटेज की मदद से दिल्ली के सुंदर नगरी निवासी तीन आरोपियों को गिरफ्तार किया गया है। पिछले 15 दिनों में जूते चोरी होने की 40 से ज्यादा शिकायतें मिली थीं। पुलिस के मुताबिक, आरोपी चोरी के जूते दिल्ली के बाजारों में बेचने की फिराक में थे। #MahakalTemple #Ujjain #CrimeNews #ViralNews #DynamiteNews - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMilAdBVV95cUxPWlI3bW51c2NVVFpCRzh6SEJPRzhVcmRYN3pmUzdSV0V1R0dOUWU2T0dINE81bXBoWVZ4VVZnU0lTd0x0Z1VINHdRRWc2NWNCZ0xmZU1hb182RWlqZzhPZkM4ZEhPU09TYlBHQTRZMThaWmp5Wklzd25OT1pqVjhhSUk5QnpuZEtzVFRsTXNSTGdpQmhUbHowcnhqeTRad3NFUU9EV3llMWFPODJBWVJjdDlsMTdLZEV3V0JvOTU5V00wNko2VVhwUFJBVWh1Mkp1WjFRSktLZ1Bud3NObXZWVGZPQkdDelRBVDU0Z2VEWjNBbi1DVHRCUXhveHo1NE9yNk0xcEJmZXFaZnRWLTVXTkR5R1hLb0VNcWhNMGs0S2hHZEN2MU1qZEszc1lPSHk4NTd6SmtZRzdHRjhJaUY5NFhySV9TNFkyNmZUOHBUMnQzSzdEdTNNdmw4M0pXcnNlZjhZWnA1cjZVMndqdzU0SGNMTnFDLXlEejFhRVJtXzd1TENwNF9RRGFLaFE2YnZ4UmFtcEZ4UlhFTm4xajNwdzR4dHh6M0cyTDJNeW5SN3czLVpPdVYtQlNqZ19KeU85OXlJUnBIRUxjeFFnN3JXTDhUMEU0ZFBVMFhXSHV5amFUUW85SDk4amI4NmVQVURyOUtRTGgwdk5ZMF9ncFZIdUhSOE5BWlU1UGRnQW1NY1M4TVE4QXVDR1FVOVBTbWhIb1hTVjJ3X1QzaTJkRUxDLURIaXJJMmVhc0I3QXBBaC0waWRsZzlqelJtOHdNRW0zT1pvUUx5dGlhUWdJQTFOMk5vNEgwbEUyLWt6LWdvbDFYVGNfSXFQc2M5bHFUb0FyMHJ0ZHk3eEJjY1RjMzVtQ25veWlWZ1c3ZDllMVc3bkVsU1o3ZU9fWXJ2VFl2NTRRSGU1b3ZqWlVORnpLdXVaSGVYVnB3eTlqR0ZHc25iMWlPNmxnc1lkNHVJb2dIRnI1d3c2Ql9OOUdGT3gtWmVMcTZ6Z2hHNlVmWHVmbFpPaXVXQVJVeFBCUTYxQVJUSkI0UjhPbHJtRmdyc2gtQk9lbWlXcDVrdFJYb1VVcFdHUjdlUFpJSTRHNVhHdS1BTFNUUWlBOUpTblVhUWI4akVPSW5wV3MtYzR2VlZWUmNOanpQZEpkUHF6TTU5bmNUdzZwWUtEOG9Mbmt3RGVGbzdZR1o4RUl5Q1hkel92U3NVX0E5czBT?oc=5",
+      "source": "Facebook",
+      "published": "2026-12-31T10:28:19Z",
+      "category": "mp",
+      "language": "hi"
+    },
+    {
+      "title": "Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-31T10:14:00Z",
+      "category": "india",
+      "language": "en"
+    },
+    {
+      "title": "GNV’s Top 10 Undercovered World News Stories of 2026 - Fair Observer",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYTRSVGNxejFfYmdOZkJoVjZwM0JaanBEbUhXX3NvazRlUmlxdENqSHVVMjBmV05mLURfcFJ4UjZkQXJkTWhiY1FoQTBJR0trcEZkRkNHMDJ4UW9NUGF5c2QyQ0FTaGdvQTZvMEFpQnRGeF9YX0lCRjdLekFEaFBZcFByUmliX2I1dkxYWW8zenRMbGRzbEt6X2ln?oc=5",
+      "source": "Fair Observer",
+      "published": "2026-12-31T10:07:00Z",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "title": "GATE 2026 Cutoff Marks for IIT vs NIT - Category & Branch-Wise Cutoff Comparison - Careers360",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeTNtTUJRWTl1VFhXZFF6VEdYcDBNZmN5WTVGVHZieWhnUzk1b2dNcloxRzl6enlPc3NPc3ZIS1VlRWJkMWFsN0dRSFVVMWVNRjBXYnVVMUh4Y19BTXd6anNRLVlmLU9ZZTFlRkI1cE1aMF8tS0hCZi1YbVNEdjlCZS1B?oc=5",
+      "source": "Careers360",
+      "published": "2026-12-31T10:05:00Z",
+      "category": "technology",
+      "language": "en"
+    },
+    {
+      "title": "World Giants Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GMmQzWEJsUUZVTnhOU3JwaDVxM0NwWHlwS1ZOWGVNTFA5S0RaSzVXSjV3VkNDRkFrdXVvc2NucFJXZ3hMUHFBM0VtOU9ac1FFR2N5SDhrYm16cUdZbS1UZ0VsODhjcXdtMlp4Wk1xNA?oc=5",
+      "source": "Cricbuzz",
+      "published": "2026-12-31T09:57:21Z",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "title": "IITs Offering BTech in Artificial Intelligence and Data Science: Cutoff, Admission Process and Fees - Shiksha.com",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQekp2X1BwY0tJVlZURHhvc09XSHNlTFBJX0dPc1E1b0s1a2RaOFJ5OTh5bUROclFWVEZYRWJJOExjdTdCZHE1QXJZTWFoNFpUWWhnUWxhaFV1Q0NEZHc3cHZTMVhjUUhmdENYMVlONTl4VmhUN1lQZS1icWZ6OTY3MUkyZm5FWktVZnY2d0tUZkd6dFJQS1pLYzVTUzFOTGkxSS1YQjZMN1VFaG9EVVE2RXhHMm1FLVBWM1l4ck9LTENqaXJ0bzJfNnJhRm9yeW5WamJsSHdhTnVvTnZKcEpreDdQQUNVQ0tCd01QNUdB?oc=5",
+      "source": "Shiksha.com",
+      "published": "2026-12-31T09:38:34Z",
+      "category": "technology",
+      "language": "en"
+    },
+    {
+      "title": "PayPal and Stripe-backed Xflow more than triples monthly net revenue in 2026, targets $100 million in annual.. - cfo.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPZDFnX0pweDJ6R1NvcE5QNmRUZHpoUmZYTDhnelZfeTNmcmdTRGlyQUpMS3RNbTE4SlFwSWxzcHl2QkFmbzlTOUMybVJyYXFxbnBEdWZ4c1o2dkE3VFVjaTZrTEV0anhRNGFaWERKajdoQVBmNGppRVhHZDByVXBWXzdGbFZFTkxTSGdsYlRuZGJkQ0JqdUFwNENFU2ZwWDl0NWFOR3ZPUmRYZ3o5V0dnOTItZ2g0OW8ySEwtYkxRV2NaUjRYVUd2Wm02N1pwWDA1WTJybFVnMnAxS1FUazd5WnJGNnZVVUU1RFAzd2w4bE94Ynk2YVNTWFFfYnZBQ0tBdGlnOUxpR0tZYzJiRURrUWE0bVBiMnFQWE9WSWNqTE9WZ0lCQVFoT1MyRXBRRzDSAbQCQVVfeXFMUDluaDZRc2xWcmNENTJJZ2V3Y1BWU29zRzBoSnBDX2lEc1VLLV9SVG9CQW9MYm1hZmVfSmR0LTJYUlowZHFXQUlXRjlDVTJSZVl2Q2lhSDNOZXBWYy1FUVZoUms0cFZtdmpNSVhDUGVqZlE3QVc2RVNUTkN4Vm00VjlaWFdyM3JTUmJldWdNTlN2WFpxb1JPRUo2UWRpSzNHY09SNlVBSm5EMGZWNFYxdkpDWFA0bkZVV3FHaGJvc2hKSzM5YXNlRjJvN3BOTGZhUWxpRmtGT2dodThmZWFOVU9sMkM0alkxZkJUYnhMZmxnTGxOR0RYMDlnRWxTZi1OaXZoU3A5RHU0QWl5eEd4M0paN1NGT3JlTGpFeFdIS25VX0ZzYno1aUQ3cHp6ZnpYSFJSUGg?oc=5",
+      "source": "cfo.economictimes.indiatimes.com",
+      "published": "2026-12-31T09:26:50Z",
+      "category": "business",
+      "language": "en"
+    },
+    {
+      "title": "साउथ अफ्रीका की महिला टीम ने भारत को 7 विकेट से हराया, गेंदबाज तुमी सेखुखुने की रही अहम भूमिका; 2-1 से जीती T20I सीरीज - First India News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGhhRTNodDZsbnNESlp3U1U0Q1V5alhiMTdMZzlZdDRscFBWZTVNNlc1ZzBGQXItZWt2V0cwd0lObG9JQ2dOTmZFRU9TZVlPQXZ5TVo2NXB2alY1blFLVmhjdXZCeWZwTS1fZFBSamdRV2NiVFB3bjhId29xcnlyNkhJd1Jfa1M4RTZ6eE9MWVBwNDQzTVZ3OURCNEZfUUJ4MGNZUXlQSmI?oc=5",
+      "source": "First India News",
+      "published": "2026-12-31T09:20:22Z",
+      "category": "india",
+      "language": "hi"
+    },
+    {
+      "title": "MP में 21 IPS अफसरों का प्रमोशन: अभय सिंह बने ADG, 20 DIG को मिली IG की कमान - Nai Dunia",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTFJWGFQM0k1LUdCaDI1MjJYTjQ3WlM5TTZKNmxSSzd1Z0c4WTBuMnk0SzZ4ME0xaGZfZVJnZEZVd1NTdEgxNjJoazhSbjgwMGMwcHZLWWFIWWl6N3ZQNDMwSEt6bkJETU93eVp1ZDNMeW9NMGxBdTAyQVFyTTRrd1diaFBQX1dIVVJkUm1yZ1JpQVk?oc=5",
       "source": "Nai Dunia",
-      "published": "2026-12-31T07:52:00Z",
+      "published": "2026-12-31T09:19:34Z",
       "category": "mp",
       "language": "hi"
     },
     {
-      "title": "MP News: भर्तियों में तेजी से लेकर UCC लागू करने तक, नए साल में मध्य प्रदेश सरकार के सामने होंगी ये 4 बड़ी चुनौतियां | In 2027, the Madhya Pradesh government will face these 4 major challenges. - bhaskarhindi.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZTVVa25HRlNHcGRFU2JQSHdyY3dlUDlGeUFtQUU5ZVBqbkJfMnlTdTFuNU56bTI2c0NWTWdzb3cyTHhjeFRvOFJUQkcwV25SY0lMcXlYMlFmMGZpSlBVQzB2WVVKeG01ZHEyU0pvUUJDdXBLblJCYXhqWDBXVzcxNEstWnRoUVQwTGtaTnBLR3NRNS1TV2FfeFQ0LWpuRzduZmtRSVBxc2FKYWhmUXByNzA0eXpMQTZBTmdJR1RkdTJxSE5LVG9VTTRn?oc=5",
-      "source": "bhaskarhindi.com",
-      "published": "2026-12-31T07:40:16Z",
+      "title": "Xinhua's top 10 world news events in 2026 - Xinhua",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xMHJlTTlmUlFUSWNMUzlkS0YxTXVjYURuWVZKbjdBV19rV3k2SnUwQXB6Q1FSR0gxOW9ucHJtZ1NTWi1iTzhvenMzZy00QXhqQWdFN21Ud2JJUVhOLVo0SVNFNm8yVy1VamE1VnllMlpuSUo5emtKVXBYOEc?oc=5",
+      "source": "Xinhua",
+      "published": "2026-12-31T09:11:31Z",
+      "category": "world",
+      "language": "en"
+    },
+    {
+      "title": "DIA Evidence and Impact India Seeks a Research Assistant (AI and Crime) - Global South Opportunities",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81NF9hdm9jWldtckVkRS1KWl9fbUFrd3E0eGlvMVFJWHdWLUU2UnVCZ2JYQzkzS3hwZk1TejBnVTZiMERZYTRlTkVpaEU5Nm1ydmdmcXNBQ0R6Q3gxV3BJY2dGVjdLaHc?oc=5",
+      "source": "Global South Opportunities",
+      "published": "2026-12-31T09:10:19Z",
+      "category": "technology",
+      "language": "en"
+    },
+    {
+      "title": "LEAP INDIA LIMITED Share Price - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXUzBDbHlYWm5Hb2h4dGVRaEpYME5Ib1RGVjB4XzV3bkhiYkpRbk9MQ1E2TktlaHNkNEpleWdTcEUySWp1bGc3cm5QMWw2elJvekhRUEgweG5mVVRzTHB0YWpFQ3dVcUpW?oc=5",
+      "source": "Upstox",
+      "published": "2026-12-31T09:03:32Z",
+      "category": "india",
+      "language": "en"
+    },
+    {
+      "title": "2027 में क्रिकेट विश्व कप और ओलंपिक क्वालीफिकेशन पर होंगी भारत की नजरें - ThePrint Hindi",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOU40MjNlZVJxS213RXJKSXR0TE5va1hGMktlM055Xzk0QlU4bGZxT2M5QkZUcnBzYTdHaFlRU2s1UGJjLWZFOUNSWHozMUVtY08wSk1LaW0wLUxvQ1BPNXhWOFNxNFV2dlRCZVpZd0xiX1RWN0p1MEMydmktRmI4VjBkOUhKNktLZ1JxRkk3R1c3YW1MLWVNamxyZDFqTmhKdXRHa3puSGw3Y3U0T3czOHUwWlpPMG4zUm5uclpGa9IBvwFBVV95cUxPOU40MjNlZVJxS213RXJKSXR0TE5va1hGMktlM055Xzk0QlU4bGZxT2M5QkZUcnBzYTdHaFlRU2s1UGJjLWZFOUNSWHozMUVtY08wSk1LaW0wLUxvQ1BPNXhWOFNxNFV2dlRCZVpZd0xiX1RWN0p1MEMydmktRmI4VjBkOUhKNktLZ1JxRkk3R1c3YW1MLWVNamxyZDFqTmhKdXRHa3puSGw3Y3U0T3czOHUwWlpPMG4zUm5uclpGaw?oc=5",
+      "source": "ThePrint Hindi",
+      "published": "2026-12-31T08:50:31Z",
+      "category": "sports",
+      "language": "hi"
+    },
+    {
+      "title": "India news: Dense fog, severe cold front disrupt Northern India's New Year plans - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZmsxTTBBOVB3TjUzbEJzSG85eDdhZ2RETzlobnZnZGtQOWlfR3EzM0VSOC1QRFkzampiTTA4TWFBdy00REhhWEtPM2JhVmt2TkVsQ2xyTHBvSGFSOUF6LVZFQ1A0bG5odWpLaXdvdENmVW8ybVlqVHQtd3ZJZWtMdHdPLUxWR041RExtRkp2NmszUFFCSlUtVDdPd0J2U1VreDVQZFh3?oc=5",
+      "source": "DW.com",
+      "published": "2026-12-31T08:47:39Z",
+      "category": "india",
+      "language": "en"
+    },
+    {
+      "title": "3 साल में नशामुक्त होगा MP; प्रदेश के हर जिले में बनेगा 10 बिस्तरों का व्यसन उपचार केंद्र - Nai Dunia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRjdHcFZYdE9KN0JpUUFwNlBfRFo1ZS1sYklnenhSY0R6RnIwaE9GTFJZYlB2c3FwbWVUbkdCblhDQnFGdFNwTHNEeGRJdFJscjJ0ZUlDSGNEUjlTUUZMeVpzRlIxMy1LaFpMLXZBM2EyRVdqdm5VeDZSTDNtZnNNZnA4MkpBUWlXcWdnSms5TlJ6VENKMlBBelh3WlFjR1lwN2RKNl9zdkZmQkJSRnZfUUp1cEVSUHh6U0dVX0NDdGhqbFZnZmJXYg?oc=5",
+      "source": "Nai Dunia",
+      "published": "2026-12-31T08:43:27Z",
       "category": "mp",
       "language": "hi"
     },
     {
-      "title": "उज्जैन के महाकालेश्वर और हरसिद्धि मंदिर में जूता चुराने वाले गिरोह का पर्दाफाश, कीमती जूते कर दिए जाते थे ग - India TV Hindi",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdUp6aF80NnhzSTFYMVVVbjh6ejI2VnJFY3lRaGJEclFhcGwyM1NhejBVWjFWSGpiaDBKYVBDUnR5RURrX0lHb0JCX0pxYjNoWVNaQThGQk5MaktRbjI5X2R2TnBDVndZeHB4TUJqeGFYcXZNOGJMS2pZOWxwcnN0bDI1TDFOWWM3dS15b2JmR0dsX1gxTXpIdmcza21oT2JqbUhjTjBuRUFKRWl6S1pMZzBwVFdtd2x5cVlCbmtjZGJIYi1MbGpBWlRmSDVjR3RiOWJkanhhVzBvV3hzUUZqdTdRNVFWVkpVVk9sZEhZMF9XYkkzbkVrQThPRTVCT1lNVUEycmxlOE1fd0VKYzZyVkIwNGRhQdIBmwJBVV95cUxOY0V6eGs5YzQ5TzBOakIyMFpVSGp4SDdweDQ1OWgyUmpBUXIzTWxWbUdhOUYwZWVhNm9nUGdKck5uVHlKVkwxOFBZaTg5LXNhRDlpU3otNWczbzlxZkI2Ty1hcUprT0xLRHBPYWNaR3RxRU5VemUwNDBDMkZxbHIyelpDaWEwbS1MdkZ5ZG1KUldpdVdzenhXZkdfRWxRWG1lYXI3WFoxUl9BX2ZWbzZ0V09DRGlIVUZiVzQ4NGE4N1BRTlVUeXFwR05jTFYwX19ZTkJXTFpLeFp5Y1Iya294bUN5TWc4NktpU2htVGduZVdJcjI2a0tlYS1YMTQ1RVhHdkVxQkZsUmV4amdNWmZudExjbnZzLUVtUWxv?oc=5",
-      "source": "India TV Hindi",
-      "published": "2026-12-31T07:39:07Z",
+      "title": "MP News: 2027-28 तक ₹1 लाख करोड़ तक पहुंचेगा निर्यात, संभागीय स्तर पर होंगे इंडस्ट्री कॉन्क्लेव - Nai Dunia",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUdfbHdSTnQtOXZaV0xHMFJLUXNwMC1wMHYwbW02NFpvNG94YThRZGx5Z2JPeW5yYW5WeXVFRENPdDhWZXIzUWF4UTl1SmdZU3laTVNPZjYyTENhRDBmQ3ZqN2FlczZwZTlTN1JRb3JzaW1jemdpclJra1V2T2Z4TWFXa0ktalpYaVdSOWYwMnZVdUdoNkxnTVlIc240Q1Z3NGc?oc=5",
+      "source": "Nai Dunia",
+      "published": "2026-12-31T08:26:45Z",
       "category": "mp",
       "language": "hi"
     },
     {
-      "title": "1 जनवरी से बदल जाएगा सरकारी विभागों का टाइम, आधा घंटा ज्यादा करना होगा काम, MP के में हर जिले में आदेश लागू - NDTV India",
+      "title": "CUET UG Eligibility: Can CBSE Class 12 Compartment Students Appear for the Entrance Exam? - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONDRYTXRkaDlSSlhwUGtNZkV5RUthM0xCYlQwQ01QWW54V2VvWmlBTmtfV2VUNDdJSUVfRHZlMl9FM3JMaWZHX0RQWHdvMnB1UlZLQ3llYnk3dzRPMFlRa3NNV2QtSFB6VlliS0NhXzRPRS0yYjNkbUs0RWprWWNlRE13LXFteGU5UnQ3RU80bmpBbDFQU2FxQTV3TXVWWk9vZ3dyRUExaEJIcVFBSGVDVkIzQ280OV9GdVZjTnV2QzNDbWh6?oc=5",
+      "source": "Jagran Josh",
+      "published": "2026-12-31T08:15:55Z",
+      "category": "education",
+      "language": "en"
+    },
+    {
+      "title": "AI spending to remain a key growth engine for global economy in 2027 despite moderation: S&P - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcVZabWdsRHFnNzhiVDVmTFJHUW5YaGpvVTJSRm96d0FFTFd5V1Y2OUJxNXdFOWQyS3piVEEzd1dSLTN2VllZOW9IU3dEUk43UzlSeTVIdHdneXJ5VWgwSGw3bXhnNWNJV19vZXBZSE42STRsMjVVQWljTEtwYlVWSmVpR3hwT2lmT2NuOGwyaXZKZmZEN2ZTbV9zaUJQMkR3Yl9SbGVGYUMzX0VrVmhpRUxaYUhiR1Mtb3lmbW1fYlItTk9DX0dDOXphZE9OejRneDJwTEd1T3lCTTBnNmc?oc=5",
+      "source": "ANI News",
+      "published": "2026-12-31T08:09:00Z",
+      "category": "technology",
+      "language": "en"
+    },
+    {
+      "title": "IIRF AI Rankings 2026: IIT Kharagpur Tops, Check Complete List of AI Institutions in India Here - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNTFrbFBmcHh1aE04RVlyRmFmRlFlR0pDbm5zQXFBVUk5OVJ2VGtKa05ZekxURDRaOWNuRjdMc1JXLXgxVjNHYjc5dVB4OFg2UUR0ZVVDdVVHS2QzbFVRWDgyQ3Q2czNsTHhkOEltTjhmR3E5VTlrUHQ2ZVdkUlUtelZWbEo0Z0Z3NjgzM3NUWWx6UXFzYzJnMDF5LVhwY090ckg4YTNhVGRKR29fUGNUWFRESGxkTWFKQTdDbU9qRFh0c2Q5Wk5LTnZMV1bSAdMBQVVfeXFMT3d0Y05SYVdXS0xKNXN4a2xQTUhUalB2SFdqUHZlMFlhOUs4Y0dxT3A3TFhrMVhDdl9raUZLRHZtNjdJMHlKeENIODBlQWRaYy1HcmNNYTlwYkFhQVBHTm1PNzQtYUxOdTZlZ3FMVTdUY0libjFxZnNxbUpBbV9QRGRYNy1fZWdqRU9vazdpc1hmamNNZmRxVDNOdTBRajZnREpTSy1ET1E4TGxMbEx3ejJiRm44WWQ2N1VTUEc2eHE4dFBRazZRX1BnZExUVzdGNlJ0aw?oc=5",
+      "source": "Jagran Josh",
+      "published": "2026-12-31T08:03:05Z",
+      "category": "technology",
+      "language": "en"
+    },
+    {
+      "title": "क्या CBSE 12वीं में कंपार्टमेंट वाले छात्र CUET UG दे सकते हैं? जानें एडमिशन का नया नियम - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWlRSHRPRVktZXhhbkhXTDA2QlFkazEwTFVuZTdJcFpGdWdIa04xaTBoelk3Y0FBUkdOc0VKcUVzX0s4RVgzb0VCenF3clhzLU90NXMzS3FSakFXNk9seGJ4bnpKdDNfNTc5bHBxNGdUUl9VZEpBUG4tbFp1aHVuTS1SZ0lDWmlKOVQxb1lRY0l4RWU4Ul9xS25YdTJPdHcybm51X3VQT0ZFaUlaVXZBdmxXMHZQRnFVSHhaVTZFZXVWN1p0VUdsUnBwb9IB0gFBVV95cUxNRnQ1QUFTTldHMzhzYkRybXFMZ1NWQmRzaXpSdkVXOXQ0NzdMYWFfY01PMmlfaU1oNmZQUk1PU2VFbTZSNEI4d2RpczdrTTdVQktacWZSc19EZ1c5WllCaUhWejljeGxvNi10R2dLNDJqN1dpdVZpT3ctekliNG1iUFdkaGlSZmJUcWFDUXNMYUlNQmthSjJzMFR4YnZSbnQ2cEJzaU1kSHJtYXphYXc1NU5mM1l1VkctVWhDajhrNnU5MEFNUHJLZngxUDlhRjVMaGc?oc=5",
+      "source": "Jagran Josh",
+      "published": "2026-12-31T08:00:32Z",
+      "category": "education",
+      "language": "hi"
+    },
+    {
+      "title": "खुशखबरी ! नए साल में SBI में 17,000 पदों पर होगी भर्ती, यहां देखें पूरी डिटेल - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTWFUME95TnVDbjBzX2JIZ3FxVVhkU1E3Vm1aeFlTUG9tZjFvRkJmalF3VlV2TGZ1VTQwekVCUkg4aDhaeHVuLXd6UHpvR3dCRmhPR3dGLWxSSjFTeV9rdWJwX2c2OERfRGM4OUxNRGZaWUxORzVnU29icUtoMW5rbWtpaS0wRVBrb3p1WVN2Q0ptOXFPemwxZ2M1U2ZJTjZ1VlQ1Y1UwUm1FSUJLckRHdlAzWWpBam9IQ3ZwM25FMlhqb3B5VFhVOWM4ajFpN1RGQjBqbHJEUllCcHdGUFQ5MFFaOVRlOWdVc1poSHh3dWtiZ9IB-AFBVV95cUxOUFE1ck9VdXR3VG5IOFROSE9Md29yOW5nUHJVSHMzb01Kajdfc2FPTWtRX1BEVUx2V0NpVkthZGRHU3BwMjNESlVNbjhWZWNTRHBtc1BOeUxHeE9Dbk1hVkFEaFFXNkg2SVYyX3dSUzRRTXpycmU5Yk5HYmJtQnZQYkpRZUR4QThVTm1lLVNTbmJwemRkMXMtNnRPcnd4RUR0TTA3eExwNDAtbFNXc2M2OVZWU3FSaFFLMkFWNVhiRUNzMnQzcl9hSFVzRTRoemtLRHExWTZFeXd6dXBEb2hncHQ2MUtjTkc4YnhHc2x3SEdkWjhMcGptOQ?oc=5",
+      "source": "Jagran Josh",
+      "published": "2026-12-31T07:57:18Z",
+      "category": "education",
+      "language": "hi"
+    },
+    {
+      "title": "Seven in ten surveyed lenders detect AI-enabled cyberattacks: RBI - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQXVpcmx1TGYzcENhakd0VkxsUFNXM2pvSUJ0YjdfVjZyOUtBSk1JR2JJNVNUYzdwMmwzNks3ejRtTThmU2tPVmpjQkJqMUs4TWpyUDg0bVB3Z21tQ2M3Q0ZtbXJNdE0wemk2a2dYUlJXUUhKWXk2T1kwRFlSLUxNZ1Z6X1MxdzBvY01udlZoSWlsSVZvT0MzSEpDU2FMQkdEaHJXVzZFakVEN1BWQVh6X2pDbzgxYklKbnRZbS1vdXBaTFYtTTlfQVN4REtMLWREcXdjemV4QVFPaVVDQm4yWXJUT0Z0QdIB6wFBVV95cUxNV0xvNi1BZmN3ZEtsR1NFcTdCc1c3SlNSVlREQjVaMVFSd05oVXlVRG9PS1lva1V6V0N3MXRPXzhTRkNEZnlhbG9FRm53UnU3V2VxeUc3VGFzZXVTSGJjRWRCN1FjbUtXT2VzMEREdUY2WnowTmhWc1FTbW94cERiRng3bi1nVWgxZjJuT2xUVkxCVVZlT2FyLXBvcWxQUTd4a3lpOHQtTldDOXJwa0h0RWFONDF0R3FKeGgyaEZHc1ZkaGRjWmhHNzJHSHJMMkxSNG9zTTQ1WVpWUmtwalp2MWR3WVo1dDFka2dj?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-31T07:51:58Z",
+      "category": "business",
+      "language": "en"
+    },
+    {
+      "title": "1 जनवरी से बदल जाएगा सरकारी विभागों का टाइम, आधा घंटा ज्यादा करना होगा काम, MP के हर जिले में आदेश लागू - NDTV India",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYi1KSnY1SnVPeklPNURvSmpxQXJtalo5TkRTUk5iTi1PUHlqVzlBUkpBYWphcm5IYTRiVHBIM29CZnJhb0RHQ2dmdTkzWGhGaTNlN2FIVG5hSWF5NDlLWllsUW1sQVJRMXQ0SDNOeXFpMkE2N1VtdGpNRTVwZnUxYmxQLW1sRHJiNFc4VTFRZGYtUHJISTkwcGFncE9ucTRUa19BZkdhMUVHVUNBbUZ4VllKVkJPcjBJUFZFQTVCTHl5VGZSOWdqLVczeVY5SDZUUE9qUFRR?oc=5",
       "source": "NDTV India",
       "published": "2026-12-31T07:36:04Z",
@@ -75,32 +691,16 @@
       "language": "hi"
     },
     {
-      "title": "Opposition targets govt over Delimitation Commission, Rahul Gandhi says CEC will ‘implement roadmap to ensure a BJP win’ | India News - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOVNlcEpvSFVvclNSeXhVbW1YOFhEWEZxZmV1SlpzZFpiSVJsLWs0U1lDODFibTliQ1FEM0dLd0hPWlJWSHBjc01JR0J6NWNoMEp4UWpleHUzYnZ1ZUdTcWR4T2ZjZ2hpaGRpd0RJSGUyYnNwdzZ6bkxKdU5CMXRfbHhwSWstUWpwNmVjVkg0d045YVNZRVBSOVNGcGVwR2RHU0ZnT3duSk9ZengtZ0ZxdEswV1VCSW1kcU5ZcFlTN1pKN2VGdmhFQU96SlZDTDRHanoycjNIaG1HUy1mWmdCejlWdkp1OUs1cTJKVWYxb0F2dkZ4THpfR2dQM0k3SUVv0gGGAkFVX3lxTE55R0pqR2N1d1BWMGtlem56VHJhVE0yTEdOUURsTUc1TEhKUVF2WEE0NHctOXBWckxmaWIwNTlXN19KcW5vMWVJZS1YVEQ2TkhJMDZVUjFDVjl3Zi12aEVVdXExT0JLZDhYOVQ0dXZCUV9WbzlTUlYydUd0QlB0NGlxQ0paQ0ZLdjNmY25iYnhvU25Zd20yWjFCZE5uUU9zMnQxUXdscnlOcXkwaE9QcklZWEpOeUFOSnhjNU51TWdOMTFGTzFZc0xzVDZ4WDEtRHhwalkxYmZtQWZjU19mZ0tRYnl5dGRYYkRXdEFJaTdLa3E2VThHSVRqSW8wMmdyUHcyTmUta3c?oc=5",
-      "source": "Hindustan Times",
-      "published": "2026-12-31T07:25:13Z",
+      "title": "Sirohi: पिंडवाड़ा में फर्स्ट इंडिया की खबर का बड़ा असर - First India News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU1NLblBmUmlwdzd2U2hLc0Q0SFpNZm40aXdGVFdFQkpyWXZ4c09LamtxUEhKTHZ0WFptMkxmQW1IRmNTc3hQeUlVT3I4eHFPUEtMbmtOendxblJOSlR0cEdmeEFzc2YzR2F5N2dvTzRDVDc4THVFcnV2b2MwZ3M2QWliRTVsV0JEdEhUWERpSTlVQ3BsdkprLWppY19RZUVwMHR5U19rV3d6NTRONFBYNS1R?oc=5",
+      "source": "First India News",
+      "published": "2026-12-31T07:28:00Z",
       "category": "india",
-      "language": "en"
-    },
-    {
-      "title": "‘No canal, no vote’: Farmers in 54 Madhya Pradesh villages turn irrigation demand into electoral warning - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNU9MOU1aQURzNmJRaWhDS1ZsYTM1WFp6Q01EUmRaQkRya2k1V05sYTRRS2pkQmJfcnpoN0RXQUQ5MW4wcWcwU2U1U1hfRm5IUVRaX2VQY3NNTVVybDNES0RYVUZqWk5GVHhxQkNzTjV3RkpZSDJ0OGFNUmt0VTdDeDNzUDk1WTVvV2ZJLUZ1RExMZTFDNW0xT2VTdUVhdE9kMTR0cXAzdWJreE5DeDJuU3E1cjlVdzd2Zm1ZNFQyOVJJanJOWDZrR0NYalFQVm1nd0VfUWtiaEhoVEZVMld1OGFkWmFCYXEzR1JNd29tT0UyZllSZXd0T1JuNU1pUdIBiwJBVV95cUxQaGY5dzFNcHlMTkQwUk9YczRNdG1tYU0zcG9Qdm1JbGM3ck8wRnhjUHdjQVhScnZGUmRKZWU1dldwYjc3ckhsa0loY2VJTTB1bWcxdUJDbTNNX01LdEo5VkVtRFI2WHNBc3lsb0toVVVNd0NyTDhTOUt0czh4WkxoNVZGdXVkbTM0a0NUMXYyX2M3RGZxU3NfWGVpMFJnSUo2Y1lYTDNwTUFwLXM5eVJhei1nTjZaSjF0X2lyb0NpNWdzT0JqUFFUVGdMLXhyUXRaZDFFQ2U3aFVadDdYQjZxNTlsVHNOSWFNNU9qVW14RkpmVUtSRjVIUGpBSFFrbFZ2eE1aTXM5bmJwcHc?oc=5",
-      "source": "The New Indian Express",
-      "published": "2026-12-31T07:24:13Z",
-      "category": "mp",
-      "language": "en"
-    },
-    {
-      "title": "Zee Business. . नया साल, भारत करेगा कमाल 2027 में बाजार से क्या उम्मीदें? अभी निवेश करें या बजट का करें इंतजार? क्या AI बनेगा ग्लोबल रिस्क? मिड-स्मॉलकैप में कमाई होगी मुश्किल? बैंकिंग, NBFC और Rate Sensitive शेयरों में दिखेगा दम? देखिए समीर अरोड़ा, फाउंडर & फंड मैनेजर, Helios Capital से अनिल सिंघवी की खास बातचीत #Outlook2027 #SamirArora #AnilSinghvi #StockMarket #HeliosCapital - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi4gZBVV95cUxQanpmMzZiZ1diLVBhVDJnb25fUWZJU1JyZFBtRmFqai1rRDBKa3h5QmVjR0J4Ym5NUlpxRzN2Y3RsZE52OHpFMjBGWVk1N3ktTnA4X1Nnb1FPbTVDdGV0RzVtNkFHeF9yN2hUQVF5cUJSUm1TdE5zZ1VGLUliTGNSZjRuMkQtWG9tVHliZkxFVHYtcV9XZ19DNDFLLUpielRpaUVuckpob290ZG1kV3lLczE4eWg4OGQ1b0tiTVJTaWlEMEV3NUFHcE1iSjV5RlFLSm11R05hN3dlZGpBeUFVaVhvMGc2OU1nVVdLeFl0ck9ybHBTX3NDMldyVktIbHRXNGpXOWpoaWxKYTN3WmRyTTltTUQzYUJhM3VtSy1TN3A4WEZMU3hwc3FUMWJwRTBlZ1BSbERNaEhKaXRCYUpkUzVyNXp0ZXJNcGlmVnlNQ0hmTmxhNmNWckJyUTdQTjR4RERqMjZvcnNWdWw4WmY4QWQyS09BZmlUZm8zM0NCQVBENkUwZWV5bDQtcnhyM1plY2d3NktYODhSNWdid0VVTTRVWnBZNU1mdGxoenBMTmFncGF5MGNNZnBoNjc2WkMxdXhkM012akRfd2RYOUx1aW05eHlNcDZVUTBPREN3aUlkdFF6Qm9FdXI3LWM4cGFyQUdMNXlVSXhqcko1TEFTVnFiYWhhT2FNT3o3eDU1S3ktRTNpQUticFB3QTU0YXFRc1ZUY295ZzVTUG9Ya0VzZmFiSmZ5TzUyVzUwcmRQTVh6amd2cE5ObXQtaTVKbGJpVEZBaWxHX1RBMkNXVVFweFJNdlJ0UVEwSHQtbmhoZUZBSkJNNFc5MHZwRmZ0N2FZTUVTV0hTRjdJUGVpNlJKSDJ5Z3R3T1NKT3JfdkFzRi1jck41bWZzZFM4TVJRamlhaGF3QmxCTERlWjdwTUh4SzZuQ1hLeUxVR0k0RTBVWklZcFd1Rjh4YmZvNi1vWTdNNXFOVFlvMEd2c0RQV295WXl6UnltNXc0TjczQkNKYjV3VHBHZ3lrZ1luOXJWSEZjRGVUSUwxdlF4a3BzYVRXVlpoWmtWTkZTdFlfXzhLUWx1dEk2ZVo3TWZqTU9BY1dPWFl1MTljby1LeDVCMXNmdmoxYWxhQmJ0Q256YlFzLTY4dw?oc=5",
-      "source": "Facebook",
-      "published": "2026-12-31T07:20:27Z",
-      "category": "business",
       "language": "hi"
     },
     {
       "title": "'पापा की रेलवे की जॉब ज्यादा अच्छी', पिता से 10 गुना ज्यादा कमाने वाली बेटी ऐसा क्यों बोली? - The Lallantop",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd0tISmRhTmFqQWNXd3FiNjlHUWhRUXRsMkktTUdUeURxTW9XTVdLSlZ0cUc2b1BvSUFWWE85OHhIT09rV3ZnVzVuQkRwUkU0SGRlNi1UTEVEUmFIajZUTEIzc0MwM2pWa1puVHEtelVTLS1EYjQ3Z2ZEaWEyampFM2ZSTUhTdDVTc2NjRDVhRnJtdk9YaVppYVJkM2VhRDd1VUpJY1NpeEdfbEtiU1V0LW1ULTlTbmh6M2JsVEtqZDfSAcABQVVfeXFMUHdLSEpkYU5hakFjV3dxYjY5R1FoUVF0bDJJLU1HVHlEcU1vV01XS0pWdHFHNm9Qb0lBVlhPOTh4SE9Pa1d2Z1c1bkJEcFJFNEhkZTYtVExFRFJhSGo2VExCM3NDMDNqVmtablRxLXpVUy0tRGI0N2dmRGlhMmpqRTNmUk1IU3Q1U3NjY0Q1YUZybXZPWGlaaWFSZDNlYUQ3dVVKSWNTaXhHX2xLYlNVdC1tVC05U25oejNibFRLamQ3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHVydlF6UFk3TVpZRDUxY0N0Z0xpT2s4dnRvSXdoS3BUVTVSZVpXUnRPcWdxQkRXRndHbFVRcnU1VmVUN2o1cGNZcGJnUFBzTjNNUUtTX2xXY3NNSl9vUXR0S1NlT0dleDhrV3hkQ1dUYTc3ejFtbWM2YzdqWEdMalhtTWxQTnVkWW40aGZPbmlUaGZUR0ZCdnNLdGMxX0RxVlk4Yi1uczJiNmFCMFE4MlBXUGVwR3R2RnBN0gHAAUFVX3lxTFB3S0hKZGFOYWpBY1d3cWI2OUdRaFFRdGwySS1NR1R5RHFNb1dNV0tKVnRxRzZvUG9JQVZYTzk4eEhPT2tXdmdXNW5CRHBSRTRIZGU2LVRMRURSYUhqNlRMQjNzQzAzalZrWm5UcS16VVMtLURiNDdnZkRpYTJqakUzZlJNSFN0NVNzY2NENWFGcm12T1hpWmlhUmQzZWFEN3VVSkljU2l4R19sS2JTVXQtbVQtOVNuaHozYmxUS2pkNw?oc=5",
       "source": "The Lallantop",
       "published": "2026-12-31T07:19:19Z",
       "category": "jobs",
@@ -115,51 +715,19 @@
       "language": "hi"
     },
     {
-      "title": "MP में IPS अफसरों को आज मिलेगा प्रमोशन: 20 अफसर बनेंगे IG और 17 DIG, 1 जनवरी से मिलेगा लाभ - Nai Dunia",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUdrQWdfd2U1cW90VG5YSUxDYUhWQlZ4NGdwOHRCTndlTEFnV2hvZHNtNTJhWjB3MGp0dGh3b01FbUtqOTVNYXN6ZkR2TFctakxUS0ZqNHlCN3NBMkNUV1YwNFpMRXpnSXBpaW1SLWRnbVYtWTFwTmJEQU94YTZ6WllFM05iT2JqdXNhYmhBWHpQczRteThrdE9KemFoQ0lUbURF?oc=5",
-      "source": "Nai Dunia",
-      "published": "2026-12-31T07:17:03Z",
-      "category": "mp",
+      "title": "17 साल की उम्र में किया था टेस्ट डेब्यू, इंग्लैंड के खिलाफ लिए 12 विकेट, फिर भी सिर्फ 9 टेस्ट खेल पाया यह भारतीय गेंदबाज - Jansatta",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRWtnMlltTU0xekpBSkl6MHcxSGFEWGlhcDd2bUYyR3Q4Y2x6LS1NY0VWZE9NVmZBcVN6UHZXd29zT05ZaHgtbkJJMTZpX2duSG54VWF3aUJNeDNmQklXbVpDdGp5TnVmNDBUMEdycVY4WWczLU1wWFdURjZ5ME9rTlVvV3Vudmt6OGliM1pta1pKbUNlR1NoaEJMZ1dtckpnTGJWNjN4ZkVCcVllZFc1ZlZ4OEYxemx4TTVrTnA0d01rUmtJZnE1UXVnX25FbVozR2MxUW4zTDc4eU1tZFJ1S3dESWlkbUpKRWhFRnVsTkRXZUY5MjBqb2dMckdWVjJBZXfSAYgCQVVfeXFMTncxQzhqa2NoR0h6N1NmUnlmUG90VTg0cGJ1bV9VejFUWm9QNUEyQU0xV3dGWlNaTmphOXlPc3VmcHJFYVB3ejBFSmVVMUUxRFlKRFNHcHl4NTk1UFVlcXpWYzJfanNKanZCeVpxbk5XZFZSQUZQOUpRTXRoQjlQcmRFYmFnQVN3bWRDenNWYkFxUV82MWFkS0tpM0daX0tjVXdxVkVDWl9GWkpaRjc0SFNMaVlraWQzODcwbXdqMHBCZzdJdnMzRVVZWmUxeHdSS1o1dVQ5SGJhSXkwQkNZbmZ2blAydFhuNTZoNEhqWkt6S2RYT21CZDE3VU4tTmZTWHVTbHVwN3V1?oc=5",
+      "source": "Jansatta",
+      "published": "2026-12-31T07:13:21Z",
+      "category": "sports",
       "language": "hi"
     },
     {
-      "title": "ESIC Varanasi Faculty Recruitment 2026 – Walkin for 34 Professor, Associate & Assistant Professor Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS25BNnJKOWhlTGdOWk1xYTZ0eDBJczl1ZU1lcXdwRVNEUEtScjlFUXk4b0xnNzVFQ2VQR3Blei1LZHA0WU8tVHhHTDFtakdoeFIyUVBTcW9tS2ZTbWhNRjRyaVJraEZYREs1TW9mRHJjRDg0RDJKSWM0cHBIdV82UW0ydGI1SnVCS3hnak9TTVdnUUFaeTZUY0xkMmgxNWlRblNmLTZkR0hfek00eDZfWXJWTnlta1NhWGxGb2dXMzhfSTJpYnd4c3Z3U2xIZ1htWVBIdjdJelFyemps?oc=5",
-      "source": "FreeJobAlert.Com",
-      "published": "2026-12-31T07:13:39Z",
-      "category": "jobs",
-      "language": "en"
-    },
-    {
-      "title": "AI-fuelled cyberattacks put the world on alert - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc1Q5bWJlTXZmLUVjWHpJa3JGVHV0LUZkM0MwTTMxeGZLdElZeGtVenpNaUEyc045QlJ2Vk44WVduYk5pWkhLbzdJQjRsV2R1bGo4X2dleUVKNER0bngwWnVza2VpRXM5Z2dXc2VJU09EMkllTTRQOE1KS1ZObFczajdOUkt4dW5EazJvX3hXTnN5dHBYczh3RWdxN1ppa3py0gGnAUFVX3lxTE1fMXBtNmJBNnUxUjdBOHp6bHZLWmNLeXNYMjlyOU9kUnRiNzAzX3VsZEpUU29lTFRoWjh3ejZXUjlUUnpsa3gzTktxazZuamxMYlczak1yQ0pQY3dtTVpMMGgtRUsxT2RlNktzdmFzc2plVjRaYlZSNEV6Mk9lZHFobElyWG1ibUpNYTJ0NkE0T1h2TjgwNFNkTXYwQURQcmlWNGF2YldV?oc=5",
-      "source": "The Financial Express",
-      "published": "2026-12-31T07:10:49Z",
+      "title": "The 21 stories that made us rethink the world in 2026 - Positive News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmxhU3VDMk43RXF1cU1TYjZYX0ZhZy1YdDlJdkVKQzZ6blhmQkU3NGphT3NsUklzU3pwcHdNTV9pQjlSWUcxbkI0eUFwYWViYjZUNmxyMm5wVmt1Ykp6QlU0YVRzcGduX251TEhNZmljczZGV2RXVmtWR2xFbm44eWhzMms0b3gtcXp1LXV6WkdjQQ?oc=5",
+      "source": "Positive News",
+      "published": "2026-12-31T07:05:46Z",
       "category": "world",
-      "language": "en"
-    },
-    {
-      "title": "Revvity Signals 2026 Year in Review: AI with Purpose, Innovation in Action for India’s R&D Future - TechBullion",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHBDaUNRYU1xRkhkb2h5cmQzQkZIQzFxbFZZY1o0SGpKYTBLV18zNWN6RjFmVGJueGF4RUtmN2hickJrY0kweHpWVmRzWUhKWUhVV253bGhaSEdEVlE3ZlFFVy1EaFVsQ3lZZXdMS1JZcEVTX1pFbUZ0ajcyTzNPcFh3a3IyWkJIcTR6SkU3TkVuSzMwVE9OeDJHNmNVVW1jTjMyUHdlRVhVVGZDWWlhazdtWEhwUFpTeEE?oc=5",
-      "source": "TechBullion",
-      "published": "2026-12-31T07:03:43Z",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "Ceigall bags Gadarwara-Mandsaur transmission project in Madhya Pradesh - Powerline Magazine",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObDcxMktPNEtsRkVRMVhUYWlKMVN5S0c3QkFLSkJyOW8ydk4tRlVMcnphWW9QaUxLYUY0Q0o3bVQ5ZjY3RndtQzRkN09qcnhZNGRQQ3dTazktNHhmOW0tS0hiZDhtTjNiVDg2cS13akdBcE4tUGhmSHFNczlFNTBZbDI3bUVjQ0hObVB4TmNDVWRkT0RGaXozUm1uWTdubU9ISkdrbU5vMTRCS05xR2c?oc=5",
-      "source": "Powerline Magazine",
-      "published": "2026-12-31T07:01:24Z",
-      "category": "mp",
-      "language": "en"
-    },
-    {
-      "title": "MP Targets ₹1 Lakh Crore Exports by 2027-28, CM Mohan Yadav Pushes Trade Deal Opportunities - Indian Masterminds",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGZGajVqb3BUenJUelc1aUcyRVUwR3FWX3VyTkdNLU1nejBzU0tiYmhuVWt0VG95MEFBdGxnNVVVcTRTNjlLeXc1dFo4aUd3d1NfdDB5TXRHWHlmTnhPSHFqMGQyZktJbHk3SEtyeUNnYUo4X2hFQ196WlBEeVAxQW1lcW01R2Zabk01ZTNmeW9Jbk5DVDN2YlBiZ00zeDVZb2c?oc=5",
-      "source": "Indian Masterminds",
-      "published": "2026-12-31T07:01:10Z",
-      "category": "mp",
       "language": "en"
     },
     {
@@ -171,12 +739,28 @@
       "language": "hi"
     },
     {
-      "title": "From Ishan-Abhishek to Axar-Arshdeep, Team India dominates T20I XI of 2026 - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaTlDZFpzbFZBWGhpWXlBSmlON3BWcXd5NWJaMVRMT28zRVdRdlZ3MUpIc0p1S1UtWXBJN29iQ1NNYlVXVDNGTDV0Sl9IVnhSYkgtLXNTazJFTnozUlVkUlgzQS1RV3ZTMnhlXzhnVFI5SjM5T3BTMWRTWVB2WUhyYmJBSWFGbFBubGk3VG5YV0lMYVlVakR6SnRaZ1VOZXFnVGZUY05wazBPalB1N3pkYUtyZFRsa0t3WHh5d0YtVjZELU41NXJ4Z3JvOA?oc=5",
-      "source": "ANI News",
-      "published": "2026-12-31T06:58:00Z",
-      "category": "sports",
-      "language": "en"
+      "title": "मेरठ विश्वविद्यालय में राजनीति विज्ञान पर व्याख्यान हुआ: वक्ता ने विषय के इतिहास, भारतीय राजनीतिक दर्शन और ... - Dainik Bhaskar",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNXNkZEVOdWV5R1hUdnZDcjdLYlJGZGd0OWtqNkVoZ0xjd1o0RF83d0prWTA3d0R2QWRpMER2Zm42N1JTTFF2VzM4M2NIc1J1MG01aXQ5Wm5VTlVJZ2htUXVCWHZPWjZ0am4ySnRNYmw2TGdxNXNwNnJ4alpaVFJXSnlkUGRvY19XZGxUbW9BcW9ZQUt5Y1lVR3hJWk1tTnF5UHN1UmlyRGFtNC14OFhFN0w2RHpJUk9XaUZSZm8tbEV3ekppS0UtT3pmTkpzWEVPWm44Nm9aSkR6SEpaWmIzeEg1QzNSdndmQnM2UdIB8gFBVV95cUxObWhJWjdsZzVHQXdTRjZCU3NUaDF3WTZYbmE2TTVZdldvVk9NSFVlcDdVc3JaeFpLV00xTjlELW01U25JVWJ0Vld0bmFfZjB3NDdXMEk1NUpEMmtQNVJnVE0yMnJkXzJDUkg0aXE5clNVUFdTME9sR3JLZXZoU3pJUEprYVF3THE1NUlQSndWTG9fNmUxMld0MjlXa3p2VExZOXExRTk0aVpNTkU5R0FkQW94VWdpdk5EM09Sakx4QUt0OEpYcnJBbzB5V3dRaWdCdHdvV09SZ011VkJGOUZsTlN4Z2wyZFVsRDVwVFhwT2xwQQ?oc=5",
+      "source": "Dainik Bhaskar",
+      "published": "2026-12-31T06:54:21Z",
+      "category": "technology",
+      "language": "hi"
+    },
+    {
+      "title": "2047 के भारत की विकास रणनीति पर मंथन, नैतिक नेतृत्व और मानवीय चेतना पर जोर - Cityairnews",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcXZUX1U2NjRpRWFEdk5tX2h4TEFjMjV0NUgwODdiV3p4VzlkbDUzdkFmdmFvOFZKd0FrMXVTM2tXZTNOWE5ybHlIcnJaM3hnVy04SzlrNVhUY1BtZ3k5OEFHZFBwT2tpMlhjc05aMmdsOElJekVHRHZRQUF6eDJhX3R5anpwS1VRTU8zdU9mSDI0dFlGdURFTXVqOGp3cFotQ1FzS25jMzE4el84VmFCMllGTHBvbmswMEdBczkzZEF6cjRvOWxiNDRTelRMNExuYzRCaXRRX2tyTWxmeU1pODBTLW44dw?oc=5",
+      "source": "Cityairnews",
+      "published": "2026-12-31T06:53:00Z",
+      "category": "technology",
+      "language": "hi"
+    },
+    {
+      "title": "देश-प्रदेश की बड़ी खबरें: सीएम योगी का दौरा, सीट शेयरिंग पर रार और मौसम का मिजाज - AajTak",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORVFqZU5HLS1nR2oybFViVl9ER192SjBReFJ1X1lseDZTV3Bkc3J1NWQwdlBHRVJXR1R5bWlDY3VKN0NBcklGejVPRWFuTkVXY3I4Z3k4Nmo0MUNWY3Y2SlZxcE1vNmpQU3FoNFA1NE43WThuZFE4cW9PRjlPSDZjdndiemRrakdfM05VZk8zZ29qSXB1dmZubkFPajZ5SDR6UDhGNFVxTk1DNzJuckJFSXV3WXBPNFlwRFZicF9CUWFfblJSM19fV0Uxd1h5clctWFkzYS0yb9IB3AFBVV95cUxNVWI3TU9DN09WamNmakF0eXFRVWpfMkR3aFpadUw1blBZUDF1VDViQVlLN2taTEdpb1BLSnVHMzR0RXk2QXVVdG9LY05TS1FHVVBfZEJLQU5zU0Y2REh1Ulh2NmEtYUxsUVJwXzE1QVhfMHY1VUwxTUFaMFNsRHV0cWtja3B1OUpTUU5PaXJLUTJFZmFJNkdiVmtRWUd4aFo3cWZ1UUoxR2lXNGdQOGFKcVVGckM1RWhqa2VUVktvc2hRRFdaOVo1Sk5ZcnBJeXNiWmlBZnNreDdfRTVY?oc=5",
+      "source": "AajTak",
+      "published": "2026-12-31T06:45:12Z",
+      "category": "world",
+      "language": "hi"
     },
     {
       "title": "Latest News, India News, Breaking News, Business, Bollywood, Cricket, Videos & Photos - NDTV",
@@ -187,27 +771,11 @@
       "language": "en"
     },
     {
-      "title": "भोपाल में हाईकोर्ट की बेंच की मांग फिर गूंजी; 41 साल बाद राज्यसभा में उठा मुद्दा - Nai Dunia",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHFNSFF5OWNfUkotUHpvRnRzeWdQMVpxX1Jjc2o3czBYRzczSy1XTFN5YkRyTlZ0R0RTeHZIbm03ZjFfQXE3RUw1dWRNMmUtaEllaXk0bnBXM3NDMmxfVVR5T0NLQXExZFY0UEc5bWNYYVRhbDlPOHNGZERFeC1Pc3hHd1RIVldZTUgzeGc1X0xKRFBzQndlakEtRFAwLUpTNWVKWC1DME1kTWxBYmhuYTl5aVh0SFpkU0FidzI2Zjc1TmdRUS1pYnhOa3pkcWJBNVE?oc=5",
-      "source": "Nai Dunia",
-      "published": "2026-12-31T06:40:58Z",
-      "category": "mp",
-      "language": "hi"
-    },
-    {
       "title": "AI to reshape India's tech, GCC landscape in 2027 as focus shifts from experimentation to business outcomes: Industry leaders - ANI News",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQjNmQVZVVmhFQWlxWlVYdWoyOC11Z2NQTlpLQ1RMNEx2VWIwbGxSZ3V0YVJWcDEwVmZaWTZUajJmS3VjSnJOdFRsTU5oY1RFM1NzdE8tYUx1UnRQZkQtbVN6cEZFWm9QdmlKdGNkVllDaktPWkxUV3VGLUhvQl9qMXRZLS1IZHM0dVg2d3lKTEhNbHhTVUZESW9lRkZwUnZSckpOLWdmbTBYXzJRbm9QSm15ejZxUzY5MXJkQkE2aENsTU5TcGd1eWk2WF90Ql9ZRnlkVmQ2TEJodGhpdUZvNHE3TDh4WjU2NldtSFBGcVFBdFZ6d3h6SnJlaU9XNFB4WDZpQg?oc=5",
       "source": "ANI News",
       "published": "2026-12-31T06:39:00Z",
       "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "Viral girl says, 'I'd rather die than return to MP': Releases video, says 'Bury me in Kerala or throw me in... - Bhaskar English",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUNfSk1HWVVQUjFyMUVTcnRacnJBLXlpQjlwWTJQdjZBQXc1WVk2T0tKNF9uUTZFRkhuSVFWZ19uSXhubVE4bXlWQXItX3U5Rm1feE9DdHhndngwU3FzMjMwenFKRW9xVmRyejF2VHNka2NLVEF1X01iT3hxWEVCTWsxeERnOHlZX0Eta193MXQtTFBlVm9oSEx5YkhLSU93XzQzNGhESmoyOER0TXB1SzJjT2VSY01kdU9VRWVR0gHDAUFVX3lxTE1TQm15eHVtbFQyRTZFMGNBUHhNb3lkM3pacVBpbHY4RXQtSm01STNEY0NONUEwTG51ejI3cEZqdXRqMXhmUVZtcmpBWnE4SHZ5QlFvbzZzSlJaMkt6X2N1eTlmck1KLUZ0OE1MY3I3UXRqb3NuSkxWdlYtUzRUU2s3alMyek9uelEyLTdxalNsRkZ1bndtejRNVVdyZnpaNnNWTDhDaW1VY2VlUS1lUU1zS2JQSy1NUDlfbjk3VkhrcTN1WQ?oc=5",
-      "source": "Bhaskar English",
-      "published": "2026-12-31T06:35:44Z",
-      "category": "mp",
       "language": "en"
     },
     {
@@ -219,44 +787,36 @@
       "language": "hi"
     },
     {
-      "title": "India records fewer tigers deaths in 2026 than last year, most in Madhya Pradesh - Telegraph India",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdnJjbXZqczFxazdUV2FCU284bXFyeVo2YklzX3NtVy1JMW1wcmVRdkFUV0NTODh3WXZtYkNYdjdaZlpqWi03a0M1N2FzcWJBbDlvQXZrN1YxUHBQM01xMlhmWWRTNGlxUHA0U0pYRjhoU19TOUJpaHpLVEluMkZad3pxSFh5eE8ybXNVbjZsUU5BXzJkRmRGcjJEQnNrYVlLRVNFQlZrc3RRZHh6UXhxUFJkRkZROTBqVTV2VUJYQzhDNlZ0VTFz0gHMAUFVX3lxTE5oQzZYdUdaYjRHR1dZclRZSWpkWExZQ2J3c1BVazI2YVd6ZGEwVXBRU0hqNWxpUHhMSFV2UzJtS3NaOGhPMmdLZm5mcXVIbHp1QUVUNUZqWmFZWjJ4TlFwV0VQTThJcEppd2dvNXhLeEFpZW14UlAxX1puMTBZS3M2TTF5YnZ3dTFiN21PYTBuQmh6Zmx6bTRqZk9LcVVFUzlnZkJKcjZBZHRaNVBfbVRpQzRyVVNBbWE0eDRQOUllXzFMc21UMng1MEJ4Qw?oc=5",
-      "source": "Telegraph India",
-      "published": "2026-12-31T06:27:58Z",
-      "category": "mp",
-      "language": "en"
-    },
-    {
-      "title": "Madhya Pradesh records highest tiger deaths in 2026, followed by Maharashtra and Tamil Nadu - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjlsdk0zQ3FFN2pzdkZOVUI3Sk5FMnV2MFl3SXNVcGcwOGNkQjc3OHBkczUwZTJPbEFPV2FpT2NuWDZpNTQtQ01JMEVQa0IwVkZNc1gyVE1wcGdvd3F4OVc5bEpVZk1Ja1g2V2ZGejlxRWdDbmNZQjNwVW4wVURoT2J6NTl2OFJwMVhPeUt5TndPNWZmSm1udzJjdlVwTTlqcVh1d09WYy02SXIwWkR3ejBZZ0pBa3ZKUk42TTMtYkc0NHBNOTBid3RFRWxydmQ2dWlhTlphUkXSAeYBQVVfeXFMTmNxLVB3c01yVlFpNHcyYUNxdURreGI3VUZTRjNZVU5SYU11R3dIZ0RodDhpQnNuMjFmY3pxWkxtN0FFZGliazA3bVhhaXpOeEtnUU04ektWVE9GVFVmWVRFRU1mNEpYNlJmT1JPUmxiSGp4Ui16bWZJMVdmM0VVakxicjdmNVdpZWVnUlNrYXFGX24xVC1lalMwWWlNZVU4VFRUQnRmMHlnenJsalBZQTRhSWptWldLZG1WWlZwa3doY25LOE9sUy1Bd213dFh6eTdSUkhCSVNVM0ppR2JCV0IyRzBxWnc?oc=5",
-      "source": "The New Indian Express",
-      "published": "2026-12-31T06:19:23Z",
-      "category": "mp",
-      "language": "en"
-    },
-    {
-      "title": "Rishabh Pant, KL Rahul Snubbed, Not A Single Indian Included In Cricket Greats' World Test XI Of 2026 - NDTV Sports",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQclY2OVEzVmJ5XzRWUFhmZGhfbW94cnZpcG95clBOdzdrSklCU0UybEFCU3Y1WHlzOUNUcDdFam8zZ3owTl9pZjNUN1VBSDlOY3pUSmExb2tZUnRxSFdkcmZWTm1XaW5fY2pXWGt6WURZblhmZkdWT2NlUGhaOWxNV1NIdVF6TGVhal8yVWVfZVNYaUpPNHhqdlZISFYyQkVoSFk5ZVA0aHRoNWRMU1NjcGtrMk1UVUVaU0lJMndsS3M4bG9xWER5TXdzQVN4dkZBT0Z6UF9n?oc=5",
-      "source": "NDTV Sports",
-      "published": "2026-12-31T06:14:08Z",
+      "title": "टीम इंडिया का जनवरी 2027 का पूरा शेड्यूल, नोट कर लें सभी मैचों की तारीख - ABP News",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNnZsclZMSTJrZnI2Zi0zNFdoQjNFWDBVd0hILVhUeU80OEhBekctYTVkd0xkWHNZYTB0OUtBWVRkTzRuRmpGXzRTOF9VQjBIbmpUUDlUT0NRVFBuU19PaHo0TG9Tb2d1d2owSkZ0RGg5VHZjTktCVnlxci1LR2oycjVzOGR5ZkhkSDBoUlQ3bWVEcnMzdzFyT1lXTWVvWHNZSEllem9ld1lGMmxCZjlhS1R6bUN2R2RYb3BrWmw1R0R0dXpEZU5zNzNTZGJ4djZJQWFWanFn0gHbAUFVX3lxTE1UOVpidndmNWtSRTl3b2NjS0wzTTNRYzJMek1ld0ttS2FwMm9UYmp3X3IzcVYxajE3Wm1ZLXU5MzJPTWJ6cGhqYTFIeGVobm03clBUMm41TVdvRUhwYkxRZU1WRE00aElvX0o4alp5dGlpWHp0M1doX0dBS0dqVFNBWjgwUmU1dlk4WjdMNVdrU2c3OGltYlpxcU5MVlBTbHNGSndBR1hleGR3cTZBYVI4NU9iM0xNTnZ0RmNJZDcxQWNScEN5eEU3TDVfZzBYY2p0SDJKNmxYRWdKMA?oc=5",
+      "source": "ABP News",
+      "published": "2026-12-31T06:20:59Z",
       "category": "sports",
+      "language": "hi"
+    },
+    {
+      "title": "जब भारत में होगी 31 दिसंबर की शाम, कई जगहों पर हो चुका होगा नए साल का आगाज - Dainik Hawk",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMmJoTmF1YzVWbUcxdE5PYmN2VmhPYWJFNXd6dE1Val9QOHE4cXJVTERhamtDa3pxNGRPY3V2U1BuVHNDd2NITkdxWDhhbmpZRk56VERZMTVERFZuc3NIVk9oQ2M0YlBDMUIyR1NUMmFzU1FSTUtBS1hVTzB5VEpjeUs2MElIUUxIeUZPOERsSnRHb3N1ZV9hT2Zjak4wdw?oc=5",
+      "source": "Dainik Hawk",
+      "published": "2026-12-31T06:17:46Z",
+      "category": "india",
+      "language": "hi"
+    },
+    {
+      "title": "₹85.40 in NBFC loans against every ₹100 of gold: Why falling prices are worrying the RBI - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTUI4Qlk1akJ1UU1lSlR6U3dlUVQ2eldSMHdGNmFIZEc1bFVFZ0ZnWWR1bFpSekE4UHh4Uk9XYVhQZy1GUGNIUXBYdHJFZWx0YjhSb1h3ZnlOOFlpQl9IVHoxak40Y1NRR2czUjZJaWR3TUZYcDREbUdSTm1Fb3JMaVBscV9XbUpKelA2NGN4Sml3OFF6b0xtemZCSFBrZ1p3Z2ZLRnc4RHJ5UEloT2pyOExlVzYwN0VaLTVHVVYyMmFuc216dWdfVXBXSlFCWDhxVU5TeU9YMDJ5azhaeTY5RGs1WUxmRDl1aUlZ0gHwAUFVX3lxTE43TER6TXZPOVNabnk2U1F4eFBKT0xkeGhqaUgyTHo5aTFBY21fYVBjV3pkVXZNd182TGJtMEVMOTVkUlRzcExORnV3Um9nRFBLY2RLME5ZSzV3RGZHY1FOUWh3UlI0dmFSZWNfSWdDNnptRGxfLWJYU3c4ODdUNFBxSEppLWVaWjdERTZIWmE3YjRLN093d3NSSXcxLXZjTkR6MkxKT1V2V3V0QTRHR1A3V3B0RXczTlR3Z0hXSHhrRDlIVkFveURsdzlUbDlMS3kzSG9CN0JjM05YcDczeDRlZzRXUWd1Y1hlR1JLbjhxTg?oc=5",
+      "source": "Business Today",
+      "published": "2026-12-31T06:03:25Z",
+      "category": "business",
       "language": "en"
     },
     {
-      "title": "MP appoints Bhawna as State Co-op Election Authority - Indian Cooperative",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1Z6dmMydF90cG50RVdfbENCTlltZmpzakFmNVd0cUZLMEtQeTZ1bFpVSGtRVzRkVHVhaW51VktmdjFSWk9lVlNMYmZ5NmdYYXZIQjZXYm5zNFdqXy1Yb3hoVnRPV3E4OVk1SlBPWWJVeUxydDNNYzVmdGs2MS1OVGhCc1Z6bVlwYUhYNmlLN3RGbE9KcE5Tclg3VWU0My15cWluWGRWYzB3NnM?oc=5",
-      "source": "Indian Cooperative",
-      "published": "2026-12-31T06:12:35Z",
-      "category": "mp",
-      "language": "en"
-    },
-    {
-      "title": "US arrests Indian national convicted of child cruelty, sexual battery - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZXpaV08wWi10VDhzX0RZbmVHTWZDSzZOdjR2T2w4M25TeGpqbFRhN2VNczM5dkZLeWtTY2hsZWdERmxLN3I1MzQwNlFiZlFVTVhLX2htNi1jSHAzT0FBaTN6YThvejdvR19FVjVpdXVpazI5ZDU3OEJwVDl4Tm9Hb1hMUTJLdm9FajkzaWhrMWd3TmpNdVAzZDRVSXd0RUZBeGtKWExsc1p5cllfNmVUVzR6SU1lTFU4a3Fvc2lNb3U4a1R60gHLAUFVX3lxTE1jQmc2WE51YkltZ3I4c1NFQWNfa2pFVFNiQVA1MUM1ZVhFUGJ2eExlUmpJaW5JNGgwUjdRNjhSVGQ5R21GVjdpZDY5T3lfLXhERVFjRTg0b29UM1BDdTZjSkdldm9ZMXBnZVlUOHJtNk9vWXZ4b3BUSy1Yc3JqRHlsd08xT0E1LVJ1bUtPbFJidUQydU43djI5V2xiVUE5X2pLN2dQQncwN1JRWV9rREJuaUZWWG5TMWRnU0VJYnZMS0d4enJvVDVJOUhj?oc=5",
-      "source": "The Indian Express",
-      "published": "2026-12-31T06:05:28Z",
-      "category": "world",
-      "language": "en"
+      "title": "Outlook 2027: मीडिया में नौकरियों का भविष्य, किन स्किल्स की बढ़ेगी डिमांड? - Samachar4media",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNkhkdWhxTXJrdFdaNEdkRnlMQ1RDZ1JkY0oxZGVPUVgyeXVDbWFGd2pERmxZajQxUUF2c2F4Y1Y3VHM1eVBRNVd6dHpHcl9MM2NHOUR5YS0taThTc1VjMVh0QWZHakxVNzNqMU1GZTV4dGJhcVNnRXBfVG5zLVV6YWtSTmQ2ZlhmS2dvYnRTelFFeHRjTS1CT2ZMYjNpRi1TTVV3eEhHdmp6b2lkTVhwOFRXWkZkZUN1YlRZZDFQT3dEb0UzZ1V2N1R5ajdFeWF3MWkw?oc=5",
+      "source": "Samachar4media",
+      "published": "2026-12-31T06:00:26Z",
+      "category": "jobs",
+      "language": "hi"
     },
     {
       "title": "Ayurveda gurukuls’ debut sees 15 applicants per seat - The Times of India",
@@ -267,116 +827,12 @@
       "language": "en"
     },
     {
-      "title": "Who Scored The Most Runs In International Cricket In 2026? Not Ishan Kishan! - Outlook India",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdGpiVmNYQjJZc0M5QktfSDlRd1hiM21tWjFuU0d3RHYwYmJxZjFGZGZ4RDFNWUJDMHRzd0s1LTdJOHFDeEJHZ0pjTkp6Mi1SOEVRM0c2b3dTZDBxMnYyS0dSdHktTXg3bGNjMUdMMkhYOHQxWkRMRmc2QzdiRHlpMzFYVXNJQVc1VU43MG9NQWlOWE9KUkFZNNIBpgFBVV95cUxPaVpYQUMzMG1DN3o3WDBnenIwMmQ1MlB3RENNUklsSWlPdUhMMk1xaWFvb1I2YzlEM2ZOVzljcTR0LUotUW1OMWVTX1V6VnNOMUk2ZVBNRnBSY0FMNmdVaDJtR1JxZUR6YzlaaWh3NnNSRzE3eXdpYlhpU0tYZGFfbUdsMHVucnVaaWQ1dUlsenBENDFzZFY2dEtPTzlRQU9tM0VNRThn?oc=5",
-      "source": "Outlook India",
-      "published": "2026-12-31T05:57:21Z",
-      "category": "sports",
-      "language": "en"
-    },
-    {
-      "title": "Madhya Pradesh Power Utility Invites Bids for Battery Energy Storage Projects - Mercomindia.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEQ5MXk1bEJBN1pSOUNHeWYxU0x1cDFhWGMweE5pam1zbm5reHZ3RzNRMDVVR2tGNmdZb1g5MUkzTUtRM0MyeTcxcm9lNG4tdkVuUTktZ3Y3Wmw3eGdXMDQ1MFN0cTd6cTAtcmFVMHppOTlYOWlJMTAyOFZmTThmYS1na1R1Rk9JRnY2U2FUaENoMXhUR0MxMWhuaGJ5aEVJaFlSTWQwTFE?oc=5",
-      "source": "Mercomindia.com",
-      "published": "2026-12-31T05:45:47Z",
-      "category": "mp",
-      "language": "en"
-    },
-    {
-      "title": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, TN follow - ThePrint",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdTVtZ2NYZlZHWHBtRmZSVUVRbnRLbEhUNnQ0WVM2YkFWWUVSNGRLTmdOWlBycU90N3JHMXFDcjZOS3Z0eEloX1IwQVVyU19JczNFR2tYTWU2dU85cnNLQkNMUkIxN0ZHWUNzaUxMTW5iODNSeWpRUFU2cjViY1NQcVoydmV5dGZqWlltY3cyUlQySFpDdDUwUDFucWZGdV9iVktid1lacnI0aTlIZ3dER2kyYmQ2LU9iTHlRMjJMS1FBZ9IBxwFBVV95cUxNUjI1a0d5Rl96XzVORkZxX2EtbEZ4MWZxcWZzLVFKODdrYXBlTThRYzdlMTZ4Q1pmNWp4eE5tb3V6bXhrM0xBamtxWG9NZ3NSeTZYSG5MUGNucHVqNTN6MDNyQUZROUl3TnptaU1BVDRRand0N3RNNURCU1BaTlc1MEl0SWprTEs1ZTdabHB1WjB6VWhHQjNaN0JsRllJRWN5Wi1MSmZPTHNjTmZaR3hjWlJ0MHF2V2hnbXFwTDRrMWN2Z0VvNjM0?oc=5",
-      "source": "ThePrint",
-      "published": "2026-12-31T05:45:33Z",
-      "category": "mp",
-      "language": "en"
-    },
-    {
-      "title": "Artificial Intelligence (AI) News Updates: Latest News About Google AI, OpenAI, ChatGPT, Gemini, Lamda and More - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCVzVPUFVzMnp5cDBIWkNJWGpIZXFKRTFrMjg1RHlEdnVoZjlkUWYxSk1VZ1d4SG8zUHJSckVsb1RqZjE1RG9NWlpfZHpiSlRxX0RhaXZmMVVQTWRael9zam9paXd2bVU?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-31T05:44:32Z",
-      "category": "india",
-      "language": "en"
-    },
-    {
-      "title": "India news: Dense fog, severe cold front disrupt Northern India's New Year plans - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXBhSnZEOG4xYUtwM3ZMVmxkUUltTlV0Wi1VMV9DWmpvWl9sc0JvWXRZdV9HaHM5LXhTVERHYnEwVGxxYmhBYUlFd05aeHoxMW1FWVNsdlE5OEJsZURvMVYzYkwtbVJpZGQzUl8xXzZGcExxX0NrYy1yZWxYRDZxOVJIRmZkREJPdkVTUGxKeFhVMzF3YTNfV2dxQWtLSXo0VVdKaw?oc=5",
-      "source": "DW.com",
-      "published": "2026-12-31T05:42:23Z",
-      "category": "india",
-      "language": "en"
-    },
-    {
       "title": "25 साल बाद द्विपक्षीय सीरीज खेलने भारत पहुंची जिम्बाब्वे टीम, कोलकाता में 300वां वनडे मैच खेलेंगे रोहित शर्मा - Navbharat Live",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQelZqdFVkaWUyZUtoN3lqeG9KejZaTTZXLTNtZHEyNHIzbjc4aVEzN3pNYjJpY1JyMHJzclRseVoxTHdkUUREbWxaUUFUQ2hRREtQa21hVWtCVGIzMGszYlp5SllBS2VrX3VjQ3kxVkJDWDh5N29GTEp4a0xOV1E2cDFWWW8tMFRmUzhmQWJScjlVcXZ3aEs4d2EwVG9BZDh4MVgybHBwQWI5WTh5WVd3cVQ0emp2MmZnTnYxQ1JTckdtT3Vl0gHSAUFVX3lxTE0xa3dYdmEwVjVYelVRN0NYSGotc3ZhenhqZVpTNkYtcUZERWxpRVN4ZHN1ci1DM2owU1lJdmhMaGVfLXFBREJobEdST09pYjE4QkJsWVFCSDFjc2tEbkpDY2o1VTBUcExISi1jNlVIcWxKeENvS1paQ1NjMENFNmRyMHdCU0tYcmx2R3EwM1B5dTg2Ync2ekNCTl9PVXFWMHV6NzdsXzdZQlBNVGFPdEI0SVpoOXFNTU1YLWlyS2YwZFg4S1JBODFaeFlpTmZQakFVQQ?oc=5",
       "source": "Navbharat Live",
       "published": "2026-12-31T05:38:10Z",
       "category": "sports",
       "language": "hi"
-    },
-    {
-      "title": "Madhya Pradesh Expands Medical Education Network to 34 Colleges, Medical Seats Rise to 9,379 - Indian Masterminds",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWTB4dGN4eGxxdjAyVHZ5ZnpDRFhmdDFEQXNOOU0wX0xKbzUzQm10YkVEbUZIZTgtRHYway1oVHdKT0FRRXdJN0RrMFN4TUVWbjlId28zYmJldVJTZDF2VmlQMGZqd0pyMk03YjR3amZ5WWJCZFlJWDVrLTVhc19Qck1OdzdIRnVuS0RpcFQ5Y3JENjYzVzAwMVduLUljNmRDM2tBYjhIRVdhQkZlSHJERjVZUGJROEkt?oc=5",
-      "source": "Indian Masterminds",
-      "published": "2026-12-31T05:37:26Z",
-      "category": "mp",
-      "language": "en"
-    },
-    {
-      "title": "Operation Sindoor, Naxalism-free India, Dharma: Inside NCERT’s new Class 10th book - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeFFsUTNWb2RiaXItSnBCcWZSN0FaMjBXZ3NEMGRwNDlrbzlIR1BmY21QVk8zNEJJOEZPcHpUSTFJQV9VcEV0Z1FBMV9nT0YxdzZlUVRVb1pDUjVua2hEYUltWDBUTWFNRVE3V29ZRGpKQW1YeGlwRHNFQmFvQ2t4R1NzU3k4NENxaHlzUEswYlRqM21IRlNiSnJ1QlrSAaMBQVVfeXFMTjA5SEF5c0ZuN1g2djBiMnlKa1o5S0ZtMFo0SW9uWGN4MVJMbzJlSW1ldVhEWTJ6bGRkSnctUWhFNFVCTXE4dnptRDNTazFsUzBYd2liY2tzYUJTNnU3QzJFdC1aTzc0Z0daVW5ZRFlWbjVqbUM3dzlNcXJzNzZleWxXNTMxeVZVZEk1aG45NFk4NVR5bGFpUW91alZlVUg4Z0dWWQ?oc=5",
-      "source": "The Indian Express",
-      "published": "2026-12-31T05:34:00Z",
-      "category": "india",
-      "language": "en"
-    },
-    {
-      "title": "Madhya Pradesh sets 2029 deadline to become drug-free State - The Hitavada",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQXJMUGV4U1FsaEpzWkJtQmVSUEtQQWE4clQ1eU5rYV8zcEdEWHdrNV90eS0zVGJKLW9xY0wwM2RTbWRCMW1EZHF1N2tOVlJZOTY0X3IzZHVRN0JMenh5ZXdnZUJMMFhwM2lCMEM3Tm1INzVjczFPWDBERHExaFlsblotU0dzTWN1WHR1eE1Pa0J6R0x4aDhwR2Z0TFNkLTJDcU1BVUZPWml3REZWZ0E?oc=5",
-      "source": "The Hitavada",
-      "published": "2026-12-31T05:32:26Z",
-      "category": "mp",
-      "language": "en"
-    },
-    {
-      "title": "India has world’s largest AI talent pool, ahead of US and China - Mathrubhumi English",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZFB5QW9BV3FkT09yWFJlcTFXcUlibDhTR29Kd2lXMW11bk9xNUVqRlVYVUw5akZrR3ZWXzQ3R1g4V3N2OVlKM0diZC1FLUhkOEpPY1JoUnJja3k1WjM3M2RZVlVGRC16OVBUajYxV0JYMHRUY0VSZ0VKUmVsMlcwdWhHQXlrOVhLMWhsSERDclB0ZU5jeEpSZ0dib0R6b1dBbGIzUXZ1M2JvRllBeXA40gG0AUFVX3lxTE1yZVhhcWFyTVBCYjQzNDJkQmFnZFZpSGg4Q1UxV1dFMmwxdUxBblk3Nkhlb18yZGgwNHhJSDFRanJlMkVRbVlvdXNmQnB3QnFoT3lKbTEtUFd3NExPUlJJenVCOFlXM01pRk1vOXBGUmJXRTZBLWRfbWpGbm54MDFZcFU2VXdXVkpRcVF3c0tvUllZYV9HUlMtMGJiemY1eHBMalVQc2ptNFdnaHFwX2twb2laLQ?oc=5",
-      "source": "Mathrubhumi English",
-      "published": "2026-12-31T05:29:48Z",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "Potato Acreage in India Could Decline by 7–10 Percent in West Bengal and 10–12 Percent in Madhya Pradesh - PotatoPro",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMW5LdHEyV2lBNTV6dGlnNmxNajNVSE5mRExqY3lQZ2Z4MlJQMGVPZThHZlRMd01rYWVadVA3aEtMdm14eUhrWE1tajk5UVB5ME93R2Z1WG1IMkNFYXVJeFhVNTZzenhMQnE2WjZ6eWhQek9oSnphcUtXbDl2UUJ2bDFMal9KT2tFV255UnFVOEdvSE1iV0RMWFY0aEY1LTlZaGlKV1gtSlhfamZGOXM1dlJyc2swTXJlcm9DbUdaZVk0M0xZcjBZakx6cXpmX2ZtaUE?oc=5",
-      "source": "PotatoPro",
-      "published": "2026-12-31T05:29:38Z",
-      "category": "mp",
-      "language": "en"
-    },
-    {
-      "title": "Smriti Mandhana shuts down teammate, refuses to buy excuses for poor fielding - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM3VyUTVPZHdwRXVMeXdOcnpjdlM0Vk5MSmhlTkhvRmJSMnlqVVF5SGhFYWw5ZTRrVzJnTlUxSzRiTHlrbDgwRHhRUC0zMXdoNkxSNWFHSF93Z3VqZjRwNmkxZ3BycVhoUmdiOTBVRXZGNVNJU01FSWxMa3dpTEtvZVp1TG1UVDNXeFloaHByZEY4bndKYkREVzl1UldFU0hMTlRmWGlaSkE1c2IyU1FNMXg2Z21PVWRjU1lHT2NUc0VFLWE5emlaNzBfNmFaYXZLcHZEM3ZxblM5Z9IB3wFBVV95cUxOMGw1bkJocGgyVDZGREhDR1JJMy1kay1wQTZnN0NRdjVrSHBXQ0kzcGdxQXBtV055X1dkMU5OUl9aWDg2cTM4ZGVYbUxtUEFILUFGZk04Q2MxNExqdGJhcWtUcHVPN1NiNndLZElXVnJud2JWd0FGd1BEWE5tTVpRRktKMVU2MmhVOGtvcWo1U21qeEFMb3lJWXUwZVdlQXdGLW5scGRzdXBuTkZfcTBENXNRelF5Q2ZNc2tISGVmbDdYQ1V2eE54dTVoeHR4UElxY29xcjlNQmpOTm5wb213?oc=5",
-      "source": "India Today",
-      "published": "2026-12-31T05:20:52Z",
-      "category": "sports",
-      "language": "en"
-    },
-    {
-      "title": "\"Last Rites Of Democracy\": Congress Slams Centre Over Delimitation Commission - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1Y3aTZYRnNSRHRlT0IyUEdzS1pwNmJEYnNEM2N1MTBOUUhaOG5NeXJUb1hJUTRaLW5Lbm9ieFNISmlpLVpkWFFZS0thTmNQNWZKOE4wSWR0Z3JqSHB1SVU1NS1VSHJGV0dsSmFKeEU4c1V4SFFwR3NTT1RyaUh6b1BhcmdBQjYwRkNibElqUGl5NTZjYno5UUZWdy1yRF9TcUxOdUl2MS1GM2I1czVyaDh4a1M5S0J2Z1VCNXd0ME9FM2R0MjNPbNIB0AFBVV95cUxPOWNZZlZQRV9XQTY4ZEhTWXltNTNuNEQ1VkxfdFlKTjExSS1vVmdVZU01Y0hoNnhQTHd2b0dYN3Bpb0dmUGctbURvaks3R0dkLTJBc2hZZE9jajNELUx1aHIteERjV1BqLVE3V2NpdUpZUWM4V01mbnhrT0g4VEFodEFScG5lRXUwZkJzZlVvR2NsYUs5RXMzSWRIU3Q5SlpRTDVrY096NUZlbmN4TWhNWFM3ZWNXWWF1TUROUDE2OF9TY05TLUFtRW9EWTV0Wkxq?oc=5",
-      "source": "NDTV",
-      "published": "2026-12-31T05:17:53Z",
-      "category": "india",
-      "language": "en"
-    },
-    {
-      "title": "From Brics to trade deals: Key diplomatic developments for India in 2026 - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZjZ4WlA1eEt6a3kyamlldlZ5MS1TTENoWlZIOVNwbFRvMW9zWV9QV2NEalJxOURUZ2U1elRhM1pnS185NVNydlRqZG1wODkwbGI1Y1JCdVBhWGJSQWxrMVhyUnRQNHFYNi1PbFN4ODhCSUhLOTRSaE1HQmdQOWlodUdxMmY0MUNySFBLOE5WUkZnWm5BQ0t4X0N5T244S2dxNmx6MTNSY24zZVZKR2hFUUpUcnF5ZFhlcnFDYzF4dmhkbjVfYTZEejhUTFpfOWlldE1jd2Raa2RaLUJidkY2Nm84cXdUYks1TlVmbGYwMHlKSkp4bmxZ0gH8AUFVX3lxTE5JZzFYMEI3UWNVNF9pQUYyeTVQc0JtbW9lS2I1T3RxSl9BdjdMYVJTWTlXOXdXek10dWJpR3dkSnZMUWtWVEplQU5MRFJHZUVoQXNrUlhpYmtDYVMxNkVfdW9iQjhmTFI5S0hjWi1PUVhCUFJGbGFEVTl4ZE5ndXM0VVpHNWlhS3lRZEViQXRZaE1TX2ZUUDROV1BneEpKR3pLcWR3V2dwMzZqVks2ZUs1QzBrQTV2VUNKdGhNaXl2NnhSSWFaT0pWYWFCbko4ZnhzbFNZZ3gxRVZGeC1UbFZVSjl0bXBMTnpMYWlVbW5fNGdvLVNzZ1NKblJ6bg?oc=5",
-      "source": "Business Standard",
-      "published": "2026-12-31T05:17:31Z",
-      "category": "india",
-      "language": "en"
     },
     {
       "title": "नया साल, नए नियम: बैंक एसएमएस अलर्ट से लेकर टैक्स और व्हाट्सएप तक, जानिए जनवरी महीने से क्या-क्या बदल रहा - Amar Ujala",
@@ -403,27 +859,11 @@
       "language": "en"
     },
     {
-      "title": "Indian markets open higher on final trading day of 2026 despite weak global cues - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPcWJmSVNoNUQ3c1YycDZLeTZlQks2ZkdXUHRXOFhnamltUG4wc0UtR2d0eE1TQ1M0T3FxbkFVai12SkIwZkZrdlNFT21BY0tCdUQ4VnRYOHQ4VTBaZEQweHZfcU1ZVzV0NUg4MVVTS09ibTJDa0Y4b0J4WFhmZ3RETEp3NU1xWTZ2UVNjeVFVcjFqRHFaVlNnRUZSams2SE9SMFQ0aWtpN1R1al9mX2w5TlUtcm9KdVo5YkZnZTFRYWVCNUFOcUI1YjJEeXZJMW50dWxiYkFDUjBOMEdPZVdGR2d4QXo4LTR4bGl3bzc3R2pEZVhXZU5WeG0xWVduRlhGTzQzV0dNbDd3YnpKMTBha2ZVckJBdm1iOGFhRV83ONIB3gFBVV95cUxOaV9feWh5eVhhVTl1TDVsamhPc2xKNE9zdXA3VjQzVmJCUGhVcjFhNzEtNkIwM014SmZXV3dCaGNhcWU5STMySDY2ZkdpaDBfbkluLTBaYVNiOTVnaE1SXzFRVEpIT1lTUGNGZ29QdEExR21qZTIzSkR5OWt3UHZkT1J4RFc0R3p4RlhMMERjbndnWlY3N2ItZTRSV1F3eDhWdi1EMUpZT05JQjdiN3k0T0ZFc2J4NEV6dmduM1JHTXMxa3JaSjBta1F6THNZNFhYV1I0ZXMzQVFJczhFNnc?oc=5",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "published": "2026-12-31T04:53:35Z",
-      "category": "business",
-      "language": "en"
-    },
-    {
       "title": "साल के आखिरी दिन हरे निशान में खुले बाजार, सेंसेक्स 200 अंक उछला; मेटल शेयरों में तेजी - ETV Bharat",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFA2Z2Ztd2x4TXNTSWZTalRpcDFwSmp5OE5SSFNoM21aZ0FqU1ZuTUo4SGJDaHJPQ0dsWV9lZ2Y1Z2NCWTd2WDB0OV9ocGFyMm1MVHdFd1NHWXJVWkRTek1Ea3dIcnZGSFV3NkJSSHNfU2czaTZjdE45WGk0VEdDV21sVWs0R05PdW01UGJtX1JWV1RGTFB6M1ZxUElXeFZHWFZSaEE5a2NYeXY4a2MwYlczd09vRHAtTmY4SFNDRWdNdXJXTjJ5UdIBzgFBVV95cUxOZzNtMmc3bVVjSVlJR2VXZVZ1QVNYeVR1cy1xU3RVWndQR1puVHlTX2s3RElpTHY0RWxnOThmQWlaTVA2ODZPeGlOU283TERYYlhYd3QybExtWnNsUjBwZGZ5MkxYZlBhRGxkY2VMcHV4Uno2ZDltY2JFcUFBT0FBUThLemNyZWNLUHF4ZnBpelM5clRERlVfNGZKT2lqMUtYZXFhSzBqQXNDWDRBN0dNVS12aGFfUVZxSEt3cWxhaTM3M1VsZmJBZVZIb0JqZw?oc=5",
       "source": "ETV Bharat",
       "published": "2026-12-31T04:41:52Z",
       "category": "business",
-      "language": "hi"
-    },
-    {
-      "title": "वायरल गर्ल बोलीं- मरना मंजूर, MP नहीं लौटूंगी: VIDEO में कहा- केरल में दफना दो, या गटर में फेंक दो; फिल्म ड... - Dainik Bhaskar",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNkRqMlA2b1ZHZnNUcTNkU3FRRmJzU2FCdHlsOThqNGRLM0M0amJTTDJFMzU3MjBFZ1doZmJoMm43cFVPMVJRQ3dHX2lmTUx5UXFSdkloMU1iVXhuWk1QQWtvWFVTUVN0eTZ1YmtWRmY1YTA3RzJiX0gwbFl6QlVwMHA0dXd2TVVtbmlqUnFqQUVkQmlrUmdIZmVsc2dwTHFabnMyZVpWR0VYbXE1VU1fRkRVVDFQdnBRSkpFSWNwaWdGY1HSAcgBQVVfeXFMUDVSenB6NGI3bUlFLWEzNktLZVBTRHZ6Q3NfNUpBR3FrY0Zyc252QnZ2UndpQzE4cWozMHVoWkF3bENKek9zcVVmQ05pT0xXUHpKRUFpVkJ5MGlBS0ZLNXZsWjBxMWFtbEtjOVdGcjVBSGJkS3A0ek9nNTR6LTVRZ1dWa1VvVHhKTXRPZkN1M1FJOEpMamdySm5rQnllbnFpVEtIaXRlMVlUOGdDNkpVSUNUUTMtcjJYY213Y1lHSDBLRGlvbnpRTmU?oc=5",
-      "source": "Dainik Bhaskar",
-      "published": "2026-12-31T04:40:54Z",
-      "category": "mp",
       "language": "hi"
     },
     {
@@ -443,28 +883,12 @@
       "language": "en"
     },
     {
-      "title": "APPSC DIET Lecturer Recruitment 2026 Notification Out – Apply Online for 160 Senior Lecturer and Lecturer Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa3IyV3c5TmxmelE0cXZTSmJOa1ZUbTlTc1Jjc3d1UTVib2NzSWR2OEhKYnl4LVJuX1NXLVlkdE9OZHFnT29qQ3BWdy1OR2d3NmxvNVl2UWR2YkFORkxkRnZBNGY3dnU4UjVuXzB5bml2ZlU3WEZhWDA3YXdjUW1kS1J0ekN0WVZCeHRSa0FtaXMzd1dqSVNJclM1ZkxmdlNVTjVMc0lyWm5FVFpGZ05OdUNQalc1S05xNVk1MTJIX1F4QQ?oc=5",
-      "source": "FreeJobAlert.Com",
-      "published": "2026-12-31T04:23:10Z",
-      "category": "jobs",
-      "language": "en"
-    },
-    {
       "title": "NEET-PA 2026 Topper: यूपी के कौशलेश मिश्रा ने किया ऑल इंडिया टॉप, 120 में से हासिल किए 93.33 अंक - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdUYwaGN1N2ZXZjNKejZQOG5kT0dmazdIQm10bWlQazUwb25jVTRham1EX014RzVXNk1idWUtUUE2RGpPZXBpYmZ2Y1FpN2xlOGdmUTZZcVVEeS1uZVBHOS0zRk4wLWw0aG9hbUNSRnlfRkR2T1JNYXJ1WVdpdzI3Sm1PbS01bmpqVGNHZXl1Znk3T2VNVFNCZjlWYTFkWXo1SHdBaXJxV0JrSVZ6cUlaclZjVVFVWm5KNzdNX2dNSFIyUUhBNlNiaW9BN09iR21mck9neGp3VXlyeEtXcmFTcVFqeVNRZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdUYwaGN1N2ZXZjNKejZQOG5kT0dmazdIQm10bWlQazUwb25jVTRham1EX014RzVXNk1idWUtUUE2RGpPZXBpYmZ2Y1FpN2xlOGdmUTZZcVVEeS1uZVBHOS0zRk4wLWw0aG9hbUNSRnlfRkR2T1JNYXJ1WVdpdzI3Sm1PbS01bmpqVGNHZXl1Znk3T2VNVFNCZjlWYTFkWXo1SHdBaXJxV0JrSVZ6cUlaclZjVVFVWm5KNzdNX2dNSFIyUUhBNlNiaW9BN09iR21mck9neGp3VXlyeEtXcmFTcVFqeVNRZ9IB7AFBVV95cUxQNnFEZkFvd29lVC1mMV9KQVp6b0FPTFY5ME02ZUpSS3lkQU5UMGVjQ1EzckhKWmx3YXExRHRRQzlPYUtKUGtZbVNPckV6bF9MamcxTWU1bkxJVUVpYzVNUEpTUXpJVVZjQ0tXTW9NeTJfZWNUa2t3NjRtWmJPSmljSWswd2NkemhKTk1JUVFIVE9oZEI1aExOTjdOYVVfRXNKOHhLMkthMFpUNWFfbk1BUDdQekJ1VnZsa0N2S0hzbnp1VFFEYUM4ZHN2YWllb3J5Unh6TGJscmNPSWVzTWhhTExaUzNqcUFaSGYzYQ?oc=5",
       "source": "Jagran Josh",
       "published": "2026-12-31T04:14:58Z",
       "category": "education",
       "language": "hi"
-    },
-    {
-      "title": "Ex-cricketer Piyush Chawla, UP Deputy CM Maurya attend final of Vidhan Sabha Cup 2026 - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS3NIVjNpM3ROWmRHS3QwZUhkTFNzRHkzUmN2Q1ZBcllHbU1jRXI4OTh0QTR2T2Y3bnVsV0Z2UlpNbWJVNl95dGU2MTVPUUdjSmctaHNaTTVCeUNBVTQxN1BaenNoMEFBbXEwV2FNM2U2VWtnRzE2SXVLVnlxX0lyem4zbDRrU0kyUWdEUjhsQ1dubnNCcm5KNmo4dU1kcmpIWDViamNScm9IelgwWGctVWJPZHFkNUkxb3pYbEk2STVHOW5JV1RxMlRYR1VZUFVFUzNoV0hMc2dXZw?oc=5",
-      "source": "ANI News",
-      "published": "2026-12-31T04:11:00Z",
-      "category": "sports",
-      "language": "en"
     },
     {
       "title": "Large cross-border deals in India's financial sector in last two years - Reuters",
@@ -472,14 +896,6 @@
       "source": "Reuters",
       "published": "2026-12-31T04:08:12Z",
       "category": "india",
-      "language": "en"
-    },
-    {
-      "title": "RRB Group D Recruitment 2027 - 35,600 Vacancies - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1cUpfb0pPb0hkYUVVODFVc2VhYkJVa2d3UFJRWW9EWnJVd0hZV3Vpc2IwX0pOejJxNnVtNW5UcXJVQnoyZHRLRTBFTlBmWEZXTUtIMGtGR0VEZFZWLXA0eldZM3pVWVlDbmk0Vm9UR1pubXIyaVBWbWk1VlcwbEE?oc=5",
-      "source": "FreeJobAlert.Com",
-      "published": "2026-12-31T03:50:26Z",
-      "category": "jobs",
       "language": "en"
     },
     {
@@ -491,11 +907,19 @@
       "language": "en"
     },
     {
-      "title": "\"We'd like to have him in India\": Australia coach McDonald confirms Lyon in plans for Border-Gavaskar Trophy - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQb2JRXzRqR1RtLUlSaEhUcHhJMlgzbDVCVkR6b1hQY1lDZTBJYi1HOFhDWmZuMXY0TldwVE9pWHZNTE9URkQ5dXVpS2dseURETDBYMW4ycDRIaWlraTdBWmZjRmhCVmplUlZRQWtFMFc2OExJQXpsdGZEVFcxOEpNaWxSNXZncW1vSXd6eUt5eFJ6ZEt4eU0zU2xGNmNkakR0MklFREd2eXBISXJBekhQdzEyZGR3Q0pKajUySVNJNFVXR3V6cEdBaDZITjVrZ3hIejJVc3ZVZEt4S1pteFBwTHE2NDdPdWxpUVpzRnI3RlNNLTlz?oc=5",
-      "source": "ANI News",
+      "title": "मध्यप्रदेश में आज जारी होंगे IPS अफसरों के प्रमोशन आदेश, अभय सिंह बनेंगे ADG, 20 अधिकारी बन सकते हैं IG - Navbharat Live",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWxBRHN2cGtUR1cwM3JwTXl2NDJoQVpuWGRKZnhxTHlhRVRFaUhEdDl5WUxKT0NVSmxhczVvMXRhc2l5Wm9iQTBwY2tobTEzWnR4a2lERVZBS1R5VlY1NkJRUHZVcF80MjU3Z29zTFVheDRMd3VhdUh3azFpa0o2S3o1RTQzVHdESHBPWWdDRzRYRjJoeFBpaDFyVVVUY1BCSzBjalpCUnEyRnpHZmJkcDhGc9IBwAFBVV95cUxPRFBxRXB0WlhlYkxsUmp0alZZLVpXUGlfeUhZX1FTM2hXVmY0QTFRN05wa1I4ZFZaRmJlQkNuTkY4LWdmczRQbXNjdkhuWHpuVy1rWHRRUDIzVWxyWXFEcDViTEdtREJhSldaeXFWYjhRYVZuV3FPZWVrX2xWNG8yOVJjd0dKWjcyb0I2XzNyTFBQdWdtVmtOR094dDhHQnhZbFdoMjk1UjN4a3FwZTR6UHBOSVRlc3J4Y2JVeU5jcE0?oc=5",
+      "source": "Navbharat Live",
+      "published": "2026-12-31T03:45:11Z",
+      "category": "mp",
+      "language": "hi"
+    },
+    {
+      "title": "Microsoft AI chief’s 2027 predictions: Self-sustaining agents rise, open-weight models lose ground - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFJmWkRxWEg1WGlCZVQtbm1vNzlsVkMyYXRuN1Q0OENOLVI4UGxHWlFZNVBmVmI0eGl2cUpMRkRnekNLX1VIQVBaM3piNFd5dnFoTVhMOWZGdEp3QU96NjVndVNXZkI1X3pqVkV0UzBDRDJuQVpndlJVOUFOdE94WWZMX0lDdW44aU1PeVgxbHlnUGdidjRkSkJHLUFnS1pqaVJkSjdCN1VfNGlYQkJmblJPSHQ0Z3Nwbm9FWHEzX2tVYTc3OGl3bkxMWDhXclY0YmfSAdgBQVVfeXFMUEFOcV9QVTM3QTgyc0xBZ3BhUHhsdHNpOFVuWmEtT0NWOWxMaDRrdVRiN2Q5SWRMclphcGhodl90dGppbHBOR1NfTXRpaVhiTVNkX0lBNjBCbk9sejlrSE9WeVZiOHJ4N0xGZnNKMFpudkFNX2tSX1RCYTQySzdya2Z3b3ZqcTRUMXdJc2NnNjBPTDR2dVlFWENXNXg0ZnJXdVktOGdnSE8zZlZUeGVGOVZDNmlPazdPMTkxTTNpZE5PNjJteEtncFB0amlBSERSWFYyOGtha2Ny?oc=5",
+      "source": "The Indian Express",
       "published": "2026-12-31T03:37:00Z",
-      "category": "sports",
+      "category": "technology",
       "language": "en"
     },
     {
@@ -507,99 +931,11 @@
       "language": "hi"
     },
     {
-      "title": "Domestic Cricket’s Flat Decks Leave Indian Batters Unprepared for Tricky Conditions - Revsportz",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONXJEWk5RX0laWFBlR043bmY3MTBkN1kybDdhTUNXRldRZlU1UC04SzJyVnZYTmN5a09CS2xKT25zQzFFRlBXWnRXd1RpRUFNWFh4VTZhc3pSdmJQT21IeWhzSU50Y3RWckJNeEJZMjNSX0hoa01BNWt0bmsweGNXSlBLVjdma2wtX2ktNE5GUWhyY19PYTFNTThEVW5HNkczdFlXbDYwb9IBrwFBVV95cUxOem9Wc1ZJYTVRQmZyRHdkazBveTU2cm5fN0RHZmVZajdwS0tLS2UzYnBSU19XaC1MdDFxRGJRT2hIVTNPS0NFZWJTM3NzdXRnWUNYaEdWTllhYWxVWHdTdkcxNHZtQ2lveDJSVTN5OG1ITkYyX2JqOFlIU1FnM19fa2R3RW95SWktZTdTQ3ZId3JRR0Q0MHhreW9JNTlmZkx2UHNIZDdVa1ZUcTNzQ2Vz?oc=5",
-      "source": "Revsportz",
-      "published": "2026-12-31T03:26:35Z",
-      "category": "sports",
-      "language": "en"
-    },
-    {
-      "title": "JEE Main 2027 City Slip Out: Session 1 Download Link - AglaSem News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VLWVPc0JGS2tqWkdIeDNTOXNJcGlLeUJUX29oMWEzZE5JUVJCSzhyblQ3ZTVJRzAyZlF0OW05VEhaRi1JSFk2YlpBeE4tUm1aNlNtM3NTU2k3WEl0VjE3a2tmenFUZ1BYTl9v?oc=5",
-      "source": "AglaSem News",
-      "published": "2026-12-31T03:01:12Z",
-      "category": "education",
-      "language": "en"
-    },
-    {
-      "title": "Newspaper headlines: - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VRXlDY01pdkJjdlc5ZjVsdXlvcTM4RTFuUnVFcGJkUVlGeGxVNE5ZaW15bmwzTEJSNGJ3bTZXZXFjczl5TW16aTFqdldneXpyeW80UEpTR3BQNFU?oc=5",
-      "source": "BBC",
-      "published": "2026-12-31T03:00:20Z",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "title": "AI in 2026: A record IPO, a rogue agent scare and a tough year for Indian IT - CNBC TV18",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSHBFWU5nMlliZ0h6NktjY2RCWW5YVkFMVVoweXpCa0RQdXBndk9pdzZmemt2OTM1bng4RkxpOTJrc1ZKNlJod2l3YVU4U0Z4aEN3ZVpYOVVwa2pBRUdjVmUzMmdKNS1JLV9xc0dXY2lmWGJHSUpiUzVadTJsdTNMb3hQLWp5RXpsQ24zbUhYS1NUVjlrbm1pdDlfZlgtc2ZWcXBwbElmdEtJbVd5SndQWUhsbmxvQTNsc1pDaDFJREZKRVNUU0F2X0J5bHh1VHc0MzdtSVFDbFRIM0cwbElJU0FuM2xUSTFpSW4tejdRN2x2eTTSAfgBQVVfeXFMTXRDWW1YYXJFUFZfcjVaMmE0T1lqWTdXYVIyTEt4dk82TzNKYnJrRTNIdFczV2JqajFRcFJfaFl0MHhPdW81aWxPdTVlQ2tsOHJhSjE5dlZidmlGTmNFbExfNnkzVTJPbzdIeHRDaHhxWjhidlZUMk9DVTlFNk5pVlFlbFUwaDI5VXczZWdsZllIZkZWZHZ5T2laRWN0QUZTUnMyUHFUVnpqbzNWU0lndDFoQm9GVmVfNy02dzhUQlJWLUU1OS1ETFRudVlhVXRuTVdRQ3FYcFUwSldzdGZwZHUtZ0RfUzdPTUlWalJONHJ3c2hQRTZsVmM?oc=5",
       "source": "CNBC TV18",
       "published": "2026-12-31T02:58:05Z",
       "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "World shares stay down after hawkish Fed minutes, oil drops - DD News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdWtSVjM1MEJoaVJKNTA1ZDJmR2Fwb3hZTTZudmdkLUZybVpxbG00UGQzN0dyZHVLU20weGtKVTF5X242TzNMeGFvNUM0dFQ1UER3VlhfWHNhSXlhSmhsSlo0NjJ0UXRCRFhnSUpJcmstcjk2eVJTT1RLQTdlNDVrX0ExSzhxT0xfel9SXw?oc=5",
-      "source": "DD News",
-      "published": "2026-12-31T02:56:58Z",
-      "category": "world",
-      "language": "en"
-    },
-    {
-      "title": "Rewind 2026: The world confronts new wars, AI concerns and an uncertain future | World News - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR1J6WmQ2LVBoYmFURzRTeG1HeXJEcGtiYWVXaTJyVDJHNnpRcXBtc2tHQm9TSWo0al9fb0JKR0pra0R0akFDYkxUYnYzSnk5ZEt3YnhnTkpIS1BiQmt0SmxrTy1Cd3dqTmxqZGc0T3FiZHdoanR1TjdyVC1XRVBJMC1FSVNSWTBzeGZBWWZFbHRjVHNvdndKakRzdUdNTk90MG9DM3FSZUQ4LXJKYTU5YzNwRmJYSlBfTThmakZHU3BQRmMyWkdUM0FWVDBkdGdjSzVIcDZB0gHbAUFVX3lxTE1qZ0tQRU1qdG5fRmVqNm1rTlB0VFFzb2tldk5QdXR4eGFvLXV4UXdTVGIzdVBUd0w0eWVUQlhlbXVndUl5QjU2Wm1BTjA2QlkwQUpKWTdOX0Q4c3h5QURfZFEwaEY1TnZnSmpZa2c5enhWbTg5cF80SS1rNUtPUmJtNmd3bEpTbFVQMkZwTG14QWV6X3JYX0V6bkhZcjB6ZjZoSXl6U19CVFlnVmxSS2hDakN0Z2puQXdaaVllakR0NHdVaXBzSjlVRERNa0dkaVBiUlo1cEF1eGFrNA?oc=5",
-      "source": "Hindustan Times",
-      "published": "2026-12-31T02:36:39Z",
-      "category": "world",
-      "language": "en"
-    },
-    {
-      "title": "मध्य प्रदेश में साल के आखिरी दिन भी ठंड का सितम, 26 जिलों में घना कोहरा, श्योपुर में 4.4 डिग्री पहुंचा पारा - Navbharat Live",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVBQcnQzYXp2TXJRb0FjZ1dSZUlCczYxYVhQTXRXenZWalV3dWQtQzJVdkg1UGZPWl96bE5pZUljU0VMM0QtTlJoeEQwdzVTamNCbzJPano5Z21DQ3hxX1R5OGZtbmRKNzFyWXBoYnBuSW91VGRhbjNsbjNuaE1HX18xeHpTbG5GMzRPdERzR0VEcGFEVENUcTNfdkdlUGxaVHpmVW5XX3dlaHBFRFloMW1mUdIBwAFBVV95cUxNMThBSzdkQWxnYUgwZjY5OHY4SEUxb01aNTB2d2I5YnQ0NHh5WDl2Mnpkc2Z6ZE5VdkxPNEFYTUwycE1TQzlCZTg1RWVPdjlqcFRqNUoyN3h5YkFuUjNFSFRlTGlBS2I4T0VhRDVJNGlJVnJCdlkxTlNkVnFhR3FqRXZTS1VPS2VxSEpmVV9jZnhWaktoT0pDNHNNNWF6cGU2ektUWkxvWXhPYWhlQmhWSUR1UU9fWXFVOEtrWkMzWGw?oc=5",
-      "source": "Navbharat Live",
-      "published": "2026-12-31T02:35:34Z",
-      "category": "mp",
-      "language": "hi"
-    },
-    {
-      "title": "Madhya Pradesh consumer commission rejects couple’s appeal over childbirth complications - NYOOOZ",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2M1UE9rNFZfcmMtbnl4RkJxYTBJUXNlX0hrT2lxLWZpbUJFVWFhTE91ZlVObndSejBkOHRZMFd5R18wMnVNMk1TR3FudWktUTJRLTBBeENJTWVGbnRqTzFOSEFkM1Y1bDFiUTJWaEg0SGU5dDVCSXlyMTJZdjVYeXd0a2NqclJQcGd0SHhpS3lpTHloT0hCZlVkMklIUWs?oc=5",
-      "source": "NYOOOZ",
-      "published": "2026-12-31T02:28:41Z",
-      "category": "mp",
-      "language": "en"
-    },
-    {
-      "title": "मध्य प्रदेश में स्कूल 31 दिसंबर से 4 जनवरी तक बंद रहेंगे — भोपाल - NYOOOZ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnFsVVpHZWhaTHJqQkNhUGlyT0dFVEc3NE9ldEZHLUpXVmh3UUU1TnY5V2tZMG5qRVEzMmdHcWRFblJNY25hcUduTmtoal9LZ1hnMlFBcjNCeTU2eWc3M0J5WHdBc3JaWEhfWktVaXBpV2hwYzlEMWRUNE12SVBabS1VMUE3MjlTOFZBZkIyTXkzUUUxa09aN3dHZFNELTBL?oc=5",
-      "source": "NYOOOZ",
-      "published": "2026-12-31T02:28:41Z",
-      "category": "mp",
-      "language": "hi"
-    },
-    {
-      "title": "Maldives President Cries 'Foreign Meddling' After Row Over Aide's Entry In India - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcnlLaWJIeEhucGhmbER1UVBfZGFodURycmdKbW9FOHJnNnE0djU5ZEt4U09MTmgyX251M3JWSzNyMjVsUmxMdVkySVFfbEhkemowbG5PQmdIeHdCbEJHSDJ5VG5uN3BBaml1SmxsREt2OUVFNmFhYy1uTjZCLXdMSUd3WVFDSy0zSGg5MnhnVHIxZmVpdF9TWWJvSDhaY1BSVnlGSnNleTZ2RVdhcWVsWUtBZE9LY0U?oc=5",
-      "source": "NDTV",
-      "published": "2026-12-31T02:27:19Z",
-      "category": "india",
-      "language": "en"
-    },
-    {
-      "title": "India can reach semis but won't win 2027 World Cup: Ex-batter's blunt verdict - India Today",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYS1LclVPUXh4SktVb2JqVml3UnB0anFGOTlCdWJJU0F0SHViV29BRTZ6M05DS2p0ZWpjUlFIQVYtNG1RZUw2a0wwVzFMRWVjcFBTSjBkbUVsVkg2U1JlUTlrTVp6UWN2bndzVHZNR0NkWnJlZmZkcXJObmowS0VDLXlKQlhpVFpiczhvQldrV1RrMERGeE9TWC1yT0JTczEwRTRvbE9VWUlsemFMVXdZU1dBc3I3aThJZ3M1STVRWEjSAcYBQVVfeXFMTVpqQU5ENVVwMWVnTnhSLWpaaW1vMnQ1OHF6akN2TktHalA1RjRLLWd1QkRMUnVjOHRhemVmU1BHdEc0UkMtamg4bWJxblpPeTl5R091YXp1bTJid2cyRmE1Zzd1cUw0WDNLMHp3RFd4SHBlcE1GZm5wZk1SLTFOSW0xZUhSRjFvOHlEcmpGSFpxdzB3T1lrTF9fOVFPdGk4SUZvQXBFSVhOZXU5NnkxSFZma2VpSk5CUEhWYTlKbUY2eEVYdGlR?oc=5",
-      "source": "India Today",
-      "published": "2026-12-31T02:22:48Z",
-      "category": "sports",
-      "language": "en"
-    },
-    {
-      "title": "After Bombing Cuba, Trump Now Planning Military Strikes On Iran: Reports - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQlZfZGdneUd6YlZ4blNJU3BKZllGcFo0TU52TFh5RTZCLWsyTGdRTjdWaGVTWmFRWmNheGJ1ZTRPTExtbzR5R01abzE4UmhzLWtkNHBBcTM4TWJyS1FJUXhJTEN1dUlIcm5UcW0zY3g5eWJqdjFRU2RTX3JvOVNGUzVSY1p5ZWJtYzNMeWhFRi1KQXF5eDNvRF9sbjBhRlZ2N2o0b2tKUjUyQjF3Q05ORTlnVVFSRUNqOWpfTS1R0gHGAUFVX3lxTE4yWDhrV2FablVYTEVOTGF2UzVuSm9iWEZlNzF6V05nVXhCbWFGRkRNbEljWjJWNzUxaGh4MnB5RUZwbFVwWXdmQzgyQjVCc3hOamhKYnZhWDdLbXpwbkhfSXdhT1FZN292bUpfLU1jNDdOMFFrY01IUVlwa0xJUGowVHRXTWUxWC1aUm5oekw0cEVqVERQaEoybFUyVEdXRjR3Q0NvSmdCSC1NV2wyRUxBMkZCQW1TZDF0OG5zYVN5TlB3UTlNQQ?oc=5",
-      "source": "NDTV",
-      "published": "2026-12-31T02:10:00Z",
-      "category": "world",
       "language": "en"
     },
     {
@@ -619,36 +955,12 @@
       "language": "en"
     },
     {
-      "title": "Jasprit Bumrah should not decide when he plays or rests: R Ashwin explains why - India Today",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNUNzV0FYa3pmX0tNclN1cXBOQ0cyQkZ2UW9ubW0wbkgtdnA5QS16dmxvUC1tbDc1eUNnY3Q3c2dRbGVNUlpfbEpPVGRyLVRUWEM0WXgtSGYxUFpTdjdsWnU1NXFoSlBfY3BERUpnT3hNTEp5YVF4N1Z1MVY1Wkk2RmdKWHlzWTlYNl8zYms2SnNoRWZTRTBkZWxaLUR0S1RXaWIzb0NFX28wQ3Jvb0pOV0Z0cXM3Qmx5NlYxZWtoUUUtZWFpR0VyR09ESXZMd9IB0wFBVV95cUxPRWI3U25qTnhoeTZ3VE1rRTh2dFNyaWs5RkNoTWE1cnNocnFQUl8wUjNxUW9HUkFrTGFBcllUd2dwY1kzVEFxc1NPRG9YOW5SYUQ4OURZMTR0YlBfNE52NUVhU05DZF85RWs1X0M5M1lTM3REQllwcFVMT2NNQTFmQU1uRWZhaHlJc1NSTDcxTkVwS09QbFcxRnZ2cG1reGNhWVI3RE1PdVRnQ1hMYVdwOHZ1MXp6Z2QwQTgtb0tvZ1hfZWdLcXlla2NEZnl4cmJFeEIw?oc=5",
-      "source": "India Today",
-      "published": "2026-12-31T01:47:21Z",
-      "category": "sports",
-      "language": "en"
-    },
-    {
-      "title": "Indian Sports Calendar 2027: Olympic qualifiers, cricket world cups, world championships – Dates of major events - Khel Now",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRGZOb0N4TlVSMWkzMGZTTWYxWUVzVlhMQU1IX2w1c0NWcjRteDBTOXRIaC1kYjk2ajNrcTA4cHlKZnppN0hHc1hrcWpVUE16OTFMb3E4X0ZXdk5xMG9sSzRlbUp4ZEZEXzh1NUs1akY0QkVHYXJtS2Y0aHdlcDhrcmFSQ0t2WDg5Uk4wNlFqZFp1M1JpeHhlVnFLcw?oc=5",
-      "source": "Khel Now",
-      "published": "2026-12-31T01:41:00Z",
-      "category": "sports",
-      "language": "en"
-    },
-    {
       "title": "मुंबई के समुद्र में उतरे तटरक्षक बल के दो नए जहाज पराक्रम और प्रशस्त - The CSR Journal",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSkZfd0NDWFVPVC1TSU5yZFpMY284V1pSN3BSZms4VklKRFFNMG9vN2UtbG5rTHBZNHp5ZXozWnNCd1dqcjM3cWZVZDczYzdDTWRSVUpfenFlQmtHdUhFV1FHRERfYmNFR3RneHcwYzl5eElfYlRtY2JpNTRBcUUtZjg5amlNdFJKT2lmQ3R5azd2c1VxbmRFUW81X0g4Zw?oc=5",
       "source": "The CSR Journal",
       "published": "2026-12-31T01:33:51Z",
       "category": "technology",
       "language": "hi"
-    },
-    {
-      "title": "Microsoft AI head warns of ‘loss of control’ in 2027 | World News - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQ2Q3ZThETEYtalNSY3JjNGR2RmdrWXd2dnVpRFROYXQtamlZUUUzZTdwQ0VtcmVpQW9YSlhzTWFzX054ZGNoR21RV1AtY3BUYmxYdDJ0ZlplZzFnNm1sYmljTFJNVjFYRTVOOHE2WTZtSExjLVQ4MThGS3BTQzBqamtSTHFBRzBjQWtjNDF1WWlibHFmeHNZUVZ3WDRqa0d4R1VibVM4SEhPZk5OTVViZGx2OFBVRk1OTG1mcjZnQkxyWDdldlhVaEhGRnRUM2VKOWFYR2xmZTlLTmFtUUItbHBQcExyZk9mUnfSAe8BQVVfeXFMTVNYX3FteU9BLUNnVTRCODdER3BKY1ZWSlhyNk5wYVRDaTRDZUhJdWQ4OE43NGZERC1uVWdnZTFlRl9tczdvcHZrdTJSel9jSU4wSTNhV2tHdFJOdUZuMHhacEZBand5Y1FkOVgyM01paDNxcXY2NkY2Q2lzbV9Ec1BLc3B1blJGVS15UF9MT3J1T085VkZhdHU4RkJIclIzN3dheXFMVW9UOHF4ZGZaNDRYNGZsVXV6ZE5PN185RTUtRTJNNGI0V2JJNUxSTG54cmZaeTVtUUZlTXFZQm5FTUExNExpbHFYZEx4WGtzbkU?oc=5",
-      "source": "Hindustan Times",
-      "published": "2026-12-31T01:24:17Z",
-      "category": "world",
-      "language": "en"
     },
     {
       "title": "आरती शाह गणित और सांख्यिकी से एनवीडिया के निदेशक मंडल तक पहुँचीं - IDNFinancials",
@@ -667,28 +979,12 @@
       "language": "en"
     },
     {
-      "title": "News in Pics | December 31, 2026: Best photos from around the world - Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSjZRS3UwVG5SdWNNTk94Tm1WcFVUd2ZLMWg2VmJGeXNJN29KWkkyQ1U4ZFhOa1BWSnZSWkdnZzFWSE9JZDc4WFBjYkhZblZmWmRHQlpNb0V2RTZiOGVlVzBmckNEMXR0MlVpQ2xRNUZpZWlKQ2diWUgyNFc3ZF9EbWk0V2pQaVdjTnQzZmNWYTZRTHNzc0JUT2w1ejlZNjVhUHd0cjJJdUVSZw?oc=5",
-      "source": "Deccan Herald",
-      "published": "2026-12-31T00:53:43Z",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "title": "Indian sport in 2027: From cricket World Cup to Neeraj Chopra’s comeback, what to watch - The Indian Express",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWDU3X09ZTWFwOTdEUEFlMFNjS01Pdm9oZHRtSTdfaGtEZTloa21WbTVTOGNGTnBZM3duNmV6QlR2RWFSeWZYVkJ1LTVRc19wR3NmVWtKcWJfMVE2eFVKbVN5MzZRUHZIT1BGdDE1a244Q01NbmxrblNkNGxaQTgwVWVMNWExdjNTMXllNUN3aU9fczBTSHVNdXpxUjc3bUJsbmZSVGV3b05IMGc3R09uT2RQLWh2Q3FfWk1DZ19CV25vSUQxY2pKSkVZcWJneWfSAdYBQVVfeXFMTUxNd3JYaVI2cDY4RHpIWm9pWnVsMTFuYWRqZGhnRzl4SlIzMzhhSjN0OEhzbWJuZmM3akRoVTVvSERDY29GWDVWdkZjX0RQSEtpTmlWVzBfeFY0SDA0X0ktNmhTWFMxcHZnbFVVejVnQ19FT0lFZWltRkktYy0zaV9LSnEwZWV3Q0pWZV9TZ0YxczNZNzY4TjF2QzRrb2pSUTJ1RjVTSkR1cjRwNnBPZXVGRFlZNFI2YU9pak1OdHRTc2ZENUhlWTBibmh6Z1lJY1NFRGFhdw?oc=5",
       "source": "The Indian Express",
       "published": "2026-12-31T00:30:10Z",
       "category": "sports",
       "language": "en"
-    },
-    {
-      "title": "MP Weather Today 31 December 2026: साल के आखिरी दिन कड़ाके की ठंड - Prabhat Khabar",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ0NZT0MxWVZPbUtaTDN0RzJtNFg4NG8xdkNiU09reGtmWEFNNzFwMXAwUTE1WXRqQ0RueS1kVkpIazJKMTdMelU5azJHaTdKZktFOWFJejJSRDVKOHRrS1RjazB2ajJweW9pRU9ha0VDQ0pZMG5qTGdaV3hMLVdHU0k2WjNNZU82RERNOUtmQnNxUGk4blZXVWZGN0E0cy1HR3c3SlZyZ3poWnNrZjMxVDhlRFZrVUJNaFBUQTV4UdIBxAFBVV95cUxOSnZiUVF1bnp0VllONEdTQ29neTltSnlOYmc0Yl9YTmthOWkxM2g0OEhNb05WZnlZaG51d3NrUkROOTU4M3FTVE1XWDIxOXZwRFZsVXpvT2ZOaDkxZUtsNlRRelVlRUF6MC1MaEdKaTFmT1Zpd24yQVRBRTh3VGhKQzFUZnJZZU50ZkdCcjN5T09pT2l0NERESDhDVUpuSkZRSHJLUWg0OUkxdE1zbXA2WUtuSGpPaXh2Y1dWemxxNzR0Vy1a?oc=5",
-      "source": "Prabhat Khabar",
-      "published": "2026-12-31T00:30:00Z",
-      "category": "mp",
-      "language": "hi"
     },
     {
       "title": "आज के दिन: सीएम योगी आज आगरा में स्कूटी-टैबलेट का करेंगे वितरण, बंगाल के मुख्यमंत्री का वाराणसी दौरा - Amar Ujala",
@@ -715,26 +1011,18 @@
       "language": "hi"
     },
     {
-      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-30T22:35:02Z",
-      "category": "world",
+      "title": "India needs 15,000 young innovators in the next four years: Mysore University VC - ET Education",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUXdmWmhJOEFXWmpXenZKa08zNTBLZy1zcldZX2lIT0VhZFRmellpNHVwZEdyTTl3WS12dGp2NUhDVndYZEU3R2Vucmk5TXZUaXg2MjhJY3UxZlZNUFFXaUFFbkxoQjB2WjBfbENwR05yX3JRaGdjV1Vha1JnZUZpOWtPNUVKRGcwNmdEYXp6LWRDZmg0bFpFazFKLW1oYTJfdkJla1hLWHdya1lUU042Ui0xSUtTQVZFOTdodW1hNmN3RjdMV1NlenJOWXpGWTd5Qzc1MEdhT2xBWVdaUGRFdXRGONIB6AFBVV95cUxObzFiSTZmYTFhdWtNTHpDWWpCeFdZRkVraVAxRTBxMkpFeWp0R1prQTVyYjdFSWsyVDUwcUY3a2s5UEQtc2tVR2FsbHdxSXFVS1BIU1ZDQzBQRjRGNUkyTlRRQ2lQOThOQmtZd3d2b2FRakNpLXh4YTV1Rkx6eTFyWWZfaGlybGdiVzRzS0h2VFZxVU9NYnM0R045VnpaR2dVWllkLUVhSzZwUW5pcjNIb3hjc054V1U3Ql8tLXZpTUV4aDV0NjBtdGNMbzVRbVRQTzZwYVNJeFZtckdicEpqcVBGRzd1cnF2?oc=5",
+      "source": "ET Education",
+      "published": "2026-12-30T23:09:58Z",
+      "category": "technology",
       "language": "en"
     },
     {
-      "title": "India's weak monsoon makes global climate disaster list, but where is the economic damage bill? - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSzM5bGFsVG9LZ3NTczNpLWtWZkZYMlBodnQwaU81SHdIVGE5SXNpRGhJNVpFaF9iZ3BadDJzYndqNnRweUpKTm9wMFduMjNINE9WVE5KNzRha2tHYmNOWk45QnFhNTltV3NwZTdtS29FS2RwYWdjcXRXRlFTdkZlODFfMzNDR0Z6NnhHa2h1MU9yTThVbkFOZkpfcjJEUUxVakNyMHV0ZjZIUFNCT2poSnozb1lWTWlUbXJrU0lQNFZyWTN6cjFFeF9EckVTMEMzVWNuSTRkM2I1NUk2VGlyaTdhb3RBMUhjTVV3aE1aaTN5QdIB9wFBVV95cUxOaTM0SUNIMFpZRlQtS0gyTWt0THUyYnp5WEpnYW1zY053eFBfOFVsLUFfcWVqM0lZdnhUWXNUdjdzczh3dXVGcGd6YW9rb2Y5UEQ4bU16TktBOWo3SXg1UU4tRW55TmdkenNNSnZHZmRmOVMxS1hyekJaeEFxTmdHQ0NCODBJUjdURTNlNXIyZlhzWEdsSC13aEZiZ1BfVXBQbk1HeWpFcmhJcUVMb0h2Rl84c1RDTlVuazJwQU0tOUMxRWRDcERFMmlCX2pURjMxaUNrZnNObm9UV1Q2RTR1WlZUb0xJWWVVMk1lNVRmOVJoNnZVVnNZ?oc=5",
-      "source": "Business Today",
-      "published": "2026-12-30T21:50:07Z",
-      "category": "business",
-      "language": "en"
-    },
-    {
-      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
-      "source": "NDTV",
-      "published": "2026-12-30T20:25:00Z",
+      "title": "India, Bangladesh spar over Hasina's bid to return - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXVfVnhZVTA0aXBIRUpqaDNqbEFkdFNxb3otR0FFTFZKRkFpZUVqM2c0T1dkWld3bHdTbTRYRnF4QlhsVWdXTFl1aHNDTDFEN19CZVJzMHVWQzQteUVUSHJvX1o5dm5Jd18tS0VQOGRkMmY5MHFpZ0hQeXNfcFRWbk9QMnFJXzlfRnRBQg?oc=5",
+      "source": "DW.com",
+      "published": "2026-12-30T22:40:47Z",
       "category": "india",
       "language": "en"
     },
@@ -745,14 +1033,6 @@
       "published": "2026-12-30T20:20:05Z",
       "category": "technology",
       "language": "en"
-    },
-    {
-      "title": "IND vs ZIM: 25 साल का इंतजार खत्म, भारत दौरे को लेकर उत्साहित सिकंदर रजा; जानें कब और कहां होंगे मैच - Nai Dunia",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObEs5WDl3aWQydENMN0dVc2haV25YOGVxekhXeFd5cGhNRVFfSndHeWVpWThlbU9JT3FQWUR3UEhZWTdFRk1vdTlnUEpfNWxLTFNUR1RlM2ZrZ3E0MVRZODBBd2oydld4SmFBOVpQVWxxTXFlMDBGa19uRnVXR28wUl9mU0VvMzZPb2RFWDBlVXFnTXRDRG1WZVZMcGJFdTRBWm1JcXpNZ2VfMmppVE9ualNYcExCY1pKNFE0RGc2SkJXOUQ3NHN5Sm5SbVhDODBqQmN2NC1qSWRwSzlaNllobkV4SjhGaEJZUS1n?oc=5",
-      "source": "Nai Dunia",
-      "published": "2026-12-30T20:18:11Z",
-      "category": "sports",
-      "language": "hi"
     },
     {
       "title": "Dehradun News: यूकॉस्ट और आईआईटी दिल्ली के स्टार्टअप में तकनीकी सहयोग समझौता - Amar Ujala",
@@ -774,41 +1054,17 @@
       "title": "रक्षा क्षेत्र में तकनीकी क्रांति : ड्रोन, एआई और साइबर सुरक्षा के दम पर आत्मनिर्भरता की राह पर भारत - DD News",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdlV1dTZqZmxvTDFpNEJqUFlXXzFIamlXMkM5cWZGYVdyUjJzandUTGp3X0d0VGstZ2RwUHBwd213OHIzaDZlQXhTMEVHajBKVWpCT005X1Z6MFlnMXhYUW9BeVBMd3huOVljcUpjdXp6TmFWaWdhU3pvVDYwYWZfLXdHQVpneFpQME5aUTVJOExrblcweGJ5bmFGSF80YUduRDlvclB3ZXN0UTZ1NTFrOUFQMVZFSVhyYjRTTDVWQVREYkRWLVpIR2VjS1pBNGV6bFE2TmhWaEkxdw?oc=5",
       "source": "DD News",
-      "published": "2026-12-30T19:28:27Z",
+      "published": "2026-12-30T19:01:41Z",
       "category": "technology",
       "language": "hi"
     },
     {
-      "title": "world News - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHNYM3dqdXJqc2c2bFlBVzREYWxrdm4xQTROdmN3V0FkOHotZDR0bW1GdHdfMmFhRHBGblBienF2TEZxOElzenRTZi1nZnpoNTdGR052Y1F5cHdpQWVWbFBvZnFfblZrYVlzbWdUdzVGMl9Gdlc2Ym1CNVNqSHB4a3pNbWRqSWJFLUd1UHV1bw?oc=5",
-      "source": "News On AIR",
-      "published": "2026-12-30T19:25:04Z",
-      "category": "world",
-      "language": "en"
-    },
-    {
-      "title": "Cyberattacks, AI funding boom threaten financial stability: RBI - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbl9sOWpvcHlBbktjNzJRV29qdHF4YTV4UExoSXpOV2ZWQ01zMnEtdUw3TDItUndBbDJ0a2lPemZ5VVZydDdHSGhwanJzYjBzLWpuRVgwM2pWQm9pT0tWRG5GQTQ0UFhpQk01QWJDQWh6RHpkcXZHR2pveE1BLS1vRnJXNUNXS0lUMC1PMG5SR2VWSnRyMWMxcVRUT29wcjBXVmZxMmltVEg3eENkbWd5bzZsT1NZaTJz0gG_AUFVX3lxTE13OXBDMTRNRjVRVFU0eVRicEVSZDlnenlfNmY4SUZRTE03V3dlQlg1Q1RRakZQRDNJNlNvbWM1S2RKQ0FQOEpWN1plVU5xNFp3cUExV2UyTS1DR01NWEw4Q2JUcVVudGxidGZTV2Y5dGxuZFdEdTlKbUZVNjdsYjhLM01HMWxFWHh3RFp5cks1UEtDSjBTTWFUTG1ZSVZWUk1KNkFIdlB4dzRaVWphWmdkQnU3SVJaSFRibXNlVldn?oc=5",
-      "source": "The Financial Express",
-      "published": "2026-12-30T19:00:06Z",
+      "title": "ईरान पर अमेरिका का आर्थिक शिकंजा कसा, बैंकों और कंपनियों पर नए प्रतिबंध - DD News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUHhmRDlBbXhWMUR2Qjc2LTFPdlBxalVjVlQzN2NBUTF4bkRNTlV2V210RGd0YTJxOTlzNnd2MEhjZ3kyQWdWU19nb2ZwR2xqQWRHaGk5REh5ekgtVXBfMEdVZEhTcnVRRjJJc3FWU1c4OGRDb2ltZ1UwNTdRYVlPMTBtUTlBc3h1V2haWC1CN1NFa0owdTF2Wk5LV0NhcDBiVWgw?oc=5",
+      "source": "DD News",
+      "published": "2026-12-30T18:57:45Z",
       "category": "business",
-      "language": "en"
-    },
-    {
-      "title": "3rd T20I: Mandhana, Deepti help India post 134/7 against South Africa in series decider - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcWtzTjJOa2ZES1ctRF9sVUJhQmRxeDF3RW16ZFRRVkF1Q1Q3azl1SDIwZFV2dDVWMmNBZnlLaEZkZkNiTGpjV0JfdTkzaDdPZlB1T2VfelljeGRjYVE2TEFxcHFOQ0xSVXppLVBvbmhDdDNwcjNIQm8wSFpveWRENDlURVF3elFWZ2VLcXYwV3FETllSbmppOXhjd1BDN2pnRmFCTTBqRTJfZlNlZllxXzZTQzlPV0ZyTWhJZG91RloxT2RaRFJHTW1jNW1lRHpPUDNoQlJLbnp1dw?oc=5",
-      "source": "ANI News",
-      "published": "2026-12-30T18:59:00Z",
-      "category": "sports",
-      "language": "en"
-    },
-    {
-      "title": "Jio Financial Services flags cyber breach at payments bank unit - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcS04RHhCTGFxUW1xdFNITTB0cWYyd01rWXB5Q3JtMXhPQmIyTTR6UnU5ZGthV3lEbmtNbERrbDc0LWE2bllCdDJMTWxUUnlsMG5uTXlsS19nNk1GcVVGMjhiNDNXaTB5WjZGTktBeHZQRElWd0NSRG5tQmdjaWZFVWhZY0pubkJQTnA3dW1LSGFrWkpya0dhYlltMS16UGFIcmRFU054VTBUejN1LVZzZGgxSjlRZVYyeUxvTE0wdjA4QnVMdG1BVXZNN1BYeVRwWmpMTzFLbFhmZ9IB3wFBVV95cUxNamM5Z290b1pLeUVUcHV0c0liYk94M1JxS0YzQTRlOU4wMzhuaVl4VmVDcmg2Zm9ucFZraWJxY1JSM0lzMEVCcnBYYVdmMk5UVlh3WE4tTWZzdUNqSUN4VklpamNkQjVmbFRoU0padWVSUnB2bGdERkJhOURpaFFnZ3VFeUZGdGFzdmtMN3ZpRFBaaFlFQVM0X3dGcGtXTWg3RzlKT0hiV3YtVUgwUXdpaTZmWWVMallpY1RyN0VHYUlVQWRTeV9TUmNHdzUyMGhRXzk2dTFwY2tVNnpIbDJR?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-30T18:56:31Z",
-      "category": "business",
-      "language": "en"
+      "language": "hi"
     },
     {
       "title": "भारत-अमेरिका स्पेस सहयोग को नई ऊंचाई, सिविल और कमर्शियल क्षेत्रों में आगे बढ़ी बातचीत - DD News",
@@ -816,6 +1072,14 @@
       "source": "DD News",
       "published": "2026-12-30T18:56:19Z",
       "category": "india",
+      "language": "hi"
+    },
+    {
+      "title": "ग्रामीण परिवारों को अब मिलेगा 125 दिनों का रोजगार - DD News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzlfbjZZbWxKbGprR2s4anI2SFhSTG56bTE4MHlNR2d6cFJlTFhKWi1fOGVYU1lCRlVCVWg5VjNWaU8zRWhUWXFBQVdaQjZ3bEV4TFJhTDM5azNCaE1RZ3JSU21oQWFrOThWZDczWTNRRTRRNENLaXJOdmpqcGdQTUJiaw?oc=5",
+      "source": "DD News",
+      "published": "2026-12-30T18:55:32Z",
+      "category": "jobs",
       "language": "hi"
     },
     {
@@ -827,36 +1091,12 @@
       "language": "hi"
     },
     {
-      "title": "New Zealand Parliament clears FTA with India - DD News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYjRXN0NpUVRNeTk3UnR3eUtEeHppYjduZUNoR19rb1VZakt1NWVocFhic0VDZHdnRFFMVXVuMDlBd25QdElTT0RUbzh4bklaUzNCZGdZQjFmeXFfUVpwN1lUQzF4U0ZCVWZMcDRPS3hYMXRPQlNKNGxqOUtfQjlKV1BLdzB6SWpaZFJmOHFlX0Y2RGpvb0VueWFITHlIQlQ0TU12eWFFNA?oc=5",
-      "source": "DD News",
-      "published": "2026-12-30T18:25:19Z",
-      "category": "india",
-      "language": "en"
-    },
-    {
-      "title": "Scope After Qualifying CTET Exam 2027, Career Opportunities - Adda247",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zN3JLSGlOVXlJb1pxMlhTUUl3eUcyRU9kZW1ybFIydFZMYXFxTlVNYUotSEV5OU41bDlJYXB6anE1SjBacTJJUkJ0TnBCazVCQjVsMFJhX09OejlySVJ4M1o5QUM1SF8yQU4zT29xX1ZFaTA?oc=5",
-      "source": "Adda247",
-      "published": "2026-12-30T18:24:28Z",
-      "category": "jobs",
-      "language": "en"
-    },
-    {
       "title": "25 साल बाद भारत दौरे पर पहुंची जिम्बाब्वे, कप्तान ने इसे बताया टीम के लिए बेहद अहम सीरीज - India TV Hindi",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSm9kNTMyN3B1VUhqb1FtZzJsM2xERGpXX0lWRk9QN2NsSFFnekJjNmU0dHBoTTFYTm9GSERWdEQ3TzdDUWJBUGdGbWFYWHJZLXd3Y1hLand5UWR4UXdLenNoZ3RBYzUySV80U2Y3NDdldkNLcFU5QW84UG93bkp6S0RtM3c2SVlVTEFZbXhfcFdraGNuZ3lyZUVmRE5WMnR1V3BlX3dzMjhpeXh2enc3UnYyNHFCQ29JV05wWFpnQU5vVnF4Wl9XUEZHUlNtakFQd0hUZUhvRnFKaWM1S0w1bHI2akZhanJSN2hSUmFiVnpyY2pxMGxKOGZ3SDFSNTVYQ1VldXFBT3BQWlNVQkp1RUQ3RdIBmAJBVV95cUxPRzFMYVAxUWdYY1dvanJ1bTdvX3dqb0l6aGVGU29PSzBGVkhSei1pMGRwSnBOUmhtLTJjekN5OXQzZXNwMkNzMHdwUWs0ZlZKRTNaYnBBcExHcVFmMU83NzJsNHotN1pJNG9wUHhjR215UGgybmk2Rm9faDJmMHZaQmk1MUQ0b1p0WmJEWHFCQkhEMzZ0ZDhOSU8wTWJIVVlYWWlOQkxkazNpYW8wZTNCMFZFa3h2ejlPZDVIZWI5cHUzVHROeVlUb1l1ZVR0alZ1aUhvWTc2SDhEOFlGVGh3dlduajlVNGl5blVmYXd6c09VdUl3Y3dVdUV5WlQwU0J2MkRVZHRkSVlBQXEwWm9iSWduRHJtNDlr?oc=5",
       "source": "India TV Hindi",
       "published": "2026-12-30T18:11:29Z",
       "category": "sports",
       "language": "hi"
-    },
-    {
-      "title": "Govt launches National Strategic Trade Command Centre to boost governance of India’s international trade ecosystem - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc0FrWXAtTElTSjBlQUpWTUZ0X2VZVHExNDFTX0tRVjFDaTB1T3g5VENjakdhV2c2OFRIdGRSeXllSlI4cnFFZk9hZng3d0d5MmJldjFGOFBQZV9lOWpYYTFyeWFfWWZNU2lIakZ4SkJsd3RDT21Kd09vbzM3eXpCNE5kb3Q5MDkzSzZUbVdCR21mRG01WGVaaFR3dFoxN3hsWUtHR3h5YXZ5aldIVnFBeVV5dm42UQ?oc=5",
-      "source": "News On AIR",
-      "published": "2026-12-30T17:11:40Z",
-      "category": "india",
-      "language": "en"
     },
     {
       "title": "येस बैंक से RBL तक, भारतीय वित्तीय कंपनियों में विदेशी निवेशकों की बढ़ी दिलचस्पी - Business Standard",
@@ -867,28 +1107,12 @@
       "language": "hi"
     },
     {
-      "title": "2027 में बदल जाएगी बैंकिंग की तस्वीर? विदेशी निवेश से लेकर AI तक, इन 5 बड़े बदलावों पर रहेगी नजर - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaW1yM29TS0syRE5mT3FuSUFQSEJpWGVhMlF5ZUVrdUQwQlc0cF93WThBcTRtNWlEVGhZVnFVVXE0Znd6S2xQd01hZ1dYZnRVXzN6b1lRNXhtR3JqLTdpcVpzZExjMzVWcmM3bjJHY1NiRlJEby1rRGdkNWdUcnVuZ3JJcGcxM0hTQVFIc3ViNlNmeHRRTnhhbTRwaXQxU1BLWVFzZXgwazRYMVpJcDctSmZDRlVsZWlxb28yeGwtT0YtWkN5Sm96d2MxSWJVV3Z5YlFWRNIB2gFBVV95cUxOa0FZSVF1UEVIbUwzb0JpUFFtZXhJLTFHV0xMQW1MV1YwdVh6clpCT1prX2N2NnFUNGdSU0tYaV9tOTNGSzhOaVhrc04xOVdQVy16ajFLY0RmVGZyWW8xdkNSTng0SnlGYzgwRFU3UWwzTl9kb1Z3dHdnMmZRNmtHOWZTVjY2eVp5OWhrbk16OWZNcm9KWVl0a2lKTVhQRVJQdnZrb2xjc1JuNDZSeFZVcllxVXBvcFJUbFY5b3h6aG8zaU5RQUQ0Y3BpQjE5UUhFbmFfR1JObk91Zw?oc=5",
+      "title": "2024 में 6.2 प्रतिशत की दर से बढ़ेगी भारतीय अर्थव्यवस्था: UN - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzNQdEo0S1ZlZ0tVb1FRcmRrQ2JWTXFsSjFZSEdVc0RFeEhkNHBULTFsd0xBWmZSREJLaG9yU0VidXRmWERXOXp0WmxwMU9iNHdSQ0ZDSW5DRzZKbGNCN0wycnFuQzBVXzFiVGJxQTRoYTAzN3IxdjAzeGFibzVoSVJoWTVCbkluLXV1Mkd4NEVuNzU1SFRVVGVCdkdsc1BjWFUyd0VzcE5SUXMzbDUtam9iOEPSAboBQVVfeXFMT2VBZmdOVk1nMHlEVXNNaFZlaUs3WEFiQnJ4RTJyaEtJdldoU2tzZTJVQ0VGWkRSaVhpVXBFZjItS3pJSU1FQVpOWXJhVExvME9SSW1oWUFFU3RWNFF5LUtJMEkwR1hZMXExejNzdlU5YkF6WlRVRFN5TUpWWW85ODlsOWg4NTFfTjVyd2NjY0xSN2huTTJYZmh1M2Q3MnJHT0R4QVJfRjRTUllmV2tUTHBjdC0xTEpxYlZ3?oc=5",
       "source": "Business Standard",
-      "published": "2026-12-30T17:03:00Z",
+      "published": "2026-12-30T17:10:00Z",
       "category": "business",
       "language": "hi"
-    },
-    {
-      "title": "नए साल में दिल्ली में सरकारी नौकरी का सुनहरा मौका, DSSSB में 1,994 पदों पर निकली भर्ती - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYUpzNVlzUWV2YUhZSFZwWXkxWVY5bkREOGFfM0QteDJDN2l4bm0tRGZueVhKUHZTdUZSOURYUVMwRHVjekkzYmhOTHF4X18zZElMX1prYlR6X1RYQnJfNUNwNmdBR0pySG5qWTFZSkdXalV6NUZfc0pwWVYyOTlMYldnS2VYeW05MWtLelJwSExUbmxkU2JUSTU5VjdYMmtFMkppekVyeW5aLVpIRERtLXlFYlNVeHdZZGwtcDl4UWFESjRfMlA4QmlTel96V3fSAdQBQVVfeXFMT3ZMT2I3anJkRFEwcWl0bnRuUmdMNzhPNHFIVzRWZnZ5akZLcXEzZjJzOGt2RlhSVDgxSlNQN21wbVlweU5zYVZiTWpmX1hrbUt5TVAxT2VYNmFObFdZck91LUNqM0lZR21fempadXhYNi1vMHJQWjdPUjFkVFM1aHMydzRuSUJUazhjdndYc3g3WDdPMVlwNTNxVGFJTzZuY2N5YWx5NlpVcGpkVUM5X0lya1ZRdmNPNzloeE94QzJiTWFhVHQwMnQ1Ull5MkhBRHFybHE?oc=5",
-      "source": "ETV Bharat",
-      "published": "2026-12-30T17:02:03Z",
-      "category": "jobs",
-      "language": "hi"
-    },
-    {
-      "title": "WAPCOS Consultants Recruitment 2026 – Apply Online for 195 Structure Engineer, Computer operator and More Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkF6ZkxENG04TElYRG8waUFNaDVHV1pvekQzQUJpT3BjbWFFc0sxRlJuZ1lseUU1MDhQSHdCd0Y1dVFaZEV2UlJvRnpUNzJuRk92RE5VdTNoZXJ4NXNtam9tckVTZVNMemU1S0M4YWxVd29hQnQtQWtlOXlnT0tFOTZxSENqdmtyaEkzYmxVbW1SUV9qRU1IMkc2WTVKXzBuQ0E?oc=5",
-      "source": "FreeJobAlert.Com",
-      "published": "2026-12-30T16:50:31Z",
-      "category": "jobs",
-      "language": "en"
     },
     {
       "title": "BBC News हिन्दी. . बीबीसी दुनिया में आज देखिए, -ट्रंप ने क्यूबा पर हुए हमले के तार ईरान से कैसे जोड़े? -‘न्यू ईयर’ सीज़फ़ायर से पहले रूस के यूक्रेन पर हमले -नाव में बैठकर ब्रिटेन पहुंचने वाले प्रवासियों की संख्या हुई कम -हैकर्स ने गूगल के दो बड़े AI मॉडल्स के अहम सॉफ़्टवेयर कोड को चुराया Presenter - सारिका सिंह Producers - अदिति शर्मा, अश्वनी पासवान, साहिल राज, विदित मेहरा ताज़ा अंतरराष्ट्रीय ख़बरों और उनके विश्लेषण के लिए देखिए बीबीसी दुनिया - Facebook",
@@ -907,28 +1131,12 @@
       "language": "hi"
     },
     {
-      "title": "World News Quick Take - Taipei Times",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52Y011amx0SEY5MWFSR2NubC15dFRTcFFiTE1Wa0dXcDRERTNBRWU3bjRLLVA1NTc3R2ZudGd2VEthMkpISFg0ZGMzcHlfVHZWMXZhSnBQRWMxVmMtelhpN1I3OUxGWnVfYzBVVEVfNDJEM2o2V3JKUg?oc=5",
-      "source": "Taipei Times",
-      "published": "2026-12-30T16:00:00Z",
-      "category": "world",
-      "language": "en"
-    },
-    {
       "title": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report - The Hindu",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOaFJsMF95a0xjbTlCaUd1VzNiUER5N055U0trVFlsaU1WZm52NXJ3dUtxRlVoeGgzMGxpNnZTWTFHX1dTY3NkTzBDdlp3bFhVb1MxT2JXeGVLblV6MUx5NG1WLS1laXljOGlqUUlsYlR1SUhEcEh1UUlNUVp1X0FKeUZ6WE1mRWJSa3NtNDd5TXpuT09GSXVkMDRjWTQxa1hhQzR1VDFNdW9TTTRhQUJZLUVpZFVXM1FLYTltV0FMVFRwRm5KbG9ZQTA2MGl4cVN1TFJ1MTNhVnFQSExHVUpDQms1YUtVSEFJUUVZLVMtNVVfbWpyc2dkYkQyTThyb3Z6ZGktTHQ4TXllMTVoT1U2b0tXaXB1UdIBnAJBVV95cUxNa3c2RkVYMlFoTkZGaDFpSmNrQWZZNjRrNnRFZHZBYTdzWUt2eHBxeHAxdlNTYlJiSl9kUTRFYS12a0tRWjNCXzc3cjU3UXVyRGpaa0lMRlhtcFpMYXp1MDRBN3ctTzVIWVg4YkRIVGprang1M0JLc0xxQTREdVpBVEJDQU9LcE5FZWU0azFJREpDVHRzQUZfUzFTQnV4OVR4eDNPdVMyRWR1ZEhmNWxWVDFVQnhTSkRrODBHWVIxcGxETzM5cUJwZVdvS0o5bFV4TnZrakhSZ1lBV3M1bEZQd1c1RHp5X18ycHVtR1lhdjd5MnNlWDN0Vm15S25kdDdUM1ZPV0RXaW5QdWlVbENsWnpJaDFHR2lBUElSTA?oc=5",
       "source": "The Hindu",
       "published": "2026-12-30T15:58:48Z",
       "category": "business",
       "language": "en"
-    },
-    {
-      "title": "पीएम मोदी 2 जनवरी को रोजगार मेले में 71000 से अधिक नियुक्ति पत्र करेंगे वितरित, 3900 करोड़ के इंसेंटिव भी दिए जाएंगे - Jagran",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkc2NHlsUDBoX05vSllaY29vU240TkJpMDByQnVkU3ZEeVVHYXFlZWRCdE5teHQ0aEs0bUdoeVFENmpFclRKQTlTRkFZTTh6bkJ5ZTNFZmVzakZxdHo3OU1vRmRiZ0FPNHRnU180blhtQXlyVGJQT2c0ZklPckNQV2R0Q250Z0d1ZUd4aDlJbHU4ZFdMaTlNYmNHUEdSQW5FQW93SUNfQkF0Z1ItMDlPbjJjaw?oc=5",
-      "source": "Jagran",
-      "published": "2026-12-30T15:36:00Z",
-      "category": "jobs",
-      "language": "hi"
     },
     {
       "title": "UP PET Result 2026 Out: यूपीएसएसएससी पीईटी रिजल्ट upsssc.gov.in जारी, 24 लाख से अधिक कैंडिडेट ने दी थी परीक्षा - Jagran Josh",
@@ -939,44 +1147,12 @@
       "language": "hi"
     },
     {
-      "title": "WBPRB Constable Recruitment 2026 – Apply Online - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdXV6T3dQeWhFWnR5UUlBeDhDYVc4Rm92QXV1cS1Nb2NvV1UwMVU0eGpUSUZlWGxXd2V2bjVIcnQwc1h2WHVVem9XT2Q3MDdHRXBWT3dxYTU5SDlTM0VrOGo0V3lFUDA2cTNoTVBkd184LWs3SnphVS1PSV9PdGUxRU05LXg?oc=5",
-      "source": "FreeJobAlert.Com",
-      "published": "2026-12-30T15:20:39Z",
-      "category": "jobs",
-      "language": "en"
-    },
-    {
-      "title": "WTC Points Table: ऑस्ट्रेलिया-न्यूजीलैंड टेस्ट ड्रॉ होने से भारत को मिली 'संजीवनी', फाइनल में पहुंचने के लिए टीम इंडिया को करना होगा ये काम - wtc points table after australia vs new zealand test match draw scen - Jagran",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVUNSaXk2a2I0ck8xZk1lb3dUWUEwXzlDUTkwUkpkWldfWm1aM3FFVHlfa3g2NFFLQTd2c05vSUVTVXhwU0pqVkJkclhfTlRFMnhUQUlPMEJ6cThEbWJteG9vU3lvdUhiclpZT1JRLVAyMjRYYVRTZlRZNlMzek1rYmZtUUhlYTBGSVBkX1NYdlJWM1ZCOFJuZGJIU0tFYnpKclZJc252bUE0OTIxTm9EeHROWWlLSVhtdWptdFpxQWNaTGwxZl85VW1PN1dXOHRVc1RVQnVKdWcxZEtWdGJrUnE3NkhOdXhIZU1yTzJfUm1TckJlMmhCSmUtRHlkc1hLU1AzVUJB?oc=5",
-      "source": "Jagran",
-      "published": "2026-12-30T15:19:00Z",
-      "category": "sports",
-      "language": "hi"
-    },
-    {
-      "title": "WB Police Rifleman Recruitment 2026-27 – Apply Online for 985 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUFFYWnBZLTZfWHFwUkZnTTR6NHk4WkRZN1RFb1l3b2F6a2xfVlJDQTYzTVF5anpLV2l1cVpwUzJPaXpHcXA3WVpaejNXTzY0QzFhNVdiWDktWnl2LTg4Ni1sS29leWpERUxscWxaQm1vM0pwQWxHcXFYX3k1eElGUzVGaw?oc=5",
-      "source": "FreeJobAlert.Com",
-      "published": "2026-12-30T15:11:19Z",
-      "category": "jobs",
-      "language": "en"
-    },
-    {
-      "title": "भारतीय बैंकिंग: सबसे बड़ा विदेशी निवेश, ₹69,928 करोड़ में यस बैंक की कमान संभालेगा जापान का एसएमबीसी - Amar Ujala",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWFR3dExvcWRNMzViVXFwY1o5VVJUeDFlaV96R0o4YlJucGVIOGFmSGx0b1R1eDFyZUtrWWV6dVd6bWd2ak5SRk5mZ3dlLTBYSmVmZmlab0RIU0N3UkI3bzFGMVRTRmZINldoeTJIS1h0OU5xTGYweTNUR1hGa3QxZ3JTdjdSWlRvM2FmT0tKV01weFVydGo2TnpQamwtTDFNa3VMOWgweXhhd2RJUF9yZWdBYlFvbFpIUE14Q2QweXZLbllLbDZMWkxTV2YwWUhEWktybFBTUEhhekdQUDd4c0tsMl9HejdMbW1nNUxoWVfSAfYBQVVfeXFMTUtGMmpmVWpZV0JMTU9rWlFrcENMNWhxcjRSaGFVVzBRVjRuRHQzVjJoUjdtekpNM0hwUzdGWW4xQ2U0a3llRkQwSmhDRGZENE5kMEM0QWxoMm43WG5sMy00WXlrY1NZMXpaVmhBN19uTllOYzhiaVphS0VEVGFDd2l0TDV3UlpLU05QSE9KUktMWVJkNk55QnEtLTlfV09aVURzLXdQWEtCWFNSZ1VoaFdNYVN3VkFYYVVsd0J2RUp1MXNGVkdmdUhmLXRMdWpQWEZnVHdOd2NHWkFIUkFtU1NKYWNJX1VaTmdtakF1ZWtWTldJNkpR?oc=5",
-      "source": "Amar Ujala",
-      "published": "2026-12-30T14:58:18Z",
+      "title": "एसएमबीसी 69,928 करोड़ रुपये में यस बैंक का लेगा नियंत्रण, भारतीय बैंकिंग क्षेत्र में सबसे बड़ा निवेश - ThePrint Hindi",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaTNGM21nRjEyRXFpanVoa0c0TXozVUpKMFVneGVmWWpldkRXVnA0VzNzNDBiNUowVmttT3hFR2hOMjBkTm9BdTZvOGc4NXc5RG9MVHFTa01NRHBOWFhEUENsc094QUJnNkZleVNMUUpKaHZyaF9HSkN6eG91ZndTc2V2cmhwUGhUTUZWUl9sMl95RWVXR0RvZ1NHcVFENnlUVHdLTzVVelBVNXlVYWhIcEI5aVM2ZGVSVDZvTG40X1BxOE8tNEFPamd2NUNkX283eklMTGFfaFlGNUhP0gHiAUFVX3lxTE4wR05FRmRTMmtfekp4b3ZaaW1CeEpCQml5ZHB2OWxXSTZGN0RXU2pXa1dFMU5XaWxFQ0NEd3JZYzF3VC04cWU3Q21NeGl4Q3RJNTJGRUZObGk4Sm5URllzMXpPLVR3bkUtOWMxM2tGYVNENno0QmlwZmxFd1AtOFZ1OEtLOTM0enVNTEFzSHlBakVncUg4ekdrWmpuWUNMb1R2dUJiYl9GdjFvdFNQUXFNajdkWGIxN3dJbmtCTG8ydXhrTmxXcWZiZ1h3d296bjBsRnhQS0lNU1BwLTlzeFBCRmc?oc=5",
+      "source": "ThePrint Hindi",
+      "published": "2026-12-30T14:52:19Z",
       "category": "business",
       "language": "hi"
-    },
-    {
-      "title": "APHC Office Subordinate Recruitment 2026 – Apply Online for 1063 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZUFKNUNIbENBTXpuV0Noall2eEFlT3FNZml5Q1hYNVM2Z1g3bUxLdzdKbXBkamd5UklWdWtOZDRwVzcwU3FkZUZJQWdkUGRTcHJZVmFWWVhvS3BUZmZOU2pNUmRLUnY5Tkx6dHkwYml0czFaX09ZQU1yMUtkZmdKWFlEOHJLRTVSSHZyRHM4cw?oc=5",
-      "source": "FreeJobAlert.Com",
-      "published": "2026-12-30T14:52:15Z",
-      "category": "jobs",
-      "language": "en"
     },
     {
       "title": "Rojgar Mela 2027: नए साल में 71 हजार युवाओं को नौकरी का तोहफा, पीएम मोदी 2 जनवरी को बांटेंगे नियुक्ति पत्र - Navbharat Live",
@@ -987,52 +1163,12 @@
       "language": "hi"
     },
     {
-      "title": "Uttarakhand:-वीर माधो सिंह भण्डारी उत्तराखण्ड प्रौद्योगिकी विश्वविद्यालय के दशम दीक्षांत समारोह में शामिल हुए राज्यपाल डॉ.ढाल सिंह बिसेन कहा-युवा तकनीक के उपभोक्ता नहीं,सृजक और नवाचार - samvadjanhvi.com",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOcEZpN0p0cGQ4NVo5WkNGWW1hM3puRUZsbzRzQ0JpZnhYODFsczhqQW9IS3JUZ0R6MzNYekFQbWNrcDcyY2hlNU8wSEVTZmI2cDFnbld3Z2FzUXp0eFBPd3hYenRCOGJIcnNnLUM3SWp3SnE0MURiMkpYM2Rmbmp5MmloWVlCUlVfMGgwb3BsekRNTnNkYkZ4WkhxeXBXNklKc2YtNktuLUlFM19rOXlEME8ycmpDTjI4Q3d4a1FzeUktenphYkdEamxNUi0xQzFndDcwNUpTcVlmVVhBY0JCYUVaYjJlNWpPcGRmZG9GT0oybFlsZ0JDenFuekpLUThWVjBVUEtVT09FUy1xd0wzOFJ0UGdyY2EzX200S0NLQWY4eFZJSnk4UVZkX2VjN1owVEZWUFgtNDZXMlE0d0V5VmM3VDdYMlRWNXc?oc=5",
-      "source": "samvadjanhvi.com",
-      "published": "2026-12-30T14:43:52Z",
-      "category": "technology",
-      "language": "hi"
-    },
-    {
       "title": "वैश्विक अनिश्चितताओं के बीच भारतीय अर्थव्यवस्था मजबूत, भू-राजनीतिक तनाव और एआई से जुड़े जोखिम जारी आरबीआई - दैनिक भास्कर हिन्दी",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQV1ZJTzFIS3NwZjlPZURpOEdJSi1CcGFmQW4zcVFzX2NlM21FT2VXMURwY2l1azMya3pOSFNtNkhyMEZ6ajB0UFNsSUlHeFhYMk5lS1VVSzBQZEYtWFRocENKcF9DRVpKbG4xR0d0R2VZVjZ3OUNGMGtmUjhLXy1PeG9ONlJRTU84V3hlV1dDSTB5QjJ1Sno2MG9XRUw0Mm5uV2RyRXZDc0NxaG92ZlUtNGVpOFNrOUVMUmhXMkhEcEFUdUVCSTlzTTA1OHN6LU1YSkQ0d1ZnXzlnZVlKSlNONE1jQzdFOTA?oc=5",
       "source": "दैनिक भास्कर हिन्दी",
       "published": "2026-12-30T14:33:21Z",
       "category": "business",
       "language": "hi"
-    },
-    {
-      "title": "Bihar To Fill Unfilled Women Quota Vacancies With Male Candidates From Corresponding Categories - Outlook India",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVVpBRTVQeDIxZGtETmpTODVhTHRVNjZ6WWZUNE1BaGdDaUhYc3RmZXd4YlpoWi1NZnh2eUdHZjAtTG5DY21SdWp6WkFObEt2MDZHT2lXbEdDTmNXWW1wM0xKR21vcDFwel9FX3d4YVpyTFh2TGJGZnhOQjA2ZVdGTWlQaEk5QkxkZ3dEdEZRZV84d3ZIcGJkYVJVYVF4aVNndmFHRnBXdGpOT0xSRGhCbWJRRDBhYm1YTGVxYkppeU1pWkVuV0pCTEwzMFZ1UdIB2wFBVV95cUxPeXhuR2pnV0dtTlZFcHdsVm0zTWtKbnZLUU1sSEhtYkdfWGdqbjZHN2twNmZqSVdWWU9vcUV2UjVZdm9JekQxMXowaTJzb0YtVkR2YmlRU05xYVY1c3RFUkR5VVlmb1RSV0l6d0oyd0VUcXpWR1FBdTlaMVg2ZFJraTE5cTFPMG8tWmVSUTg0aTBobDVRSHdheVg4a3A4UkZsMzhzWDRQLWxmTXRQVmJpYVU4eHI0S2RpWXlFaVhxQjZSQXluUmZJYzBGTGtwV0FaLXlRWmJQWG5aVTQ?oc=5",
-      "source": "Outlook India",
-      "published": "2026-12-30T14:29:53Z",
-      "category": "jobs",
-      "language": "en"
-    },
-    {
-      "title": "After Assam's Chutia Community Erupts In Anger, Youth Congress 'Regrets' X Post, Blames BJP - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcmFvNEt0NFlMdWw3VmxVZGF1Ni1VbW1JT2xsQlZnYjRpZVRvb3pDdEZJQzJZRFgzenVBSl8tTHlZZzY3b2tOUkFBcmZWdWF5S0F3bGxvWGN5NlE3M1NCSUkzM3llcjNkODI2bHQ0U3M3U1dzc0hfVTFoa013VHh6Rk9ZNVlfN0xqU003SkVWX0R6WWJpODJqNjRKMHhyMEZXd0dmblB1eFN0Uk94akFFU1c0RGszM2fSAb8BQVVfeXFMUF91WHEySllPc2tBeGdNSVJrcnRFTUhQUkJwLUtpNmpTNXBkMXJCb2Q3cUx1a0VTZ01ReDU2eUoxQld2cE5nekpvOUpnSklDcUVBUVFwTEdkZUdVZ1h1d0h0N3BQZi0wSy01T1FKUFh5R21sOVllY29sR0ZBN1oxalBhbDVpQ0lramVjY1NLTEVFTnFDWUYxN2dxUFhfbVRyNHdRbWJJVm44V09BQ2JOUEUyblZOUVZCb3l0cjkyTkE?oc=5",
-      "source": "NDTV",
-      "published": "2026-12-30T14:28:00Z",
-      "category": "india",
-      "language": "en"
-    },
-    {
-      "title": "25 साल बाद भारत आई जिम्बाब्वे टीम! कोलकाता पहुंचे प्लेयर्स जानें कितनी तारीख को है मैच - ABP News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1htb2RrWHhBOE00ZFdXS2d6SllxTHhyX3E4V2x0Q29wR3ItTUM5M2hnbG9VNkpCM2hEV0tDekJPUFRBNm9SNzFQeWN4SXRnXzZtZ0FIUkdHVzZQbUNnWHQxcmpnWHBqMU45RmJoXzNDMnlaRzVEQlYwZGZlRm9aN1BCZmVjNEZsaGVUczd5ZUoxaXRjd3l1djZfRURLSy10WW5wSzBsVE1HYUJKUnZreGNGREZoejJBc3VZNmVLUUNZNWR30gHKAUFVX3lxTE95eUQ2bW5yWTZ5RWMtMm1UQzNwTlFacjVENVdFMEF5S1hkRHZhZU9odE1LUlNsYmZSRTB5M2NmVDU0dTFJTTdWN2psSmVkcHY1ejJoSjB3bHVaTXlUaUZPWG9ua0wxWHMtMkFLRUlTYWs2OXlmMjNPVjN3Vi1HVDdoOUxqTzZoeVhrNFEtWXREWXJpQUdXelBEdlVjSXd4MVB4MkxwbGE5enFnSTE1N3NHR0pKeTVJMUdqQ1ZFNVN3UTJfX2c5TDI0bUE?oc=5",
-      "source": "ABP News",
-      "published": "2026-12-30T14:23:28Z",
-      "category": "sports",
-      "language": "hi"
-    },
-    {
-      "title": "APHC Recruitment 2026 – Apply Online for 54 Copyist Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3FCMW1MdlUzMVVldG1ETkdMd1FUZXJDUndlOGE1eVp6OEowZnZrQkhsSllhWFFIUDAxOVNNcDhGWWxFZkFyTmQzWXVsSUhQdi1hZWhuaElDUzN0bkE3T1E5d243VDJYSHRCSUVYY2ZWMUNSNEYwckRieU5FWUR1Mg?oc=5",
-      "source": "FreeJobAlert.Com",
-      "published": "2026-12-30T14:21:33Z",
-      "category": "jobs",
-      "language": "en"
     },
     {
       "title": "एनसीईआरटी: 10वीं नई किताब में भारत दुनिया की छठी सबसे बड़ी अर्थव्यवस्था, देश की सुरक्षा पर भी खास पाठ - Amar Ujala",
@@ -1051,38 +1187,6 @@
       "language": "en"
     },
     {
-      "title": "RBI flags cyberattacks, AI and geopolitical risks despite resilient Indian banks - India Today",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbUNWYWpXU0p3elFHLVZOWjkxLUNzVWhjTVpodmdJQ05tRmVUZ2REVnlyaGxCVTF4RFN0WjIwWWp6MUhXMkFQYkJMbFgyMl9jWjFDYUZnVWJwdm1XRzJUc2JicS1oWUhPWm8xZU53UkU1ZGZtek43QW5vNUFJODI3NmdoWF85Qlo1d2R1ZXFVVzVUQUlFMjlseHNsRGFjbUVadmVIUmRhcXJRbVFQY0VncGRmYnJrcDVIUkRMS1lXajF3SG95T25qSl9GdFdZT1A3cUd0V19SVXEtbndMZnFOYVZYSFNkUXZKVHZvbzFndGZXSVdIMk5WV2ZPbU9CMEhqMjg2Tndsa9IBjAJBVV95cUxPejJlZjIxenVKakwwZzR3SjBwd25ZelFxWjBzbVlJNUVvOTN3UDRpVWs0WWVNVTJRUFVJTGY1UC1VTG0zQTAtczJpeHAzM3U2SWJwcnk4Yy0tMWpXX0pLeFRrNXhRa0hZTzRBeHN1VWpQM2pjT0JnQVhCYjhOMVJaZ0JEWjlxcXJoc1FrWmdlRDJQUUdzQWFpUmw0ckVIY3J3VEszY2pETFhsd3VXUm9hOVU1WGVjR1lrWkc5V2ZuLURHNW5RNWFaRWV3bHVtX0pCa195U1BSQ0M2X01XVURmbWVHRHdXMmppQ3JjaWlvZVNEOGdhVHlRTnRLc1M0ME5FNFhqVlJUWWdXV1Ji?oc=5",
-      "source": "India Today",
-      "published": "2026-12-30T14:11:16Z",
-      "category": "business",
-      "language": "en"
-    },
-    {
-      "title": "Indian economy resilient amid global uncertainties, but geopolitical, AI risks persist: RBI - The Hans India",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUE1QaERuVVh3eE9QUXNTcWk2ZmRDb0k2UGN5TllZMHU0dFhBdldwVE9RRlJuX3hnU1JWOEFxNXdWQkthSWcwWHF2UXA3cS15ZXRyMW9PQjkzYVhzX2tLZzc3b3dwdUt1RkpUNC14QUZlck45R0hnY1dsTlFOeE12VzB2STFBcVVzT1EwV0tCbWR0WXpLZUFfMGlIMUdKb05OS3hFM3V0MkJyS2NsWUhvZDNvc1o1R2RyakU3NDRCdFJpaGs2SU5MazRWTS0tckXSAdQBQVVfeXFMTlBuMFppcDZlbi1JQ0NFWlZfZGhXQzJGa1Z5czVrODZ2MDRzR0Q2SDVBcmFFcnF5ZGR5NzU4VzdDVGlTb3dibTBGd3BGMGEyWWp5aUxfVDJ5QUd3TnJTS01DX0pVQjhWNTBQbUlJV1JzbG5hSDNrbkJRZlRLQy1TY3phcnQzdGN1OTRRaW5ZQ1ZkTmlUWTFNNi10NGZoM1JtM1BhbGpoa25rNFRGLVlyZnltX2tFUFNFVWJQWFZkVzhJOWpuQ1dtZ2JXODBJckl1ZERGTXE?oc=5",
-      "source": "The Hans India",
-      "published": "2026-12-30T14:07:14Z",
-      "category": "business",
-      "language": "en"
-    },
-    {
-      "title": "क्रिकेट के देश में बास्केटबॉल का ‘यूरोप मिशन’! नोएडा से उड़ान भरेंगे 3 भारतीय सितारे - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmVrOTJIdmlEVDg2QkFmRzBzOWhnRnJjbkxjclFmZFg5bHpNYzBOeDRFXzJ3VFY1eU40YW5obDlSaGZMSU5DbW9oZ2NlcDhLNWJNalpJWGx5dnl2b21oOGNMRmZEZEVUcE50Q241Z2JNdmdDa2tKSkxrdGhIOG90OGhRMDJuM2kxS3BPcFRvRFBGbEEzZnV4OVFsdFVQMkxBa05weXUtYjhKdENHc3Jha2E3X1NScXNJam5XU3BRYVlITW1SLV81Q0pSeVhrSndTWUxRNGljOVphM0HSAeABQVVfeXFMT3hrcUdsTkxSWDlHVUZLTHROX19pZUtITkxaVDBOVWN0czNYR0JkR2hFMFpMME9BX1ljUnNkbllpV1FWRUZvajI4WEdmWDczUGZXeXNiM0pwc3JPVEhVeFBlRWp4c2RMOXM5VGpOY1hXWkJpcjBPdVRLNWMzZ2ZOMXNHckhPREhSM004Q0dlZGMtSEFNMGhESkpTaVZZaFlhVGNXTFNXZ0ZXWDB6bXZZYk1iWjBWNGo0QnRjN01nRGFTTTFvMV95YjhOREdPaXprRnlNQ2ItY2xYTndyd3duUVo?oc=5",
-      "source": "ETV Bharat",
-      "published": "2026-12-30T14:04:24Z",
-      "category": "sports",
-      "language": "hi"
-    },
-    {
-      "title": "थाईलैंड नौकरी का झांसा: म्यांमार में फंसे 300 भारतीय - Prabhat Khabar",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPckttblZRc1dibEdCNWNiRmw3Q1JEYzZyT25JbTEzMUV4MHJfOVlUekNwcmdWaGN0a1kwWmt3ZUVieDRmcExUOTBWaDlJekR6NENzZnZlc19XODJpNlJpMVVaTG4wWWRaaGpMWFdWeW5jaTBiZHl2b2VrdGJqS2NvdEhlZjB2NGo5SHhQYmxPVmwyZHV2TGM2Wk9IMkY1S1ZV0gGmAUFVX3lxTE9QREY5UzlTRG9sZDZKbExyOHd1c2dsY2JaczcyczhXRmRoWVJVdEdYeUl1d2huS3BHZzF2LVRBLURPRERFQ2ZTc25DZ0hvRVg2RVVWMngxam16b0JFaEUtM1dhN3FCalBka19ORlRpRXFlb3ROTGQtQlBtdldUZnFOVkdDWTlqWUd5NDVITGRUVTR6X01QZnJRYVB2SzJYQkRSZC1Wbmc?oc=5",
-      "source": "Prabhat Khabar",
-      "published": "2026-12-30T14:01:39Z",
-      "category": "jobs",
-      "language": "hi"
-    },
-    {
       "title": "हिमाचल: पति की मौत के चार घंटे बाद पत्नी भी दुनिया से विदा, जीवनभर निभाया साथ, हर आंख हुई नम - Amar Ujala",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOU0FCOFdkbU1qd20yc1VEUUx2V2pRaWktdnQxdDhrSTNVNVRSdlJyUV91bG4zejN3NDhLOFNVVjBqTlNySkZ2MTF5LTNOYnNiYlEzdTNrcWg2V19jVUl1VTNuSko4dmF0X2RYQ0UwZVpPV2hmX2w4S291QWdpSHdPWTNSbGxlU2dvZzlfSUFQQTY2MHJIWDg0MFZ6YVBUMVdSRHVKemM5dGhQVFNqTlNOWmwzVWhaeUNiQlZDTFVqNjJuaTNEdmxRS0tOZ3VGRjlDQkxNdlRLRjRyaktUTjNoZEtQWjdEY1d2Z09QeFd5MUk5YkxwRS1UTFFn0gH_AUFVX3lxTFB5dnEzbWlMeWVTSDBTRnZKSTR3SmZtWGgzNVJBcUpjWkFFekdHYlUwRWE3UjhFMkN2aTI4Y0JIbDNKV1pmUEV2eV8xUU8wQ3NzTmdjZUViSTV4MzJDaHNQdllVcmpTU2xoSVlkVmRPSlpQN01TSFY5RDV2alFyVGN2cUFvZXI0eE9kV2ZiR1EzdFBmY3NkVWV0TEl6OWhHaHJLWjlBU1ZoTzZWSHVHeDRibFBLQzJ2a0lrS1JjaVRWM2JqQzg5S2FvN0VsQW9BczU1cGdYeEFKN3FGX1V2Rkx4T3hfNm4xZW1PaFlDTHl5VU05aEREaWVPSGI0MmRCNA?oc=5",
       "source": "Amar Ujala",
@@ -1099,36 +1203,20 @@
       "language": "hi"
     },
     {
-      "title": "Meta’s Alexandr Wang apologises after warning AI giants could ‘hollow out’ economy - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSlNqbmdYcG9nVWRXck4yb1hfcy1fZ0NvdEgwb2xLMzBudFByY3BjeTFpdVplRHFoRENILXE3X2hBUFRzcENCMmMtVUE4czY0YWswR2o3V20xNkFCQzJOWTJRMXNTMkh4ck9mbEFHWGJnTjM3T3k1aHVLaWcwR1RuLXpNNDlGc0FPQk95VkVtRC1wN3ZYYTBWbFNuVDVSVExiVGhrLU5VaFRSNVA1eTBrTGMwQUp6RWFYNFJfVHo2dWpFRGdWNUdwMzdB0gHQAUFVX3lxTE9Jc3JmYjhZNHZ0SmlhWGtSM0VrUEFVU0tVNnI3MUp0WkdpdF9pNWdFblZyNmVFWmljcXdhM0NtUjRBajdMbUY5aW1McUpmR1o1UElrTk5TNUNuUC14bHVqVDJ5bDJwWDBxdjNUdGsyRUhPcUw3UnVRaVZoMDJGMUItQ1pkbHRuczNHRE9naHdtQjZXb0ZOVDEtME83WndRLXVEZFlEaWpqeDVVRUN0WG8ya0ZqamNZY0VLVlRUZjZNaXlKbG9jYjkwNGE4ZEhNREE?oc=5",
-      "source": "The Indian Express",
-      "published": "2026-12-30T13:57:57Z",
-      "category": "technology",
+      "title": "RBI flags rising inflation, external spillovers and emerging risks in FSR - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS2ZOUkJ1YVBlcTJmZFhlTTQ2OGNtYnJvNHdHdEtxLVFKNlVySmpNN080bEdaVzc0em9XRkJ4U2gxMnp4ejZlRG1lOS01ZDNDNVFPc1JDM1N2d0RjTU80Y19FVVloNVF3ZU45M0J2djhRNllHMzhDVk5KUWVvYkNTMXM1QkpRSmJZNk9SOUt3RVV0RldqZ3JTQnNEYlNfT2JLOGJrbk5ZeVNWS1Jtb1NKUTZjMjNvRUpBT2FMMmxEV095ZEV5OGx0cnVHcHRnelB6djFvNtIB2gFBVV95cUxPZVFlT1ZsQU5fRXJ4cWpPZHhabFd0MUJiSlFEcTNndmo4MjZmMDJ2WHdXbmRjYndpYlpyUGZ2Q0x2a21zaXM2dkt6cW13VmZNS3p3VHV0VkFUMTVpS21MMlNwUS1KT3ZMbmtqTmJUNm1IenBJaUJ4THpfazZCRExOcWhvamFKMElBR3I2UjgyeWhNeVVNNjlNY0RQaXRNNlAtWFZXcXVqZWJad0pPRjM0ZkRYX0QzaTg4bm96R1JWdWVhbnpOQnp3cWcxVkhnOUpzTlNWSXRYWkNRdw?oc=5",
+      "source": "Business Standard",
+      "published": "2026-12-30T13:53:50Z",
+      "category": "business",
       "language": "en"
     },
     {
-      "title": "अरुणाचल के राज्यपाल ने शासन को मजबूत करने के लिए भू-स्थानिक तकनीक आधारित ऐप्स पर जोर दिया - Lokmat News Hindi",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVJfclN4cklGcFRBWUJMRzVXWmFLNFpIUXd6S0JlZVdFUktYNDFpN2dvSzRjMVlGOTRLc2dLQ3BJV1FFNG16U1pLa2hBemZjVDRGN2IwWF93SlBCRk1uUDhCMmFYYW1KTVpQaGNtdXFmY3NNcjBpVVFMUG45QzIyUm9xY2JXNVdlTWF1OXJSMkRmZ2p2cHZYUmRLV3RhRDVkbW11SDVhOWw4cDhPRDhmQ1dpMVFYakRmLXRMalpjNTh6TnRfRnQxNtIBzgFBVV95cUxNaUFGSXhyRmtwV1ZURGFkNm45a0tCM29MUHpXTVJmWFV5OXRJN25MaVVyUlpFR1hJN242aXhIM1I4ejRRS0NmWkhfNXN1TVA3Z0lGR2l4LUlYZERBdkN2LUF6MTFlZzBsNHZsb2NaXzZxWUJuNTl3QzJzLU5TdjhrdnVUcHdtN25kdE5Ta2hKaE11N0txRUluYV8yS2poVWV0X25fNVdoMUhvN0Y5Tnh0ZUZlaDZtX0oxdlRtVTlVZXdENzBpUVdKX0FYSHJvQQ?oc=5",
-      "source": "Lokmat News Hindi",
-      "published": "2026-12-30T13:50:00Z",
-      "category": "technology",
-      "language": "hi"
-    },
-    {
-      "title": "Indian IT Firms Only Added 120,000 Employees in 2026: Report - Analytics India Magazine",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcm9kb3lHaDJSaVZSZkZvMHRxRTBOR3JFSUlvYV9SQVV0RDNHcEJOdDY3aEIxdFl2bXMyZ0hLSHN2MVFXMlQ4WHlkRzU0M2hQWmhBWkpQU1NrN1VwOUFqeTJzWUdoNGdybWwycjFuRVVTNWF1Wk1SRjFsNHJjZ3Y2TDRIdkZLaUNtZFM2UnZKVFRKV3RSMjVQS1pPRXlmT3R6cTE2TXZsMjJvLTJHY0Zv?oc=5",
-      "source": "Analytics India Magazine",
-      "published": "2026-12-30T13:48:36Z",
-      "category": "technology",
+      "title": "India’s biggest sporting moments of 2026 - olympics.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcWZ4bzEtQ0ZYU3NTYzJJX056ZEdhTFEtbHljQS1JZVpDbWwyRWVIR1NUVmtNLVBUNEtBTE9UaWRDRHQ0Q0RyVGIwVTNmcFA3V0V6Y3hlQ0dXWWtMV0ZSUEZ0OFpZbmd2akNOaDRwUFFMaVVCcFpRY1l2YW9xeF9PS3pR?oc=5",
+      "source": "olympics.com",
+      "published": "2026-12-30T13:53:08Z",
+      "category": "sports",
       "language": "en"
-    },
-    {
-      "title": "एमपी: संजय सक्सेना समेत मध्यप्रदेश की 24 प्रतिभाएं सम्मानित, चार दशक के अनुभव और जनसंपर्क योगदान पर सम्मान - Amar Ujala",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcjQxVy1QeVQtd3FNMFZCVjhQRHZhNDhVYzFHdnVtWjVtWVJPS2swQ1NuaDFwZEJ3cDRXYU5IbERpT2c4UHp0MGw0TmlkM19vZ19pc0ZKSDQzSE5zcFhSaS03d2dnNzhVUnRJeWFwVlJXZ3lhdXpqd21zMmFKdlp5REZPcVJSVDVZeHAwR2JSMTN2bld0UzhnSkJzTGVXV3FEU0NydmpGVk5ibFROWk9GcVptS000aWpyejFXUXlpUFYzY0RsMEY2enFQaWfSAdIBQVVfeXFMTzNQak10Y0ZTUlQ0bjZQdGl2S21vS1hfdWV4Z1lkbUNkS0xGUTd1UWpqN3ptNENQeUN6ak5jR2MxZ2FySndnQTN3c0ljNGxfMHE4MHpOZVUwdDNfaWxpS2JBMjU5Y2thYkFUNGNabjgxNHkzSHZLQkJhdktSOGJRT2xJWnRtQVY4Q0VjTFhqN05qODdHM2NwOVFtVDFiQi0wNGFMNllseThjOF9NY25sek1MOWNrbEZ6T0N3d0h4VWk1RzBPWUZDeGtXV1B6SGE1LWVn?oc=5",
-      "source": "Amar Ujala",
-      "published": "2026-12-30T13:47:14Z",
-      "category": "mp",
-      "language": "hi"
     },
     {
       "title": "साल 2026 में भारतीय खेल जगत की ऐतिहासिक उपलब्धियां - Olympic Channel",
@@ -1139,28 +1227,12 @@
       "language": "hi"
     },
     {
-      "title": "India, Bangladesh spar over Hasina's bid to return - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXVfVnhZVTA0aXBIRUpqaDNqbEFkdFNxb3otR0FFTFZKRkFpZUVqM2c0T1dkWld3bHdTbTRYRnF4QlhsVWdXTFl1aHNDTDFEN19CZVJzMHVWQzQteUVUSHJvX1o5dm5Jd18tS0VQOGRkMmY5MHFpZ0hQeXNfcFRWbk9QMnFJXzlfRnRBQg?oc=5",
-      "source": "DW.com",
-      "published": "2026-12-30T13:34:26Z",
-      "category": "india",
-      "language": "en"
-    },
-    {
-      "title": "BITS Pilani Launches Integrated BE+ME in AI, New CS & AI Courses at Amaravati Campus for BITSAT 2027 - Shiksha.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ1U2RllxdVB0cTNsZDBRMDN5bG5iM1JnbXd4allJdmlzMU9iV1U1S3RUZXl1WGJyUy1FV3VnaXk3Wklnb2JwUC1BU0NqQ2tBQXc4T05icHYtSk5MbGM2WWk3cEIyZmU1TEp2NGVDY2JZeW1xemFTc3F4cG55c3RzakZYR1FzUE9MUFRRanVRbEYzSEJPZGhkUDNYVVNsRlo0aXNPb1FEMkJrSTNvUFdNWmhRSkxqWUpXdzMtaHdrdnp1dGpINE1FQ2hFNjFzLTRoVTBfbWc3M3hkcXVtY2dhX1BmbnhqbWc?oc=5",
-      "source": "Shiksha.com",
-      "published": "2026-12-30T13:13:15Z",
-      "category": "education",
-      "language": "en"
-    },
-    {
-      "title": "यस बैंक की प्रवर्तक बनेगी जापान की एसएमबीसी, 53180 करोड़ रुपये का करेगी निवेश - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOenVxb2dkM2ljMWYySDFjMDNlTElNR25Vb1FZSjdnc052bGdTN3FNTUxLaVp4ZjJheEd2S3BzRGxCLWxTRlpxZkVoa05TSFhSTU5tVk41ZHRDZk5MU01tLTNZekpfZE1jaEpJLTVNZklIS2E2TlRtVmh4Y01HWXhpTVBlWDdCdVRHVmF6S2FsUjZyVVE2dl9kdEFid29IR2FneXZCZWFWZUpteDZtbU1tZVZHMjNyby1IZUhyWVJKMWdLQdIBxwFBVV95cUxQcUU2c2RDR0Q5RDRkalh6b0l1YVVtTDhYMmlPYUZtZV9vTkl5ZS1rSVduc0hvRTlnTFladmFGRkY0QWRreVNac2JManFFOGZxX1RENjZRSG5meTJCZUg4V0dEeEsxTlByUFIzSGNjQlNRaWprZzNsQUo2NEU5a21mdENhVjByUzc2Z0tERzRhRDRuZ0dzUjkyS0NSU1FORXJ4SU10R1BGbG51N2k3TldnTlhWX3BYMEhPQVhlN0FFSXo2UnA1dnM4?oc=5",
+      "title": "RBI Financial Stability Report: India's Financial System Proves Resilient Even As Rising Public Debt, AI Financing And Cyber Threats Pose Global Risks - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQbFpkOFhtWkd0b1IzeUNseGdjaUo0RDVqaklvOXF5alc0SHZyNTM0dVJnVXlhYktzV0FmWTB2Z2w3cGdJaEVnbGszM2huUk5TdUlVNU56SThsUS1rTVFwSlN0N3Fub2lFT3NtS2NRT1VnYk1MbU5BTUgwNlB6ZU5xcEd6N1pUQzcxRWpSenZiRHpPVUZIQk9TdkVVTmhxUWdSWFBsSjhEY2RKNVFtMXlIQU9CenQydnlsMF8tdFZWQnZyMUs5ZGxVaVNFVG5Ra21pQ3pBWjhxc0FpUGZtbll5Zy01OVZEQnpHYmkxVFRkN2NiR0lnQV9URGNmZGJJME9tRW1hYUQ0OGZ2ZndJVVhWaTZXRTctY05MbzBtZHIwMNIBpAJBVV95cUxNTGZydUZDWVpGT0NPd0haQUdqMlpURTIybE4xQVlJZmg3eE9JeTc0S2RNQjZJOFRFUmZ1dk1GSnBvUW4zUERCZ3pnemZTZUNqX2JZenU0eFVRSl9FUGJ6dzAtQ0RndUhfVUNjMnA4blowLTk3UnpFQklRN1pMZXFvRXJWNC1OOUg2QTI4S2hrX3pOTGRLWWxsVGlTemprTE5MNnVONnVoNTRvZzZKNHdiVFRxbTBKM0YtX1ZWaG1ha3RJMjFla2NXaDhfbGpCSUtDNm1xc0ZHYWJLR2NONzlWdTRGMTBKQmNOS2dXaHV5c082eUZwMm1BdVpVYlZ1RGVEempvRjh2elRFbDBNQy1ONDU4VTh5dWFuTF9ZZ1JHZkNmdE1j?oc=5",
       "source": "ETV Bharat",
-      "published": "2026-12-30T13:00:53Z",
+      "published": "2026-12-30T13:20:06Z",
       "category": "business",
-      "language": "hi"
+      "language": "en"
     },
     {
       "title": "भारतीय क्रिकेट टीम अब जिम्बाब्वे के साथ खेलेगी 3 मैचों की वनडे सीरीज, जानिए मैच की टाइमिंग और पूरा शेड्यूल - Jansatta",
@@ -1203,54 +1275,6 @@
       "language": "hi"
     },
     {
-      "title": "DSSSB Nursing Officer Recruitment 07/2026 Out for 1994 Vacancies, Apply Online from 7 January - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWmVxYW5pTk51bDA5NXVBTEVJN3RtU0w3TWQwMDEwczNhTjAydEFua0dBSFFzaFpUazAtaVZDZFdBTkJqRmlMYl9ac1BhcGRfNHBtZGxudzl5MVJOXzNVOVRJY1VyQURRVThRWDJUY1pWejhpR3dDRWh0bUVBWXdQdHI3NFM3WTVl?oc=5",
-      "source": "FreeJobAlert.Com",
-      "published": "2026-12-30T12:18:31Z",
-      "category": "jobs",
-      "language": "en"
-    },
-    {
-      "title": "‘Very hard to ignore him’: Former Indian selector on Yashasvi Jaiswal - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb0llZWMtdnlnSmJLdWZENU55REtQRzJOaW1LVUxtcUFiTFdwWHVWeWJRX2F2Y05uX3hoM1FfbEZrN1RYUVFwM3VqcDlraGx0LTZZLUpONkd4Z2ZDU09tSkd4SUQ1UHhaYmxmdDNtS3N6WjhmRHdRWGdZckpBN0RXVmRNYWR6ZWg5M2RnTWN4VjBHOFgwNWR6blpYRHAzVk1UM3BzR0ttSFVFZDQzNlNOckh4TjZQaWtOdDJwcmJoYUNRb1BjSjR5djFwelpPZ9IB1AFBVV95cUxQSmc3NVdlb0Zyai1CaUE5LVA2SllnS25MMzBZVUxBeE5iVnVMOHRTSUhQZHAyeHNKb0tLcEVFZnBKcE9Wcy02Sy1UZFpva1pISEdEWmNxcmVvbk45bU9HWE8yU2daS3NmQ2VhYWZGOFJhbm9iUWktMnNBdDc3QXlIMGd5b0xvblVuaHp3M1F5cGx6aGJqbmxGWTIyVFUtbUx6eUs3Ni03V0JNc0lsUEdPVmhkendQLWZwanFkWk5QVmJSeW1odmN2eEtCdFVkdlh1TVJtbQ?oc=5",
-      "source": "The Indian Express",
-      "published": "2026-12-30T12:05:32Z",
-      "category": "sports",
-      "language": "en"
-    },
-    {
-      "title": "Governor Parnaik calls for greater use of AI in governance, better digital connectivity in Arunachal - ET Government",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQaW9FRFgyeU84Rk1ybzN3Y0oxczZnb2RmYkpHMnpwX0ZIc1VNbzZ1NlR1WEJwcGp3UFlCcmtWUVdPb2RPTDVKSG8tMGhIX2Frc0lLTDAyVm1IQVZFV19wcVpOR0dwRzdYSjd4VUVOVmhVYzFraVRiclBfVi13X3lsb1B3RkRFY1BPWkdVZHRxeW9QQ2UzQlpGTXc1akZDcC0ycWRPUG04TGMzMUJyRzNiQTJsODU0OW52MERtSVZ6TmFNeUZFWjNMS1IxNlFReWR2QndFRFBwazY5TzczNHVlT09PRkFqVWZUN0dseEwwaHV2Q2xsRGJoNHFDSUM2eVpUejNR0gGIAkFVX3lxTFBtRDkyNzkxNlQ2dDQ3RHdncWhIS1kyeXF3c0s4VzNTSGZFckZMLUYtMnRnZDdzTlZnaGpGSndncXhWel93MnNHZmJ3MmQzVHN5MjVMSEt4ZVhhNy1GelljeDNUMGcwUU04WG80ckRRUHVCLUU4YjJYRHFYWVlaMVFUcEFvR0dMZE1xNzVmQlZQMmw3YnlVa0trSUNwR2R2M01aNzk0cW1rNHY4d0QwWElHOVhiUjhYNktsZnBlMGU3QTJYWW8zRk9adndrVzJWT3ljY3BqQkpxRS0zYWZSZG0xeDhDMUhvbnBmcmhzbWc4VG5VRmRQWkJkZGFsQmplbFd6VV9BckNwYg?oc=5",
-      "source": "ET Government",
-      "published": "2026-12-30T11:54:37Z",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "भारतीय अर्थव्यवस्था मजबूत बनी हुई लेकिन AI से जुड़े जोखिम अभी भी बरकरार : RBI - Times Now Navbharat",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdXc5SUF5QVZhRFJLNUU1SzBvMVBxZzhRcnBBSDhwRVJXeW1JV1BoajkzenpCNzRGUFhqU0FHR3lRMVhOZ0JrMzFzRzBwemg5MzF5MWxHVno5OHRvWlo4QkFKaG90bk9XQk5iT1Q3eWp1YkJyNWMybVJRVEhHRUJGMVlIQUV1Z2lIcFVMYVAtU1hySGVpclRHRHRDbmRSUXJ1dDFfa2tKdGJFc3RyNi11X0xB0gG3AUFVX3lxTE5OV2FfV053MktueHdEdi00NVdxMmsyaUNEMVU1OWlWR09vZnBOQlNoYWVkRVZndmxoZWFpWURIQlJIV3E1RUVwVHp0Y3U0TDBTMFpvd1pwSGxJVllYeXkzY3p1R3BCMDhkVVNYd2xURXI5akt6RndzS1ZwbmpNQ3BTNEtnRWdpeXN1XzV1c0pBN0lIUF9WeEQxUElqRGUxZldqRGIxakpEX0Q5ZC1jbUFyS01MRWZ6NA?oc=5",
-      "source": "Times Now Navbharat",
-      "published": "2026-12-30T11:46:56Z",
-      "category": "business",
-      "language": "hi"
-    },
-    {
-      "title": "New Young Heroes Emerge Amid Chaos: Indian Sports' Bitter-Sweet 2026 - Rediff.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRnBaOW0zbHBIRnpjUjFDb0lrSFlGMmFGblBCQ25CTFhCRjN6YUhPbTJaSXM5cXNzOTl2ZHBQZ01ZbnlHMDVLS0ZNNDNYQlpjaVAyNU5MN0FvODlXaFlTNzhNVUVDSF9veDk5bE5Xb3ItU3I2S3lLYzNoYU53ZllWTmFyNVlmcjcwM2cyODNjTUxqSnNxTXRCTjRfNWRJaWZBWjhTMEwxeEw3bU5JdWtMMktFU3pXdk8xaXZjN0oyOS1kVzA4NHhDOG9RN3ZGckXSAdIBQVVfeXFMUEFyb0EwTldHUmdYYjhWXy1ydUJZVm1FMG5FQ0w0d1JaY2hwWnMyUG5YSWVRZ2k5VUtZMy0wV3VyOUtySWVaREQxRnAtN0dqQXUxenRsLTg5NkdJaHpwa3VuUnFTdFVOZTk1WkFYQzhIbi1QX2w3SGpmMWhsNFRXUzBKcjVqSVRGa2hHUVp1TTZGdGsyeS0yVm9saHEyUFNzQlRRMkhxRlFxUThOODRTLTdicUdpU2t1cnlJV3lHOHJLZThVbU5MWld6NjlZMGNSUkRR?oc=5",
-      "source": "Rediff.com",
-      "published": "2026-12-30T11:45:37Z",
-      "category": "sports",
-      "language": "en"
-    },
-    {
-      "title": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb2RoV3A3NWlqdnIwc0ZKNUpUU2ZLYkV2TTZNa1IyUjhnbkhQS3E3Vl9TT01TaXQwTUtYcjRucU1EOHNnUzdGVmktai11VGNHY3lBOXl1YWhrWEVWYVZlYnY5SHFtV01UeTRFakwtclRKOC1rN1d0Y1NkQkwwMkhkV0NITEFTM2xOVEJlNkZXU3g4ZElLc3pFTU5mWERJTHg3SVJqWWNqc0JDZXlwem9WQ0lteFdCT1R6WTNGZU1VTm5TMlQwcmRfYmpmVkFKbktqLUxXRjNDcw?oc=5",
-      "source": "ANI News",
-      "published": "2026-12-30T11:45:00Z",
-      "category": "technology",
-      "language": "en"
-    },
-    {
       "title": "Policy actions to steer inflation towards tolerance band: RBI Governor - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd2FqelFCVElZbWdjSzNVcWFOZjRqYXctTXZtUHM0OVg5SUNDWThOcFh3bUt0WjhxN3hLYTdieXF2aEN0TmNrdm9xckcxNENqa0ZUbS1ZXzZFczF5ZGt0UWRSb2RCZEJEc3M0VWIzdzBTNjdfSDBheGtxSjJnX2FiaE9Wei1OVFJCeWYxMHk4dTNEdzhQZHhaR21kT21WMmZqM1c1MjBoZTUzRGdORVk1RkNUQl9uOWVMOGozYnFfVS1OMS13TVlUQUtaSXhxNUNxb0HSAdcBQVVfeXFMUHBFUGd1T3lsTFNBeVJ5TzREVkJzYmJlWTFlazhWcFR0VDVBOC13RzlrTWxZSXhibVZwLXFmLThsWDlHb1RaM0NlNW9LM1N2c1JsZURENEdYZkNDenRTN1VuUHhfTkJ0Y3NFcXB4UmVJZHliUjVmQkxfWlJTZEJ3NFA2bnVkMnJNX0ZBUi1YdmgxeWRVRTZvbFJLeXRma1l0UldfUF91anRyOENJWW91YXRuTHdrR2NXSzExOUNNeHZ5YkFIdzVJSEcybzZidDY5TFRLeTJUUkE?oc=5",
       "source": "Business Standard",
@@ -1259,8 +1283,8 @@
       "language": "en"
     },
     {
-      "title": "DU PG Admission 2027-28: डीयू ने पहली बार बांटे दो ट्रैक, CUET PG और DU एंट्रेंस से मिलेगा एडमिशन - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlJPc2trV1gyQzRYS0FXUlVwRXpRNUZjZEsyS0hLYW9HSTl3VDBJZW5sa2pPZGJVU09kZHBuM2VqUVRRcDFSQzVBZVBvYUhUV3Y1ak5EX0hfRVUzU0lpUDFkeGF1NDdDdFhtdjlQcHh0dGd2blRCVnZtWWNPeHJ2ODROMURuMzBfWlg0bnByRU4xQ05yX1djX25TQ2VnaE1TWXo4TVY5N3BMendWS2NEaXZBdjJpdHQyaURwcjRJei1ZVGl4MDl3YTRTYkYtTlFqRXprZDNTUlVRMHhBQzFtMlQ0a21iVzZBaUZQTjhYZ0FGaEpKenVIajZ5ZmxUZkZxaVhBOdIBiwJBVV95cUxOeFFnQlRYaDY5c0tFbnU0bXdsc0VtWlNnTExjMlJvZi1RUEhwZW4xQTZuZW04SlpQNzIwZ3BqN0kzdEtZU0V3R285V1pkMUstNjMwUFl4anVOc1E1dDhpUUtMQTdyLXpkSDFIOWd1RnBiM0tsT3Y3NlZBdm9ra2EwWE5MV1lQUlU2RkRDcmFabGJiSlBPT214SUpqN0FrN3EtcElIdDdlUFIwOEZpZTk0Smx4SURJVV9rUE5rUzZkcUh3WS16SGN6OG91cTBiWE5pc1V5VXlBdThaeXNzOFluQjluNGJBQ25GWWVURjhOZ2lnd3ZPX2lmZmpBV0JiMjM5VVVsNlhZcEpMZHM?oc=5",
+      "title": "डीयू ने पहली बार बांटे दो ट्रैक, CUET PG और DU एंट्रेंस से मिलेगा एडमिशन DU PG Admission 202728: CUET PG व DU एंट्रेंस ट्रैक Du PG admission 202728 information bulletin issued: two tracks oneyear PG (DU entrance exam) - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlJPc2trV1gyQzRYS0FXUlVwRXpRNUZjZEsyS0hLYW9HSTl3VDBJZW5sa2pPZGJVU09kZHBuM2VqUVRRcDFSQzVBZVBvYUhUV3Y1ak5EX0hfRVUzU0lpUDFkeGF1NDdDdFhtdjlQcHh0dGd2blRCVnZtWWNPeHJ2ODROMURuMzBfWlg0bnByRU4xQ05yX1djX25TQ2VnaE1TWXo4TVY5N3BMendWS2NEaXZBdjJpdHQyaURwcjRJei1ZVGl4MDl3YTRTYkYtTlFqRXprZDNTUlVRMHhBQzFtMlQ0a21iVzZBaUZQTjhYZ0FGaEpKenVIajZ5ZmxUZkZxaVhBOQ?oc=5",
       "source": "Jagran Josh",
       "published": "2026-12-30T11:33:57Z",
       "category": "education",
@@ -1275,27 +1299,19 @@
       "language": "hi"
     },
     {
+      "title": "युवा तकनीक के उपभोक्ता नहीं, सृजक और नवाचार के नेतृत्वकर्ता बनें: राज्यपाल - सीएम धामी की कैबिनेट हुई खत्म, इन प्रस्तावों पर लगी मुहर",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUhBcEkySEhPRGdKX0JJUVJTMUxFYUpwZ2RNaEprc2Zpc3czRmJkRVlNS1JQQWdGOXdWSXBwNDNIV1JiMTllYU4yMTRmeGFVMURaVF84YjZxTzVHX0RGRmtLMERqLW1xYnZPVW84V2FJNmJMSDh6QzcxV2JhemxRZzNKejJ0eU1WT2lxR05NZDdtYmFyaUFYXzRuMmFVQmd2ZWdLTlJ0MWtHTURRdkI0VXlEdkl6V2hETm1F?oc=5",
+      "source": "सीएम धामी की कैबिनेट हुई खत्म, इन प्रस्तावों पर लगी मुहर",
+      "published": "2026-12-30T11:17:42Z",
+      "category": "technology",
+      "language": "hi"
+    },
+    {
       "title": "RBI Flags Cyber, AI As Top Risks To Financial Stability As Bank Security Incidents Pile Up - NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRTF3MGdJWEdtR2JpRE9TM216NmZ6dHdLdDJBd2c5eXBzUUViVHRHVEhrTG5LQVNZQXVwNTNxajVFZ0JDOU9aVUtsakdvR29La0hPaFNvcThEN0xPN0NDeWNsWVpaUjkxYXBKYnJmbmNfZjhEd0tJWklnMzdyc3BkbWhMNG1KckxzTGlPSlN3SlkwcHhVZ2twT3M5VVVZUks2YWlsQmNFc2RmczByZE12cFpmN3dKZGpJYWkyQnhCa3ZhUjlvM3FDaDNJWXYyWW_SAdcBQVVfeXFMTzlYNC1QTkl4am5GakpyZmFfSlI2VDg0cEVwaW1veHhZUnNNQklyWDIwdlBteHBzZ1lOMGdIU2RQcHIteG9aS2J0bUU5UkVWclZ1YUtfU1NleVV3cnFZVWxFX1c2MTBob2ktVVlaYnRJczEyNk9CX0ZlT0xFZjhSUzZ6OGF5UUhabXk1MF9DWkVNTm95QUpCWjcwd1ljUkhsRDV3MmoydkZCY1dXeUJIMGI4dDB2LW9Md0tHX0ItT0lqd2lNQTJ2emZNUmt6RGtJRzlzdDdBOE0?oc=5",
       "source": "NDTV Profit",
       "published": "2026-12-30T10:55:47Z",
       "category": "business",
-      "language": "en"
-    },
-    {
-      "title": "India Business News 2026: 26 Major Stories That Made Headlines - SME Futures",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4OW9SRDFmN2RuVzZYWWZKaTRtM29QVTNSRWtXOXR3LWpFRkF4ZmJZU19oYWl6OTBMYWlBRHI5QlB4ZXlYb3oySTZFN1NYX0FPYjRmSzBUUGpBZTlwUEl2X25tNEZ3Q0txdFE?oc=5",
-      "source": "SME Futures",
-      "published": "2026-12-30T10:55:22Z",
-      "category": "business",
-      "language": "en"
-    },
-    {
-      "title": "KEA Teacher Recruitment 2026-27 – Apply Online for 187 Kannada Teacher, English Teacher and More Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWFlWdjBjWS11ZWIyNzNCM0dnM2h0Si1WX2ZOQVpwVm5LS2NtWE1yNGd5TUZ5Sld5RkRaVnd3V3Bvb3hnN0FmdWFpRzZwWkFhVEIyYkM1OUcxTmtHd3FqdXVyVG1IZDFxdGtHd3F2UXZTbmpBNFBSaFVkQ0NrNTVVMF9wUmtYRkRvaXRUcndwT0RCamR3RHo5TlFZUlFYQU0?oc=5",
-      "source": "FreeJobAlert.Com",
-      "published": "2026-12-30T10:42:37Z",
-      "category": "jobs",
       "language": "en"
     },
     {
@@ -1312,30 +1328,6 @@
       "source": "Upstox",
       "published": "2026-12-30T10:17:09Z",
       "category": "business",
-      "language": "en"
-    },
-    {
-      "title": "NEET-PA 2026 result declared: 956 candidates clear first Pre-Ayurveda entrance exam; details here - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORnJxY0RQbEZSc29HREk3R1h4SVQ5eUluVzY3Y01Ra3EyVjRiQldaUVRGVFVrWEtfb1pPSFE1dGVSdVh3RmlkUFl0WFZ1Tkhkd1dwVXlDUnlDN2FOT29OdlMydFJGM0hKQzNiM1pCZjN1amhUVEVpMjJmT3ktR1hZM3Qzd0FEUnJ2V3BldjZJZUFtZDdnZloya3Z2TEZnbUUxSEd0U3lXejJHQnpFa3plSG5yb1MzNXl0ZWNJLUd1cnUzVjBDd1Q0NzBUdzFRYUROTVQ0dWpYT2Yzcjl5SlRuRlp3?oc=5",
-      "source": "India Today",
-      "published": "2026-12-30T10:16:01Z",
-      "category": "education",
-      "language": "en"
-    },
-    {
-      "title": "विदेश में पढ़ाई का क्रेज घटा? 2 साल में 31% कम हुए भारतीय छात्र, जानें नए विकल्प - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcGtMb281SUYxT3lKaXZRWTI2Rlp4Sk44alZUMTE0enVXMDBJX2d1ZTZMU25JM1M5S0c3VzU2WXAwUHFFT2otdEV6bVpBTDRVZWhWN0RKTmpsTVJiS1JCTUx2X0VHd19pQ2NUR0NOcnJUbG1rejUzV0laRzlkTTFta2wzUjhKTVU0SHRMeURzOHZ6UU9PSERTNER1d1I5SkVGM0dKZllmaXB0cnlGYklmU2QwbGJ2OXJpZExlajFVNWhyOEp1aDUzWTgwRDdfaTh2eU94dEE0b2FDUGl4ck9pOVZTdzPSAesBQVVfeXFMUGpObXk2bjAzcGZKQ3dsSWhndjVNaUVGZi1yNUQ5TzkwVjZnX0VtU3RUVzlUSEJMcEMwTWpaeGxES0VOcmFjdHVra09qOEFaOUNXSDJDUGc4ejhnWHhwbjFIenF5cFp1QVVGNENsTnhJenl3ckFiN2tsY0ZPMWxrLVp5akdCX2ZHZmI3azFxeWlDaEEwSy1VSENCaURDcEJtX1NmcWJULUpGMlF3NlI3YkNDNmxIa3g3bk9RTVZxMk9IYUVPUDFJX1BqUk9vb1U3Z2JGSGFDbFJBWVgwNTItTUMxdU9WYy1qRlVlQQ?oc=5",
-      "source": "Jagran Josh",
-      "published": "2026-12-30T10:10:24Z",
-      "category": "education",
-      "language": "hi"
-    },
-    {
-      "title": "NEET-PA 2026 Result Out: 956 qualify in first-ever pre-Ayurveda entrance exam; AIR 1 appeals for fee waiver - Careers360",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZzVOMnJJVWttb3pBaWc5SVhaX0NYMXJvUzZmazlfcGdhaV9pVlBOenJ6aVUyZnNXMDI4X29YUkVmaXZnZEVtSm9wOXRMaXRWQjdZbmN2bGNHbzRVbGl1eGVFaU5salhkdDRCWjlQdXZrTlZyOHR4REZMWVNTMTN1b0VQcmd2Z3UtUlZGU0ttMVpraHk1c2lmcUdza3RFaF9kR0lzTmE1NVJpUXpYQW1aWE1NZjd4SG5iX29PN0FmZ3M0aE9NZmh2QXcxd0Q0eExrdGdMR1FtZE9tZzV6OXZWS256aFHSAeoBQVVfeXFMUFVud3VfYlc0dU5LWWRMYW9GQjBCcEpDZWliX3hBeWpIeVlacGR2OWZXVkJOTUhMWFE0eXFTOHlUTkMzRXdLNUx1bU15bzA0WnBVcGhNMGluYXBqT011LWF1bUx0SDRjMnpBUnJGLUhQWFVTb2dsakRnUUhmN0p5c2VhVC1GalNuNHJmYUo0eTFtRGJSM1VPaVVYal9fZVRQZ0FXdHBqX19JYl9rRmlrNndlWW5hMm5GNS1YenlXTkJjVmVrZ18xSm5CTkY3alNkU3kwNzdwTFlkYXMyWHA5ek5JdkJVZmIwNzZ3?oc=5",
-      "source": "Careers360",
-      "published": "2026-12-30T09:34:03Z",
-      "category": "education",
       "language": "en"
     },
     {
@@ -1387,6 +1379,14 @@
       "language": "hi"
     },
     {
+      "title": "IIEST, Shibpur partners with TCS to launch state-of-the-art centre of excellence in AI - DD News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjNGcTdOWm4tZjBGNk9pUmxTSUVZR00weVBGVEwyZDhPTGt2dVppMnVQYi1CaFpVVFdOYkRjOWJCNjVPNG1LbkdJR000V01FM3NBZHhUeFpBSjJ1YUpZYURRclJ3QXVWazB0TEVXMVFWTlUzODRCZnRoRV9rYWJGUjBiQlFvZW9ESEhINHAtT0hXOEVRSGFoUEY2VmNudFVia255aEZPVkdkSEhrdDJURQ?oc=5",
+      "source": "DD News",
+      "published": "2026-12-30T08:18:04Z",
+      "category": "technology",
+      "language": "en"
+    },
+    {
       "title": "सपा-कांग्रेस गठबंधन पर आज हो सकता है ऐलान? प्रियंका गांधी बोलीं- उम्मीद है - News Mobile - Howl.Link",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZdExZUTRjcVM0NlRlZUJWNlhFTkpMOHlYTW9YTVNoVVFrUDBiVzBsLVI0OHdmbjY4dS1R?oc=5",
       "source": "Howl.Link",
@@ -1403,11 +1403,11 @@
       "language": "en"
     },
     {
-      "title": "Women's U19 T20: छत्तीसगढ़ की पलक और महक का भारतीय अंडर-19 क्रिकेट टीम में चयन, दक्षिण अफ्रीका के खिलाफ खेलेंगी - Nai Dunia",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQaG45SmplWlAtTThwckQzVV9YcldhR3AzZ182YmZZVU4tVmNXUEZLcndQb3ZKWktwZTV6YmtPNHNTVExFSTZRZDF4MGhFNGFrc0Y4UW5sSDBRQ2hPZGhic2NkRHRZRnlDMWhMai1IbFZiWWNkOG14d2VCU2hWNDJFNDlZV01IRlRrUmRKbVVfZlZ2eEdBUjJFOUFINXJMeUJNaFR4UHdSVTI5bkNHRjMyWFBzV0ItM25jcUFhTE1IN0RoVjdua3VjenRRMzkzSlpaLXEzTERjT0hzWmJTLUsxVDFLRkhyaEtYRm1xWmg3SktSUTRleDJ6UFJWbzFmRnpfb1Rn?oc=5",
-      "source": "Nai Dunia",
-      "published": "2026-12-30T07:14:24Z",
-      "category": "sports",
+      "title": "JEE Main 2027 Session 1 City Slip: क्या आज जेईई मेन 2027 सेशन 1 सिटी इंटीमेशन स्लिप जारी होगी? यहां से देखें अपडेट्स - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNHY1RFoxTnViYnJNNmlZUHFEX0J1cERkdC1BRkY3em5WcmpLMkVZTEwzY25PbTRGeHJZTHU2WVJJd1VSWXMxMVVQbHBxY3dEQ3EwUFl2VVp3Y1hTa3VDWG85S1poNndiU2R4Yk9nVjZJQkk1alh4b2g5bU94ekhSZVlvaWExOWFxcWRBY1ZHNnpCZVMzd1lhMmtSTC1yUlpGQnpWZFlyQllVTW9xelF1TEpNQ04ta1dYVkNjN0M2cGxrS2xmNnRQNWhR?oc=5",
+      "source": "Jagran Josh",
+      "published": "2026-12-30T07:22:36Z",
+      "category": "education",
       "language": "hi"
     },
     {
@@ -1435,13 +1435,16 @@
       "language": "hi"
     },
     {
-      "title": "DRDO का पिनाका रॉकेट परीक्षण सफल, बढ़ी भारत की रक्षा ताकत | Jeevan Utsah News - jeevanutsahnews.in",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaUpHQzg0N3R2bk85T2ZQZ2hFNi0xMS03NHUxMEw5eFVCdkpuQzlwWmwycUZ2bS15TFk0SlBqdHJxR0VXbGxYLUNSS3FHYlh1R0E1VlJuTjR0clhYOUxuRGEwZ005Y2dnS1dZTGVBUmNRdmdMOHhZalVEV1dzd1pjLW4yLTFqcTRSSDFTbUFMU09mV3VqSHhPaQ?oc=5",
-      "source": "jeevanutsahnews.in",
-      "published": "2026-12-30T06:29:17Z",
-      "category": "india",
+      "title": "हमें ऐसा शिक्षण वातावरण तैयार करना चाहिए, जो जिज्ञासा और स्वतंत्र चिंतन को प्रोत्साहित करे : केंद्रीय शिक्षा मंत्री - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xbEVucWFBLXYzRTc0MDFwN3JFTlZDT0VkdVJZaVhrR253UDE1dERjSXhIZDNkeE0xUXhDZGUtLUdwaVdjaTdYeDRRcE94SE5seC02R212QUhNYU9fNG1vMTZURUQ2a3c4eFlj?oc=5",
+      "source": "Press Information Bureau",
+      "published": "2026-12-30T06:27:00Z",
+      "category": "technology",
       "language": "hi"
     }
   ],
-  "feedErrors": []
+  "feedErrors": [
+    "Madhya Pradesh/en: HTTPError",
+    "Jobs & Careers/en: HTTPError"
+  ]
 }
